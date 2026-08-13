@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bucht der Träumer 2026 – Line-up</title>
+<style>
+:root{
+  --bg:#0b0d14; --bg-soft:#121525; --card:#161a2c; --card-hi:#1c2138;
+  --line:#262c45; --txt:#e8eaf3; --txt-dim:#9aa1bd; --txt-dim2:#6f769a;
+  --acc:#7c5cff; --acc2:#22d3ee; --hot:#ff5d8f; --ok:#3ddc97;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--txt);
+  font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+/* ---------- Header ---------- */
+header.top{
+  background:
+    radial-gradient(900px 320px at 12% -10%, rgba(124,92,255,.35), transparent 60%),
+    radial-gradient(700px 300px at 88% -20%, rgba(34,211,238,.22), transparent 60%),
+    var(--bg);
+  border-bottom:1px solid var(--line);
+  padding:26px 0 20px;
+}
+header.top h1{margin:0;font-size:clamp(22px,3.6vw,32px);letter-spacing:-.02em}
+header.top p{margin:6px 0 0;color:var(--txt-dim);font-size:14px}
+.kpis{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px}
+.kpi{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:13px;color:var(--txt-dim)}
+.kpi b{color:var(--txt);font-size:15px}
+
+/* ---------- Controls ---------- */
+.controls{position:sticky;top:0;z-index:30;background:rgba(11,13,20,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.controls .wrap{padding-top:12px;padding-bottom:12px;display:flex;flex-direction:column;gap:10px}
+.searchrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{position:relative;flex:1 1 340px;min-width:240px}
+.search input{
+  width:100%;padding:12px 40px 12px 40px;border-radius:12px;border:1px solid var(--line);
+  background:var(--bg-soft);color:var(--txt);font-size:15px;outline:none;
+}
+.search input:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(124,92,255,.18)}
+.search .ico{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--txt-dim2);pointer-events:none}
+.search .clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--txt-dim);font-size:18px;cursor:pointer;padding:4px 8px;border-radius:8px}
+.search .clear:hover{background:rgba(255,255,255,.07);color:var(--txt)}
+select{
+  background:var(--bg-soft);color:var(--txt);border:1px solid var(--line);border-radius:12px;
+  padding:11px 12px;font-size:14px;outline:none;cursor:pointer;max-width:100%;
+}
+select:focus{border-color:var(--acc)}
+.chips{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--bg-soft);color:var(--txt-dim);
+  padding:6px 11px;border-radius:999px;font-size:13px;cursor:pointer;white-space:nowrap;
+  transition:.12s;display:inline-flex;align-items:center;gap:6px;
+}
+.chip:hover{color:var(--txt);border-color:#3a4268}
+.chip .n{font-size:11px;color:var(--txt-dim2);font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.chip[aria-pressed="true"] .n{color:rgba(255,255,255,.75)}
+.chip.preset[aria-pressed="true"]{background:var(--hot);border-color:var(--hot)}
+.chip.day[aria-pressed="true"]{background:var(--acc2);border-color:var(--acc2);color:#04222a}
+.chip.day[aria-pressed="true"] .n{color:rgba(0,0,0,.5)}
+.lbl{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--txt-dim2);margin-right:2px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.status{font-size:13px;color:var(--txt-dim)}
+.status b{color:var(--txt)}
+.linkbtn{background:none;border:0;color:var(--acc2);cursor:pointer;font-size:13px;padding:4px 6px;border-radius:8px}
+.linkbtn:hover{background:rgba(34,211,238,.1)}
+details.more{width:100%}
+details.more>summary{cursor:pointer;font-size:13px;color:var(--txt-dim);list-style:none;padding:2px 0;user-select:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::before{content:"▸ ";}
+details.more[open]>summary::before{content:"▾ ";}
+details.more .inner{padding-top:9px;display:flex;flex-direction:column;gap:9px}
+
+/* ---------- List ---------- */
+main{padding:22px 0 80px}
+.daygroup{margin-bottom:34px}
+.dayhead{
+  position:sticky;top:var(--stick,150px);z-index:10;
+  display:flex;align-items:baseline;gap:10px;
+  padding:8px 0;margin-bottom:10px;
+  background:linear-gradient(to bottom,var(--bg) 65%,transparent);
+}
+.dayhead h2{margin:0;font-size:19px;letter-spacing:-.01em}
+.dayhead .sub{color:var(--txt-dim2);font-size:13px}
+.slot{display:grid;grid-template-columns:74px 1fr;gap:14px;margin-bottom:14px}
+.slot .time{
+  padding-top:12px;font-variant-numeric:tabular-nums;font-size:15px;font-weight:600;
+  color:var(--acc2);border-right:1px solid var(--line);
+}
+.slot .time small{display:block;font-weight:400;color:var(--txt-dim2);font-size:11px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:13px 14px;display:flex;flex-direction:column;gap:8px;transition:.12s;
+}
+.card:hover{background:var(--card-hi);border-color:#3a4268}
+.card.now{border-color:var(--hot);box-shadow:0 0 0 1px rgba(255,93,143,.35)}
+.card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.card h3{margin:0;font-size:16px;line-height:1.3;letter-spacing:-.01em}
+.card .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--txt-dim)}
+.stage{background:rgba(124,92,255,.16);border:1px solid rgba(124,92,255,.3);color:#c3b5ff;padding:2px 8px;border-radius:999px;font-size:11.5px;white-space:nowrap}
+.when{font-variant-numeric:tabular-nums}
+.badge-now{background:var(--hot);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.04em;padding:2px 7px;border-radius:999px;text-transform:uppercase}
+.badge-live{background:rgba(61,220,151,.15);border:1px solid rgba(61,220,151,.35);color:var(--ok);font-size:10.5px;padding:2px 7px;border-radius:999px}
+.desc{margin:0;font-size:13.5px;color:var(--txt-dim);line-height:1.5}
+.tags{display:flex;gap:5px;flex-wrap:wrap}
+.tag{font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--txt-dim2);background:rgba(255,255,255,.03);cursor:pointer;font-family:inherit}
+.tag:hover{color:var(--txt);border-color:#3a4268}
+.tag.hit{border-color:var(--acc);color:#cfc4ff;background:rgba(124,92,255,.14)}
+.sc{
+  display:inline-flex;align-items:center;gap:7px;align-self:flex-start;margin-top:auto;
+  font-size:13px;color:#ff7a3d;text-decoration:none;padding:5px 9px;border-radius:9px;
+  border:1px solid rgba(255,122,61,.3);background:rgba(255,122,61,.08);
+}
+.sc:hover{background:rgba(255,122,61,.18)}
+.sc .conf{font-size:10.5px;color:var(--txt-dim2)}
+.sc.low{filter:saturate(.55)}
+.nosc{font-size:12px;color:var(--txt-dim2);margin-top:auto}
+mark{background:rgba(34,211,238,.28);color:#eafcff;border-radius:3px;padding:0 2px}
+.empty{text-align:center;padding:70px 20px;color:var(--txt-dim)}
+.empty h2{margin:0 0 8px;color:var(--txt)}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--txt-dim2);font-size:12.5px}
+
+@media (max-width:640px){
+  .slot{grid-template-columns:58px 1fr;gap:10px}
+  .slot .time{font-size:14px;padding-top:11px}
+  .cards{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>Bucht der Träumer 2026 · Musik-Line-up</h1>
+    <p>Wer spielt wann, wo – mit SoundCloud-Link und Genre-Einordnung. 14.–17. August 2026.</p>
+    <div class="kpis">
+      <div class="kpi"><b id="kpiActs">–</b> Acts</div>
+      <div class="kpi"><b id="kpiStages">–</b> Bühnen</div>
+      <div class="kpi"><b id="kpiDays">–</b> Nächte</div>
+      <div class="kpi"><b id="kpiSc">–</b> mit SoundCloud</div>
+    </div>
+  </div>
+</header>
+
+<div class="controls" id="controls">
+  <div class="wrap">
+    <div class="searchrow">
+      <div class="search">
+        <span class="ico">🔍</span>
+        <input id="q" type="search" autocomplete="off" placeholder="Volltextsuche: Act, Bühne, Genre, Label … (Taste /)" aria-label="Volltextsuche">
+        <button class="clear" id="qClear" title="Suche löschen" aria-label="Suche löschen" hidden>×</button>
+      </div>
+      <select id="stage" aria-label="Bühne filtern"><option value="">Alle Bühnen</option></select>
+      <button class="chip preset" id="presetTechno" aria-pressed="false" title="Techno, Tech House, Melodic, Minimal, Acid, Hard">🔊 Techno &amp; Tech House</button>
+      <button class="chip" id="onlySc" aria-pressed="false" title="Nur Acts mit SoundCloud-Link">☁︎ nur mit SoundCloud</button>
+      <button class="chip" id="nowBtn" aria-pressed="false" title="Was läuft gerade / als nächstes">● jetzt</button>
+    </div>
+
+    <div class="chips" id="dayChips"><span class="lbl">Tag</span></div>
+
+    <details class="more" id="genreBox">
+      <summary>Genre-Filter <span id="genreSummary"></span></summary>
+      <div class="inner">
+        <div class="chips" id="genreChips"></div>
+      </div>
+    </details>
+
+    <div class="toolbar">
+      <div class="status" id="status">–</div>
+      <div>
+        <button class="linkbtn" id="reset">Filter zurücksetzen</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap" id="list"></main>
+
+<footer class="wrap">
+  Daten aus <code>music.json</code>. Genres werden automatisch aus der Genre-Beschreibung abgeleitet – Mehrfachzuordnung ist gewollt.
+  SoundCloud-Links mit niedriger Konfidenz („unsicher“) sind ggf. nicht der richtige Act.
+</footer>
+
+<script id="festival-data" type="application/json">__DATA__</script>
+<script>
+(() => {
+"use strict";
+const RAW = JSON.parse(document.getElementById('festival-data').textContent);
+
+/* ---------- Helpers ---------- */
+const decode = (() => { const d = document.createElement('textarea');
+  return s => { d.innerHTML = String(s ?? ''); return d.value; }; })();
+const norm = s => String(s ?? '').toLowerCase()
+  .normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+  .replace(/ß/g,'ss').replace(/[’'`´]/g,"'");
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pad = n => String(n).padStart(2,'0');
+const mins = t => { const [h,m] = t.split(':').map(Number); return h*60+m; };
+const NIGHT_CUT = 7*60; // alles vor 07:00 gehört zur Nacht des Vortages
+
+/* ---------- Genre-Erkennung aus genreDetailDescription ---------- */
+const GENRE_RULES = [
+  ['live-band',            /\*live|\(live\b|live-act|live-band|live-elektronik|live gespielt/],
+  ['psytrance',            /psytrance|psy-trance|psytechno|psybass|psygressive|psychedelic|\bpsy\b|forest|dark prog|zenon/],
+  ['trance',               /trance|hi-nrg/],
+  ['minimal-techno',       /minimal/],
+  ['tech-house',           /tech.?house|deep tech\b|afro tech|\btech\b/],
+  ['melodic-house-techno', /melodic|afterlife|diynamic|stil vor talent|progressive house/],
+  ['deep-house',           /deep.?house|\bdeep\b/],
+  ['techno',               /techno|hardgroove|hypnotic|tresor|berghain/],
+  ['acid',                 /acid|303/],
+  ['afro-house',           /afro|global club|baile funk|latin|tropical|ethno|oriental|anatol|diaspor|arab|amapiano/],
+  ['slowrave-dark-disco',  /dark disco|indie dance|slowrave|slow rave|slothdisco|\bebm\b|post-punk|nu disco|dark.?wave/],
+  ['italo-cosmic-disco',   /italo|cosmic|\bdisco\b|proto house|balearic/],
+  ['organic-house',        /organic|downtempo|downbeat|chillout|slow house|ambient house|mid-tempo|entschleunig/],
+  ['ambient-electronica',  /ambient|electronica|elektronik|neoklass|cinematic|atmospheric|experimental|experimentell/],
+  ['hard',                 /\bhard|gabber|\btekk\b|hardtekk|hardcore|\brave\b|schranz|\bbounce/],
+  ['bass',                 /\bbass\b|drum ?& ?bass|\bd&b\b|\bdnb\b|jersey|\btrap\b|breakbeat|breaks|dubstep|genre-fluid|genreubergreifend|multigenre/],
+  ['hiphop-pop',           /hip ?hop|hiphop|deutschrap|\brap\b|\bpop\b|\bndw\b|neue deutsche welle|folk|punk/],
+  ['house',                /house/],
+];
+const OTHER = 'other';
+const GENRE_META = Object.fromEntries(RAW.genreDescriptions.map(g => [g.key, g]));
+GENRE_META[OTHER] = { key:OTHER, label:'Sonstige / unklar', description:'Kein eindeutiges Genre in der Beschreibung erkennbar.' };
+
+// Preset: Techno & artverwandtes (4/4, clubby)
+const TECHNO_FAMILY = ['techno','minimal-techno','tech-house','melodic-house-techno','acid','hard'];
+
+function detectGenres(ev){
+  const hay = norm(ev.title + ' ' + ev.genreDetailDescription);
+  let out = GENRE_RULES.filter(([,re]) => re.test(hay)).map(([k]) => k);
+  // "Trance" nicht doppelt vergeben, wenn es nur aus "Psytrance" stammt
+  if (out.includes('trance') && out.includes('psytrance') && !/hardtrance|(^|[^y])[\s\/]trance|^trance/.test(hay))
+    out = out.filter(k => k !== 'trance');
+  return out.length ? out : [OTHER];
+}
+
+/* ---------- Daten aufbereiten ---------- */
+const WD = ['So','Mo','Di','Mi','Do','Fr','Sa'];
+const EVENTS = RAW.events.map(e => {
+  const title = decode(e.title).replace(/\s*\*live\s*$/i,'').trim();
+  const isLive = /\*live/i.test(decode(e.title));
+  const start = mins(e.start_time), end = mins(e.end_time);
+  const d = new Date(e.day + 'T00:00:00');
+  const night = new Date(d);
+  if (start < NIGHT_CUT) night.setDate(night.getDate() - 1);      // Nacht-Zuordnung
+  const nightKey = `${night.getFullYear()}-${pad(night.getMonth()+1)}-${pad(night.getDate())}`;
+  const startAt = new Date(d.getTime() + start*60000);
+  const endAt = new Date(d.getTime() + (end <= start ? end + 1440 : end)*60000);
+  const genres = detectGenres(e);
+  const desc = decode(e.genreDetailDescription);
+  const sort = (start < NIGHT_CUT ? start + 1440 : start);
+  return {
+    id:e.id, title, isLive, desc, stage:decode(e.stage_label), genres,
+    day:e.day, from:e.start_time, to:e.end_time, startAt, endAt,
+    nightKey, nightLabel:`${WD[night.getDay()]} ${pad(night.getDate())}.${pad(night.getMonth()+1)}.`,
+    sort,
+    soundcloud:e.soundcloud, conf:e.soundcloudConfidence,
+    hay: norm([title, e.stage_label, desc, genres.map(g=>GENRE_META[g].label).join(' ')].join(' ')),
+  };
+}).sort((a,b) => a.nightKey.localeCompare(b.nightKey) || a.sort - b.sort || a.stage.localeCompare(b.stage));
+
+const NIGHTS = [...new Map(EVENTS.map(e => [e.nightKey, e.nightLabel])).entries()]
+  .map(([key,label]) => {
+    const n = new Date(key + 'T00:00:00'); n.setDate(n.getDate() + 1);
+    return { key, label, next:`${WD[n.getDay()]} ${pad(n.getDate())}.${pad(n.getMonth()+1)}.` };
+  });
+const STAGES = [...new Set(EVENTS.map(e => e.stage))].sort((a,b)=>a.localeCompare(b,'de'));
+const GENRE_KEYS = [...RAW.genreDescriptions.map(g=>g.key), OTHER]
+  .filter(k => EVENTS.some(e => e.genres.includes(k)));
+
+/* ---------- State (in der URL gespiegelt → Filter sind teilbar) ---------- */
+const state = { q:'', genres:new Set(), stage:'', night:'', onlySc:false, now:false };
+
+function readHash(){
+  const p = new URLSearchParams(location.hash.slice(1));
+  state.q = p.get('q') || '';
+  state.stage = STAGES.includes(p.get('stage')) ? p.get('stage') : '';
+  state.night = NIGHTS.some(n => n.key === p.get('tag')) ? p.get('tag') : '';
+  state.onlySc = p.get('sc') === '1';
+  state.now = p.get('now') === '1';
+  state.genres = new Set((p.get('genre') || '').split(',').filter(k => GENRE_KEYS.includes(k)));
+}
+function writeHash(){
+  const p = new URLSearchParams();
+  if (state.q) p.set('q', state.q);
+  if (state.genres.size) p.set('genre', [...state.genres].join(','));
+  if (state.stage) p.set('stage', state.stage);
+  if (state.night) p.set('tag', state.night);
+  if (state.onlySc) p.set('sc', '1');
+  if (state.now) p.set('now', '1');
+  const h = p.toString();
+  history.replaceState(null, '', h ? '#' + h : location.pathname + location.search);
+}
+
+/* ---------- Filter ---------- */
+function tokens(){ return norm(state.q).split(/\s+/).filter(Boolean); }
+function matches(e, toks){
+  if (state.night && e.nightKey !== state.night) return false;
+  if (state.stage && e.stage !== state.stage) return false;
+  if (state.onlySc && !e.soundcloud) return false;
+  if (state.genres.size && !e.genres.some(g => state.genres.has(g))) return false;
+  if (state.now){ const t = Date.now(); if (e.endAt < t || e.startAt > t + 3*3600e3) return false; }
+  return toks.every(t => e.hay.includes(t));
+}
+const isNow = e => { const t = Date.now(); return e.startAt <= t && t < e.endAt; };
+
+/* ---------- Rendering ---------- */
+function highlight(text, toks){
+  let out = esc(text);
+  if (!toks.length) return out;
+  const nOut = norm(out);
+  const ranges = [];
+  for (const t of toks){
+    let i = nOut.indexOf(t);
+    while (i !== -1){ ranges.push([i, i+t.length]); i = nOut.indexOf(t, i+t.length); }
+  }
+  if (!ranges.length) return out;
+  ranges.sort((a,b)=>a[0]-b[0]);
+  const merged = [];
+  for (const r of ranges){
+    const last = merged[merged.length-1];
+    if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else merged.push(r.slice());
+  }
+  let res = '', prev = 0;
+  for (const [s,en] of merged){ res += out.slice(prev,s) + '<mark>' + out.slice(s,en) + '</mark>'; prev = en; }
+  return res + out.slice(prev);
+}
+
+const CONF_LABEL = { high:'Link geprüft', medium:'Link wahrscheinlich', low:'Link unsicher', none:'' };
+
+function cardHTML(e, toks){
+  const g = e.genres.map(k => {
+    const m = GENRE_META[k];
+    const hit = state.genres.has(k) ? ' hit' : '';
+    return `<button class="tag${hit}" data-genre="${k}" aria-pressed="${!!hit}"
+      title="${esc(m.description)}&#10;&#10;Klick: nach diesem Stil filtern">${esc(m.label)}</button>`;
+  }).join('');
+  const sc = e.soundcloud
+    ? `<a class="sc ${e.conf === 'low' ? 'low' : ''}" href="${esc(e.soundcloud)}" target="_blank" rel="noopener">
+         ☁︎ SoundCloud <span class="conf">${CONF_LABEL[e.conf] || ''}</span></a>`
+    : `<span class="nosc">kein SoundCloud-Profil gefunden</span>`;
+  return `<article class="card${isNow(e) ? ' now' : ''}">
+    <div class="top">
+      <h3>${highlight(e.title, toks)}</h3>
+      ${isNow(e) ? '<span class="badge-now">läuft</span>' : ''}
+    </div>
+    <div class="meta">
+      <span class="stage">${highlight(e.stage, toks)}</span>
+      <span class="when">${e.from}–${e.to}</span>
+      ${e.isLive ? '<span class="badge-live">Live-Act</span>' : ''}
+    </div>
+    <div class="tags">${g}</div>
+    <p class="desc">${highlight(e.desc, toks)}</p>
+    ${sc}
+  </article>`;
+}
+
+function render(){
+  writeHash();
+  const toks = tokens();
+  const hits = EVENTS.filter(e => matches(e, toks));
+  const list = document.getElementById('list');
+
+  // Zähler an den Chips: wie viele Treffer brächte dieser Filter zusätzlich?
+  updateCounts(toks);
+
+  document.getElementById('status').innerHTML = hits.length
+    ? `<b>${hits.length}</b> von ${EVENTS.length} Acts${describeFilters()}`
+    : `<b>0</b> Treffer${describeFilters()}`;
+
+  if (!hits.length){
+    list.innerHTML = `<div class="empty"><h2>Nichts gefunden</h2><p>${
+      state.now ? 'Gerade läuft nichts – das Festival geht vom 14. bis 17. August 2026.'
+                : 'Andere Schreibweise probieren oder Filter zurücksetzen.'}</p></div>`;
+    return;
+  }
+
+  let html = '';
+  for (const night of NIGHTS){
+    const evs = hits.filter(e => e.nightKey === night.key);
+    if (!evs.length) continue;
+    html += `<section class="daygroup"><div class="dayhead">
+      <h2>${night.label}</h2><span class="sub">${evs.length} ${evs.length === 1 ? 'Act' : 'Acts'} · inkl. Nacht auf ${night.next}</span>
+    </div>`;
+    let slot = null;
+    for (const e of evs){
+      if (e.from !== slot){
+        if (slot !== null) html += '</div></div>';
+        slot = e.from;
+        const after = e.sort >= 1440 ? '<small>nachts</small>' : '';
+        html += `<div class="slot"><div class="time">${e.from}${after}</div><div class="cards">`;
+      }
+      html += cardHTML(e, toks);
+    }
+    html += '</div></div></section>';
+  }
+  list.innerHTML = html;
+}
+
+function describeFilters(){
+  const p = [];
+  if (state.q) p.push(`Suche „${esc(state.q)}“`);
+  if (state.genres.size) p.push([...state.genres].map(k => GENRE_META[k].label).join(' / '));
+  if (state.stage) p.push(esc(state.stage));
+  if (state.night) p.push(NIGHTS.find(n => n.key === state.night).label);
+  if (state.onlySc) p.push('mit SoundCloud');
+  if (state.now) p.push('jetzt & nächste 3 h');
+  return p.length ? ' · ' + p.join(' · ') : '';
+}
+
+/* Chip-Zähler zeigen die Treffer, wenn nur dieser eine Filter zusätzlich greift */
+function updateCounts(toks){
+  const base = EVENTS.filter(e => {
+    if (state.night && e.nightKey !== state.night) return false;
+    if (state.stage && e.stage !== state.stage) return false;
+    if (state.onlySc && !e.soundcloud) return false;
+    if (state.now){ const t = Date.now(); if (e.endAt < t || e.startAt > t + 3*3600e3) return false; }
+    return toks.every(t => e.hay.includes(t));
+  });
+  for (const k of GENRE_KEYS){
+    const el = document.querySelector(`.chip[data-genre="${k}"] .n`);
+    if (el) el.textContent = base.filter(e => e.genres.includes(k)).length;
+  }
+  const dayBase = EVENTS.filter(e => {
+    if (state.stage && e.stage !== state.stage) return false;
+    if (state.onlySc && !e.soundcloud) return false;
+    if (state.genres.size && !e.genres.some(g => state.genres.has(g))) return false;
+    return toks.every(t => e.hay.includes(t));
+  });
+  for (const n of NIGHTS){
+    const el = document.querySelector(`.chip[data-night="${n.key}"] .n`);
+    if (el) el.textContent = dayBase.filter(e => e.nightKey === n.key).length;
+  }
+  const sel = [...state.genres];
+  document.getElementById('genreSummary').textContent =
+    sel.length ? `– ${sel.map(k => GENRE_META[k].label).join(', ')}` : '– alle Stile';
+  document.getElementById('presetTechno').setAttribute('aria-pressed',
+    String(sel.length === TECHNO_FAMILY.length && TECHNO_FAMILY.every(k => state.genres.has(k))));
+}
+
+/* ---------- UI aufbauen ---------- */
+function buildUI(){
+  const dayChips = document.getElementById('dayChips');
+  dayChips.insertAdjacentHTML('beforeend',
+    `<button class="chip day" data-night="" aria-pressed="true">Alle Tage</button>` +
+    NIGHTS.map(n => `<button class="chip day" data-night="${n.key}" aria-pressed="false">${n.label} <span class="n"></span></button>`).join(''));
+  dayChips.addEventListener('click', ev => {
+    const b = ev.target.closest('.chip'); if (!b) return;
+    state.night = b.dataset.night;
+    dayChips.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', String(c === b)));
+    render();
+  });
+
+  const gc = document.getElementById('genreChips');
+  gc.innerHTML = GENRE_KEYS.map(k => {
+    const m = GENRE_META[k];
+    return `<button class="chip" data-genre="${k}" aria-pressed="false" title="${esc(m.description)}">${esc(m.label)} <span class="n"></span></button>`;
+  }).join('');
+  gc.addEventListener('click', ev => {
+    const b = ev.target.closest('.chip'); if (!b) return;
+    const k = b.dataset.genre;
+    state.genres.has(k) ? state.genres.delete(k) : state.genres.add(k);
+    syncGenreChips(); render();
+  });
+
+  const stageSel = document.getElementById('stage');
+  stageSel.insertAdjacentHTML('beforeend',
+    STAGES.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join(''));
+  stageSel.addEventListener('change', () => { state.stage = stageSel.value; render(); });
+
+  const q = document.getElementById('q'), qClear = document.getElementById('qClear');
+  let t;
+  q.addEventListener('input', () => {
+    state.q = q.value; qClear.hidden = !q.value;
+    clearTimeout(t); t = setTimeout(render, 90);
+  });
+  qClear.addEventListener('click', () => { q.value = ''; state.q = ''; qClear.hidden = true; q.focus(); render(); });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === '/' && document.activeElement !== q){ ev.preventDefault(); q.focus(); q.select(); }
+    if (ev.key === 'Escape' && document.activeElement === q){ q.value=''; state.q=''; qClear.hidden=true; render(); }
+  });
+
+  const preset = document.getElementById('presetTechno');
+  preset.addEventListener('click', () => {
+    const on = preset.getAttribute('aria-pressed') === 'true';
+    state.genres = new Set(on ? [] : TECHNO_FAMILY);
+    document.getElementById('genreBox').open = !on;
+    syncGenreChips(); render();
+  });
+
+  const onlySc = document.getElementById('onlySc');
+  onlySc.addEventListener('click', () => {
+    state.onlySc = !state.onlySc; onlySc.setAttribute('aria-pressed', String(state.onlySc)); render();
+  });
+  const nowBtn = document.getElementById('nowBtn');
+  nowBtn.addEventListener('click', () => {
+    state.now = !state.now; nowBtn.setAttribute('aria-pressed', String(state.now)); render();
+  });
+
+  document.getElementById('reset').addEventListener('click', () => {
+    state.q=''; state.genres.clear(); state.stage=''; state.night=''; state.onlySc=false; state.now=false;
+    syncUI(); render(); window.scrollTo({top:0});
+  });
+
+  // Genre-Tag auf einer Karte anklicken = nach diesem Stil filtern
+  document.getElementById('list').addEventListener('click', ev => {
+    const b = ev.target.closest('.tag'); if (!b) return;
+    const k = b.dataset.genre;
+    state.genres.has(k) ? state.genres.delete(k) : state.genres.add(k);
+    syncGenreChips(); render();
+  });
+
+  document.getElementById('kpiActs').textContent = EVENTS.length;
+  document.getElementById('kpiStages').textContent = STAGES.length;
+  document.getElementById('kpiDays').textContent = NIGHTS.length;
+  document.getElementById('kpiSc').textContent = EVENTS.filter(e => e.soundcloud).length;
+}
+function syncGenreChips(){
+  document.querySelectorAll('.chip[data-genre]').forEach(c =>
+    c.setAttribute('aria-pressed', String(state.genres.has(c.dataset.genre))));
+}
+/* Alle Bedienelemente auf den aktuellen State setzen (Start aus URL, Reset) */
+function syncUI(){
+  const q = document.getElementById('q');
+  q.value = state.q;
+  document.getElementById('qClear').hidden = !state.q;
+  document.getElementById('stage').value = state.stage;
+  document.getElementById('onlySc').setAttribute('aria-pressed', String(state.onlySc));
+  document.getElementById('nowBtn').setAttribute('aria-pressed', String(state.now));
+  document.querySelectorAll('.chip[data-night]').forEach(c =>
+    c.setAttribute('aria-pressed', String(c.dataset.night === state.night)));
+  if (state.genres.size) document.getElementById('genreBox').open = true;
+  syncGenreChips();
+}
+
+/* Sticky-Offset der Tagesüberschriften an die Höhe der Filterleiste koppeln */
+const ro = new ResizeObserver(() => {
+  document.documentElement.style.setProperty('--stick', document.getElementById('controls').offsetHeight + 'px');
+});
+ro.observe(document.getElementById('controls'));
+
+buildUI();
+readHash();
+syncUI();
+render();
+setInterval(() => { if (document.visibilityState === 'visible') render(); }, 60000); // "läuft jetzt" aktuell halten
+})();
+</script>
+</body>
+</html>
