@@ -1,0 +1,83 @@
+[
+  {
+    "artistId": "115198",
+    "name": "Rakäthe",
+    "urlSafeName": "rakathe",
+    "artistUrl": "https://ra.co/dj/rakathe",
+    "imageUrl": "https://static.ra.co/images/profiles/square/rakathe.jpg?dateUpdated=1760130407710",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/thisisrakaethe",
+    "soundcloud": "https://www.soundcloud.com/thisisrakaethe",
+    "followerCount": 52,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2504654",
+        "title": "Tipping Point Open Air im gART.n",
+        "date": "2026-09-13",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2504654",
+        "venue": "gART.n",
+        "venueUrl": "https://ra.co/clubs/187654",
+        "genres": [
+          "Disco",
+          "Downtempo"
+        ]
+      },
+      {
+        "eventId": "2510587",
+        "title": "down to earth",
+        "date": "2026-09-19",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2510587",
+        "venue": "Kauz",
+        "venueUrl": "https://ra.co/clubs/95870",
+        "genres": [
+          "House",
+          "Downtempo"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:34.324771+00:00",
+    "relatedArtists": [
+      {
+        "id": "90030",
+        "name": "Borella",
+        "urlSafeName": "borella",
+        "contentUrl": "/dj/borella"
+      },
+      {
+        "id": "86062",
+        "name": "Robin Dey",
+        "urlSafeName": "robindey",
+        "contentUrl": "/dj/robindey"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      },
+      {
+        "id": "20548",
+        "name": "Mila Stern",
+        "urlSafeName": "milastern",
+        "contentUrl": "/dj/milastern"
+      },
+      {
+        "id": "61431",
+        "name": "Annett Gapstream",
+        "urlSafeName": "annettgapstream",
+        "contentUrl": "/dj/annettgapstream"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      }
+    ]
+  }
+]

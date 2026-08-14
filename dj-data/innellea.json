@@ -1,0 +1,117 @@
+[
+  {
+    "artistId": "61703",
+    "name": "Innellea",
+    "urlSafeName": "innellea",
+    "artistUrl": "https://ra.co/dj/innellea",
+    "imageUrl": "https://static.ra.co/images/profiles/square/innellea.jpg?dateUpdated=1774015224170",
+    "biography": "A new beginning for Innellea: Following a phase of artistic friction shaped by algorithms,\nexpectations and a scene increasingly driven by fast-moving digital trends. Ultimately marking a return\nto the roots of electronic music and rave culture.",
+    "country": "Germany",
+    "region": "Munich",
+    "facebook": "https://www.facebook.com/innellea",
+    "instagram": "https://www.instagram.com/innellea",
+    "soundcloud": "https://www.soundcloud.com/innellea",
+    "website": "http://www.innellea.com",
+    "followerCount": 19440,
+    "upcomingEventsCount": 5,
+    "upcomingEvents": [
+      {
+        "eventId": "2417963",
+        "title": "Else x Innellea, Massano, Dyzen, Ede and many more",
+        "date": "2026-08-29",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2417963",
+        "venue": "Else",
+        "venueUrl": "https://ra.co/clubs/79607",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2384276",
+        "title": "Resistance Ibiza",
+        "date": "2026-09-02",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2384276",
+        "venue": "Amnesia Ibiza",
+        "venueUrl": "https://ra.co/clubs/764",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2375366",
+        "title": "Anyma presents ÆDEN - CLOSING PARTY",
+        "date": "2026-09-15",
+        "startTime": "23:30",
+        "eventUrl": "https://ra.co/events/2375366",
+        "venue": "[UNVRS]",
+        "venueUrl": "https://ra.co/clubs/245319",
+        "genres": [
+          "Progressive House"
+        ]
+      },
+      {
+        "eventId": "2471178",
+        "title": "Frequency Forest Music Festival",
+        "date": "2026-09-25",
+        "startTime": "11:00",
+        "eventUrl": "https://ra.co/events/2471178",
+        "venue": "TBA - Newcastle Australia"
+      },
+      {
+        "eventId": "2478099",
+        "title": "Frequency Forest 2026 - 2 Stages - 3-Day Camping Festival NSW",
+        "date": "2026-09-25",
+        "startTime": "09:00",
+        "eventUrl": "https://ra.co/events/2478099",
+        "venue": "Maitland Showground",
+        "venueUrl": "https://ra.co/clubs/10214",
+        "genres": [
+          "Techno",
+          "Psytrance"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:56.002805+00:00",
+    "relatedArtists": [
+      {
+        "id": "85239",
+        "name": "Colyn",
+        "urlSafeName": "colyn",
+        "contentUrl": "/dj/colyn"
+      },
+      {
+        "id": "8316",
+        "name": "Adriatique",
+        "urlSafeName": "adriatique",
+        "contentUrl": "/dj/adriatique"
+      },
+      {
+        "id": "54972",
+        "name": "Kevin de Vries",
+        "urlSafeName": "kevindevries",
+        "contentUrl": "/dj/kevindevries"
+      },
+      {
+        "id": "23172",
+        "name": "Mind Against",
+        "urlSafeName": "mindagainst",
+        "contentUrl": "/dj/mindagainst"
+      },
+      {
+        "id": "698",
+        "name": "Âme",
+        "urlSafeName": "ame",
+        "contentUrl": "/dj/ame"
+      },
+      {
+        "id": "28513",
+        "name": "Konstantin Sibold",
+        "urlSafeName": "konstantinsibold",
+        "contentUrl": "/dj/konstantinsibold"
+      }
+    ]
+  }
+]

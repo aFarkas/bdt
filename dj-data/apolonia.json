@@ -1,0 +1,72 @@
+[
+  {
+    "artistId": "110835",
+    "name": "Apolonia",
+    "urlSafeName": "apolonia",
+    "artistUrl": "https://ra.co/dj/apolonia",
+    "imageUrl": "https://static.ra.co/images/profiles/square/apolonia.jpg?dateUpdated=1660727932000",
+    "biography": "Apolonia is a DJ based in Berlin.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/Apolonialaut",
+    "instagram": "https://www.instagram.com/apolonia.laut",
+    "soundcloud": "https://www.soundcloud.com/marie-f-rst",
+    "followerCount": 29,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2472477",
+        "title": "SECCO DAY CLUB - SUNDAY OPEN AIR (100 Free Tickets)",
+        "date": "2026-09-06",
+        "startTime": "11:00",
+        "eventUrl": "https://ra.co/events/2472477",
+        "venue": "Lieberscholli",
+        "venueUrl": "https://ra.co/clubs/226763",
+        "genres": [
+          "Tech House",
+          "Downtempo"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:44.565003+00:00",
+    "relatedArtists": [
+      {
+        "id": "33698",
+        "name": "Foolik",
+        "urlSafeName": "foolik",
+        "contentUrl": "/dj/foolik"
+      },
+      {
+        "id": "112257",
+        "name": "WIEK",
+        "urlSafeName": "wiek",
+        "contentUrl": "/dj/wiek"
+      },
+      {
+        "id": "46570",
+        "name": "Andreas Rauscher",
+        "urlSafeName": "andreasrauscher",
+        "contentUrl": "/dj/andreasrauscher"
+      },
+      {
+        "id": "77317",
+        "name": "Barnabass",
+        "urlSafeName": "barnabass",
+        "contentUrl": "/dj/barnabass"
+      },
+      {
+        "id": "92392",
+        "name": "R3NATA",
+        "urlSafeName": "r3nata",
+        "contentUrl": "/dj/r3nata"
+      },
+      {
+        "id": "94937",
+        "name": "Urem",
+        "urlSafeName": "urem",
+        "contentUrl": "/dj/urem"
+      }
+    ]
+  }
+]

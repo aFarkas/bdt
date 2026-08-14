@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "109405",
+    "name": "Käthe & Haes",
+    "urlSafeName": "kathehaes",
+    "artistUrl": "https://ra.co/dj/kathehaes",
+    "imageUrl": "https://static.ra.co/images/profiles/square/kathehaes.jpg?dateUpdated=1754943338390",
+    "biography": "A DJ Duo from Berlin and Munich - House, Disco, Vinyl",
+    "country": "Germany",
+    "region": "Berlin",
+    "soundcloud": "https://www.soundcloud.com/kaethe-haes",
+    "followerCount": 25,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:49.896895+00:00",
+    "relatedArtists": [
+      {
+        "id": "91281",
+        "name": "Almost Famous",
+        "urlSafeName": "almostfamous",
+        "contentUrl": "/dj/almostfamous"
+      },
+      {
+        "id": "118623",
+        "name": "Käthe",
+        "urlSafeName": "kathe",
+        "contentUrl": "/dj/kathe"
+      },
+      {
+        "id": "156831",
+        "name": "Julie Fleischer",
+        "urlSafeName": "juliefleischer",
+        "contentUrl": "/dj/juliefleischer"
+      },
+      {
+        "id": "82755",
+        "name": "Kapote",
+        "urlSafeName": "kapote",
+        "contentUrl": "/dj/kapote"
+      },
+      {
+        "id": "102050",
+        "name": "groovyjuri",
+        "urlSafeName": "groovyjuri",
+        "contentUrl": "/dj/groovyjuri"
+      },
+      {
+        "id": "111522",
+        "name": "Jeyrototo",
+        "urlSafeName": "jeyrototo",
+        "contentUrl": "/dj/jeyrototo"
+      }
+    ]
+  }
+]

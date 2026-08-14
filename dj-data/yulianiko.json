@@ -1,0 +1,84 @@
+[
+  {
+    "artistId": "67631",
+    "name": "Yulia Niko",
+    "urlSafeName": "YuliaNiko",
+    "artistUrl": "https://ra.co/dj/YuliaNiko",
+    "imageUrl": "https://static.ra.co/images/profiles/square/YuliaNiko.jpg?dateUpdated=1781801655763",
+    "biography": "collector & curator 🎵\nrecord label @AXEPT Music",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/yulianikomusic",
+    "instagram": "https://www.instagram.com/yulianiko",
+    "soundcloud": "https://www.soundcloud.com/yulianikomusic",
+    "discogs": "https://www.discogs.com/artist/5181904-Yulia-Niko",
+    "bandcamp": "https://yulianiko.bandcamp.com",
+    "website": "http://www.yulianiko.com",
+    "followerCount": 3797,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2464416",
+        "title": "Symfora",
+        "date": "2026-09-05",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2464416",
+        "venue": "Lofi",
+        "venueUrl": "https://ra.co/clubs/168878"
+      },
+      {
+        "eventId": "2490629",
+        "title": "Get Physical! - ADE",
+        "date": "2026-10-23",
+        "startTime": "18:00",
+        "eventUrl": "https://ra.co/events/2490629",
+        "venue": "Melkweg",
+        "venueUrl": "https://ra.co/clubs/2693",
+        "genres": [
+          "Tech House",
+          "Deep House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:38.522237+00:00",
+    "relatedArtists": [
+      {
+        "id": "627",
+        "name": "Damian Lazarus",
+        "urlSafeName": "damianlazarus",
+        "contentUrl": "/dj/damianlazarus"
+      },
+      {
+        "id": "38599",
+        "name": "Jimi Jules",
+        "urlSafeName": "jimijules",
+        "contentUrl": "/dj/jimijules"
+      },
+      {
+        "id": "4853",
+        "name": "WhoMadeWho",
+        "urlSafeName": "whomadewho",
+        "contentUrl": "/dj/whomadewho"
+      },
+      {
+        "id": "53785",
+        "name": "Serge Devant",
+        "urlSafeName": "sergedevant",
+        "contentUrl": "/dj/sergedevant"
+      },
+      {
+        "id": "1010",
+        "name": "Dubfire",
+        "urlSafeName": "dubfire",
+        "contentUrl": "/dj/dubfire"
+      },
+      {
+        "id": "8316",
+        "name": "Adriatique",
+        "urlSafeName": "adriatique",
+        "contentUrl": "/dj/adriatique"
+      }
+    ]
+  }
+]

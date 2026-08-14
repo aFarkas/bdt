@@ -1,0 +1,121 @@
+[
+  {
+    "artistId": "113696",
+    "name": "Natascha Polké",
+    "urlSafeName": "nataschapolke",
+    "artistUrl": "https://ra.co/dj/nataschapolke",
+    "imageUrl": "https://static.ra.co/images/profiles/square/nataschapolke.jpg?dateUpdated=1664875352000",
+    "biography": "Natascha Polké\nis one of the most exciting up-and-coming live electronic artists and DJ globally.",
+    "country": "Switzerland",
+    "region": "Zurich",
+    "instagram": "https://www.instagram.com/nataschapolke.ch",
+    "soundcloud": "https://www.soundcloud.com/nataschapolke",
+    "website": "http://www.nataschapolke.ch/",
+    "followerCount": 3205,
+    "upcomingEventsCount": 6,
+    "upcomingEvents": [
+      {
+        "eventId": "2444158",
+        "title": "Bucht der Träumer",
+        "date": "2026-08-15",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2444158",
+        "venue": "TBA - Bucht der Träumer",
+        "genres": [
+          "House",
+          "Electro"
+        ]
+      },
+      {
+        "eventId": "2444165",
+        "title": "Scorpios",
+        "date": "2026-08-28",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2444165",
+        "venue": "Scorpios",
+        "venueUrl": "https://ra.co/clubs/105331",
+        "genres": [
+          "House",
+          "Electro"
+        ]
+      },
+      {
+        "eventId": "2316185",
+        "title": "Voodoo Village 2026",
+        "date": "2026-09-11",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2316185",
+        "venue": "TBA",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2444172",
+        "title": "Scorpios",
+        "date": "2026-09-18",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2444172",
+        "venue": "Scorpios",
+        "venueUrl": "https://ra.co/clubs/105331",
+        "genres": [
+          "House",
+          "Electro"
+        ]
+      },
+      {
+        "eventId": "2444181",
+        "title": "Fernweh Daydance",
+        "date": "2026-09-19",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2444181",
+        "venue": "TBA - Langnau im Emmental",
+        "genres": [
+          "House",
+          "Electro"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:34.048980+00:00",
+    "relatedArtists": [
+      {
+        "id": "10576",
+        "name": "Christian Löffler",
+        "urlSafeName": "christianloffler",
+        "contentUrl": "/dj/christianloffler"
+      },
+      {
+        "id": "35549",
+        "name": "Stavroz",
+        "urlSafeName": "stavroz",
+        "contentUrl": "/dj/stavroz"
+      },
+      {
+        "id": "42683",
+        "name": "Parra for Cuva",
+        "urlSafeName": "parraforcuva",
+        "contentUrl": "/dj/parraforcuva"
+      },
+      {
+        "id": "22170",
+        "name": "Floyd Lavine",
+        "urlSafeName": "floydlavine",
+        "contentUrl": "/dj/floydlavine"
+      },
+      {
+        "id": "75147",
+        "name": "Fejká",
+        "urlSafeName": "fejka",
+        "contentUrl": "/dj/fejka"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      }
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "artistId": "96977",
+    "name": "Val Vashar",
+    "urlSafeName": "valvashar",
+    "artistUrl": "https://ra.co/dj/valvashar",
+    "imageUrl": "https://static.ra.co/images/profiles/square/valvashar.jpg?dateUpdated=1776548984360",
+    "biography": "Val Vashar sculpts his DJ sets as journeys that fuse techno and psytrance into deep, twisted, and psychedelic soundscapes.",
+    "country": "Croatia",
+    "region": "All",
+    "facebook": "https://www.facebook.com/val.vashar",
+    "instagram": "https://www.instagram.com/valvashar",
+    "soundcloud": "https://www.soundcloud.com/val_vashar",
+    "followerCount": 15,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2396020",
+        "title": "Gravitate Festival",
+        "date": "2026-08-27",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2396020",
+        "venue": "Herdade dos Mocissos, Alandroal",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:29.571144+00:00",
+    "relatedArtists": [
+      {
+        "id": "79282",
+        "name": "HypoGeo",
+        "urlSafeName": "hypogeo",
+        "contentUrl": "/dj/hypogeo"
+      },
+      {
+        "id": "28314",
+        "name": "Josephine Wedekind",
+        "urlSafeName": "josephinewedekind",
+        "contentUrl": "/dj/josephinewedekind"
+      },
+      {
+        "id": "62724",
+        "name": "Ruby My Dear",
+        "urlSafeName": "rubymydear",
+        "contentUrl": "/dj/rubymydear"
+      },
+      {
+        "id": "15686",
+        "name": "Master Margherita",
+        "urlSafeName": "mastermargherita",
+        "contentUrl": "/dj/mastermargherita"
+      },
+      {
+        "id": "89964",
+        "name": "Captain Hook",
+        "urlSafeName": "captainhook",
+        "contentUrl": "/dj/captainhook"
+      },
+      {
+        "id": "56863",
+        "name": "Whrikk",
+        "urlSafeName": "whrikk",
+        "contentUrl": "/dj/whrikk"
+      }
+    ]
+  }
+]

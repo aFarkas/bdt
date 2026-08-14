@@ -1,0 +1,124 @@
+[
+  {
+    "artistId": "102948",
+    "name": "Sabu!",
+    "urlSafeName": "sabu",
+    "artistUrl": "https://ra.co/dj/sabu",
+    "imageUrl": "https://static.ra.co/images/profiles/square/sabu.jpg?dateUpdated=1769156683800",
+    "biography": "♡ 𝖘𝖆𝖈𝖍𝖘𝖊𝖓𝖙𝖗𝖆𝖓𝖈𝖊 ♡",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/sabu_exclamation_mark",
+    "soundcloud": "https://www.soundcloud.com/sabu303",
+    "bandcamp": "https://sachsentrance.bandcamp.com",
+    "followerCount": 254,
+    "upcomingEventsCount": 5,
+    "upcomingEvents": [
+      {
+        "eventId": "2480397",
+        "title": "Sachsentrance Sommerfest",
+        "date": "2026-08-21",
+        "startTime": "21:00",
+        "eventUrl": "https://ra.co/events/2480397",
+        "venue": "objekt klein a",
+        "venueUrl": "https://ra.co/clubs/133794",
+        "genres": [
+          "Trance",
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2405163",
+        "title": "DUALISM WEEKENDER with Sachsentrance, Candyflip, Pfandidos",
+        "date": "2026-08-28",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2405163",
+        "venue": "://about blank",
+        "venueUrl": "https://ra.co/clubs/28354",
+        "genres": [
+          "Trance",
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2510390",
+        "title": "Sachsentrance - Amt für Abriss",
+        "date": "2026-09-18",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2510390",
+        "venue": "elipamanoke",
+        "venueUrl": "https://ra.co/clubs/15739",
+        "genres": [
+          "Trance",
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2512562",
+        "title": "Sachsentrance HALLOWEEN",
+        "date": "2026-10-31",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2512562",
+        "venue": "Altenburg 1964",
+        "venueUrl": "https://ra.co/clubs/151887",
+        "genres": [
+          "Trance",
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2386871",
+        "title": "Sachsentrance",
+        "date": "2026-11-13",
+        "startTime": "23:59",
+        "eventUrl": "https://ra.co/events/2386871",
+        "venue": "RSO.BERLIN",
+        "venueUrl": "https://ra.co/clubs/185172",
+        "genres": [
+          "Trance",
+          "Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:58.958661+00:00",
+    "relatedArtists": [
+      {
+        "id": "110712",
+        "name": "RaverPik",
+        "urlSafeName": "raverpik",
+        "contentUrl": "/dj/raverpik"
+      },
+      {
+        "id": "131964",
+        "name": "The Jakob Sister",
+        "urlSafeName": "thejakobsister",
+        "contentUrl": "/dj/thejakobsister"
+      },
+      {
+        "id": "102810",
+        "name": "The Jakob Sisterz",
+        "urlSafeName": "thejakobsisterz",
+        "contentUrl": "/dj/thejakobsisterz"
+      },
+      {
+        "id": "131503",
+        "name": "Blame the Booker",
+        "urlSafeName": "blamethebooker",
+        "contentUrl": "/dj/blamethebooker"
+      },
+      {
+        "id": "109616",
+        "name": "Paraçek",
+        "urlSafeName": "paraçek",
+        "contentUrl": "/dj/paraçek"
+      },
+      {
+        "id": "103763",
+        "name": "Trancemaster Krause",
+        "urlSafeName": "trancemasterkrause",
+        "contentUrl": "/dj/trancemasterkrause"
+      }
+    ]
+  }
+]

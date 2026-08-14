@@ -1,0 +1,69 @@
+[
+  {
+    "artistId": "116568",
+    "name": "Horst Haller",
+    "urlSafeName": "horsthaller",
+    "artistUrl": "https://ra.co/dj/horsthaller",
+    "imageUrl": "https://static.ra.co/images/profiles/square/horsthaller.jpg?dateUpdated=1671617424000",
+    "biography": "By combining an eclectic genre mix  Horst Haller's reenacting our experiences of togetherness in the uniting strength of deep rhythms and heavy percussions.",
+    "country": "Germany",
+    "region": "Berlin",
+    "followerCount": 219,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2355664",
+        "title": "Rebellion der Träumer* X Afterhour Sounds - Glitter and Glue the Soli-Raveatory",
+        "date": "2026-09-19",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2355664",
+        "venue": "gART.n",
+        "venueUrl": "https://ra.co/clubs/187654",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:44.878806+00:00",
+    "relatedArtists": [
+      {
+        "id": "110838",
+        "name": "Frida Darko",
+        "urlSafeName": "fridadarko",
+        "contentUrl": "/dj/fridadarko"
+      },
+      {
+        "id": "126778",
+        "name": "lisa luka",
+        "urlSafeName": "lisa-luka",
+        "contentUrl": "/dj/lisa-luka"
+      },
+      {
+        "id": "101759",
+        "name": "Temple Tears",
+        "urlSafeName": "templetears",
+        "contentUrl": "/dj/templetears"
+      },
+      {
+        "id": "131127",
+        "name": "Ciao 3lla",
+        "urlSafeName": "ciao3lla-2",
+        "contentUrl": "/dj/ciao3lla-2"
+      },
+      {
+        "id": "114875",
+        "name": "bīsu",
+        "urlSafeName": "bisu",
+        "contentUrl": "/dj/bisu"
+      },
+      {
+        "id": "61431",
+        "name": "Annett Gapstream",
+        "urlSafeName": "annettgapstream",
+        "contentUrl": "/dj/annettgapstream"
+      }
+    ]
+  }
+]

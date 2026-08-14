@@ -1,0 +1,73 @@
+[
+  {
+    "artistId": "17244",
+    "name": "Denis Horvat",
+    "urlSafeName": "denishorvat",
+    "artistUrl": "https://ra.co/dj/denishorvat",
+    "imageUrl": "https://static.ra.co/images/profiles/square/denishorvat.jpg?dateUpdated=1777297114357",
+    "biography": "Croatian born and Danish bred. Based in Copenhagen.",
+    "country": "Denmark",
+    "region": "All",
+    "instagram": "https://www.instagram.com/denishorvat",
+    "soundcloud": "https://www.soundcloud.com/denis-horvat",
+    "discogs": "https://www.discogs.com/artist/denis+horvat",
+    "website": "http://denishorvat.com",
+    "followerCount": 10273,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2284200",
+        "title": "The Island Festival 2026",
+        "date": "2026-09-03",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2284200",
+        "venue": "Obonjan",
+        "venueUrl": "https://ra.co/clubs/119514",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:08.949511+00:00",
+    "relatedArtists": [
+      {
+        "id": "698",
+        "name": "Âme",
+        "urlSafeName": "ame",
+        "contentUrl": "/dj/ame"
+      },
+      {
+        "id": "14523",
+        "name": "Tale Of Us",
+        "urlSafeName": "taleofus",
+        "contentUrl": "/dj/taleofus"
+      },
+      {
+        "id": "85239",
+        "name": "Colyn",
+        "urlSafeName": "colyn",
+        "contentUrl": "/dj/colyn"
+      },
+      {
+        "id": "3077",
+        "name": "Alex Niggemann",
+        "urlSafeName": "alexniggemann",
+        "contentUrl": "/dj/alexniggemann"
+      },
+      {
+        "id": "54972",
+        "name": "Kevin de Vries",
+        "urlSafeName": "kevindevries",
+        "contentUrl": "/dj/kevindevries"
+      },
+      {
+        "id": "35029",
+        "name": "Rampue",
+        "urlSafeName": "rampue",
+        "contentUrl": "/dj/rampue"
+      }
+    ]
+  }
+]

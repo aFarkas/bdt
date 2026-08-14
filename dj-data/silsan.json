@@ -1,0 +1,69 @@
+[
+  {
+    "artistId": "113055",
+    "name": "SILSAN",
+    "urlSafeName": "silsan",
+    "artistUrl": "https://ra.co/dj/silsan",
+    "imageUrl": "https://static.ra.co/images/profiles/square/silsan.jpg?dateUpdated=1743629046947",
+    "biography": "SILSAN (DJ and producer from Munich, Germany)",
+    "country": "Germany",
+    "region": "Munich",
+    "facebook": "https://www.facebook.com/silsan.music",
+    "instagram": "https://www.instagram.com/silsan.music",
+    "soundcloud": "https://www.soundcloud.com/silsanmusic",
+    "website": "http://www.silsan.de",
+    "followerCount": 111,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2424432",
+        "title": "Wilde Möhre Festival 2026",
+        "date": "2026-08-21",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2424432",
+        "venue": "Wilde Möhre Festival - Göritz 5, 03116 Drebkau",
+        "venueUrl": "https://ra.co/clubs/168540"
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:05.937181+00:00",
+    "relatedArtists": [
+      {
+        "id": "114698",
+        "name": "Lazykid",
+        "urlSafeName": "lazykid",
+        "contentUrl": "/dj/lazykid"
+      },
+      {
+        "id": "60292",
+        "name": "Moritz Butschek",
+        "urlSafeName": "moritzbutschek",
+        "contentUrl": "/dj/moritzbutschek"
+      },
+      {
+        "id": "131127",
+        "name": "Ciao 3lla",
+        "urlSafeName": "ciao3lla-2",
+        "contentUrl": "/dj/ciao3lla-2"
+      },
+      {
+        "id": "134289",
+        "name": "Jan Minnerup",
+        "urlSafeName": "janminnerup",
+        "contentUrl": "/dj/janminnerup"
+      },
+      {
+        "id": "50106",
+        "name": "Chris Bau",
+        "urlSafeName": "chrisbau",
+        "contentUrl": "/dj/chrisbau"
+      },
+      {
+        "id": "134503",
+        "name": "Wanda Wild",
+        "urlSafeName": "wandawild",
+        "contentUrl": "/dj/wandawild"
+      }
+    ]
+  }
+]

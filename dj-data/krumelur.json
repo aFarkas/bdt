@@ -1,0 +1,73 @@
+[
+  {
+    "artistId": "145835",
+    "name": "Krumelur",
+    "urlSafeName": "krumelur",
+    "artistUrl": "https://ra.co/dj/krumelur",
+    "imageUrl": "https://static.ra.co/images/profiles/square/krumelur.jpg?dateUpdated=1720705122000",
+    "biography": "Krumelur has helped sculpt and define the minimal psytrance, dark progressive scene since the early 00's, with era-defining releases and performances. With the third full length album just out on Zenon Records, Krumelur is in full flow mode.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/krumelurism",
+    "instagram": "https://www.instagram.com/i_am_krumelur",
+    "soundcloud": "https://www.soundcloud.com/krumelur",
+    "discogs": "https://www.discogs.com/artist/23199-Krumelur",
+    "bandcamp": "https://krumelur.bandcamp.com",
+    "followerCount": 96,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2396020",
+        "title": "Gravitate Festival",
+        "date": "2026-08-27",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2396020",
+        "venue": "Herdade dos Mocissos, Alandroal",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:59.270090+00:00",
+    "relatedArtists": [
+      {
+        "id": "8382",
+        "name": "Ash Roy",
+        "urlSafeName": "ashroy",
+        "contentUrl": "/dj/ashroy"
+      },
+      {
+        "id": "79282",
+        "name": "HypoGeo",
+        "urlSafeName": "hypogeo",
+        "contentUrl": "/dj/hypogeo"
+      },
+      {
+        "id": "34301",
+        "name": "Breger",
+        "urlSafeName": "breger",
+        "contentUrl": "/dj/breger"
+      },
+      {
+        "id": "84364",
+        "name": "Nanoplex",
+        "urlSafeName": "nanoplex",
+        "contentUrl": "/dj/nanoplex"
+      },
+      {
+        "id": "89963",
+        "name": "Ajja",
+        "urlSafeName": "ajja",
+        "contentUrl": "/dj/ajja"
+      },
+      {
+        "id": "43300",
+        "name": "Sofus Forsberg",
+        "urlSafeName": "sofusforsberg",
+        "contentUrl": "/dj/sofusforsberg"
+      }
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "artistId": "96257",
+    "name": "Najesh & Artišoko",
+    "urlSafeName": "najeshartisoko",
+    "artistUrl": "https://ra.co/dj/najeshartisoko",
+    "imageUrl": "https://static.ra.co/images/profiles/najeshartisoko.jpg?dateUpdated=1579541469000",
+    "biography": "Downtempo artist duo from Bern, Switzerland.",
+    "country": "Switzerland",
+    "region": "Bern",
+    "facebook": "https://www.facebook.com/najeshandartisoko",
+    "instagram": "https://www.instagram.com/najesh_and_artisoko",
+    "soundcloud": "https://www.soundcloud.com/najesh_and_artisoko",
+    "followerCount": 48,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:18.172069+00:00",
+    "relatedArtists": [
+      {
+        "id": "85955",
+        "name": "tadoh",
+        "urlSafeName": "tadoh",
+        "contentUrl": "/dj/tadoh"
+      },
+      {
+        "id": "35549",
+        "name": "Stavroz",
+        "urlSafeName": "stavroz",
+        "contentUrl": "/dj/stavroz"
+      },
+      {
+        "id": "76035",
+        "name": "Arutani",
+        "urlSafeName": "arutani",
+        "contentUrl": "/dj/arutani"
+      },
+      {
+        "id": "96346",
+        "name": "O/Y",
+        "urlSafeName": "oyberlin",
+        "contentUrl": "/dj/oyberlin"
+      },
+      {
+        "id": "110838",
+        "name": "Frida Darko",
+        "urlSafeName": "fridadarko",
+        "contentUrl": "/dj/fridadarko"
+      },
+      {
+        "id": "10320",
+        "name": "Playlove",
+        "urlSafeName": "playlove",
+        "contentUrl": "/dj/playlove"
+      }
+    ]
+  }
+]

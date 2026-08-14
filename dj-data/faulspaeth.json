@@ -1,0 +1,39 @@
+[
+  {
+    "artistId": "116215",
+    "name": "Faul & Spaeth",
+    "urlSafeName": "faulspaeth",
+    "artistUrl": "https://ra.co/dj/faulspaeth",
+    "imageUrl": "https://static.ra.co/images/profiles/square/faulspaeth.jpg?dateUpdated=1670492587000",
+    "country": "Germany",
+    "region": "Leipzig",
+    "facebook": "https://www.facebook.com/faulundspaeth",
+    "instagram": "https://www.instagram.com/faulundspaeth",
+    "soundcloud": "https://www.soundcloud.com/faulspaeth",
+    "bandcamp": "https://faulspaeth.bandcamp.com",
+    "followerCount": 34,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:35.589155+00:00",
+    "relatedArtists": [
+      {
+        "id": "73082",
+        "name": "Nixe",
+        "urlSafeName": "nixe",
+        "contentUrl": "/dj/nixe"
+      },
+      {
+        "id": "34877",
+        "name": "Pauli Pocket",
+        "urlSafeName": "paulipocket",
+        "contentUrl": "/dj/paulipocket"
+      },
+      {
+        "id": "66744",
+        "name": "Mimi Love",
+        "urlSafeName": "mimilove",
+        "contentUrl": "/dj/mimilove"
+      }
+    ]
+  }
+]

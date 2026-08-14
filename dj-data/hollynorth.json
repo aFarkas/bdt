@@ -1,0 +1,53 @@
+[
+  {
+    "artistId": "72327",
+    "name": "Holly North",
+    "urlSafeName": "hollynorth",
+    "artistUrl": "https://ra.co/dj/hollynorth",
+    "imageUrl": "https://static.ra.co/images/profiles/square/hollynorth.jpg?dateUpdated=1782067819873",
+    "biography": "Rising live-act Holly North is quickly making a mark on the electronic scene with a unique and genre bending sound.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/hollynorthmusic",
+    "instagram": "https://www.instagram.com/hollynrth",
+    "soundcloud": "https://www.soundcloud.com/hollynorth",
+    "bandcamp": "https://hollynorth.bandcamp.com",
+    "website": "http://linktr.ee/hollynorth",
+    "followerCount": 893,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:52.931791+00:00",
+    "relatedArtists": [
+      {
+        "id": "47162",
+        "name": "Kalipo",
+        "urlSafeName": "kalipo",
+        "contentUrl": "/dj/kalipo"
+      },
+      {
+        "id": "10576",
+        "name": "Christian Löffler",
+        "urlSafeName": "christianloffler",
+        "contentUrl": "/dj/christianloffler"
+      },
+      {
+        "id": "127985",
+        "name": "J.WOCKENFUSS",
+        "urlSafeName": "j.wockenfuss",
+        "contentUrl": "/dj/j.wockenfuss"
+      },
+      {
+        "id": "1984",
+        "name": "Stimming",
+        "urlSafeName": "stimming",
+        "contentUrl": "/dj/stimming"
+      },
+      {
+        "id": "133481",
+        "name": "d.otter",
+        "urlSafeName": "d.otter",
+        "contentUrl": "/dj/d.otter"
+      }
+    ]
+  }
+]

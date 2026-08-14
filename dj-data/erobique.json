@@ -1,0 +1,66 @@
+[
+  {
+    "artistId": "37020",
+    "name": "Erobique",
+    "urlSafeName": "erobique",
+    "artistUrl": "https://ra.co/dj/erobique",
+    "imageUrl": "https://static.ra.co/images/profiles/erobique.jpg?dateUpdated=1346171664000",
+    "country": "Germany",
+    "region": "Hamburg",
+    "soundcloud": "https://www.soundcloud.com/erobique-1",
+    "discogs": "https://www.discogs.com/artist/Erobique",
+    "followerCount": 2464,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2458325",
+        "title": "Erobique",
+        "date": "2026-10-29",
+        "startTime": "20:00",
+        "eventUrl": "https://ra.co/events/2458325",
+        "venue": "Distillery",
+        "venueUrl": "https://ra.co/clubs/5913"
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:41.735145+00:00",
+    "relatedArtists": [
+      {
+        "id": "3924",
+        "name": "Empro",
+        "urlSafeName": "empro",
+        "contentUrl": "/dj/empro"
+      },
+      {
+        "id": "955",
+        "name": "Mathias Kaden",
+        "urlSafeName": "mathiaskaden",
+        "contentUrl": "/dj/mathiaskaden"
+      },
+      {
+        "id": "8982",
+        "name": "RSS Disco",
+        "urlSafeName": "rssdisco",
+        "contentUrl": "/dj/rssdisco"
+      },
+      {
+        "id": "6557",
+        "name": "Session Victim",
+        "urlSafeName": "sessionvictim",
+        "contentUrl": "/dj/sessionvictim"
+      },
+      {
+        "id": "277",
+        "name": "Tiefschwarz",
+        "urlSafeName": "tiefschwarz",
+        "contentUrl": "/dj/tiefschwarz"
+      },
+      {
+        "id": "38662",
+        "name": "Grizzly",
+        "urlSafeName": "grizzly",
+        "contentUrl": "/dj/grizzly"
+      }
+    ]
+  }
+]

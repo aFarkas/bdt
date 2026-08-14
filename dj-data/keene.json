@@ -1,0 +1,72 @@
+[
+  {
+    "artistId": "25931",
+    "name": "KEENE",
+    "urlSafeName": "keene",
+    "artistUrl": "https://ra.co/dj/keene",
+    "imageUrl": "https://static.ra.co/images/profiles/square/keene.jpg?dateUpdated=1781559670970",
+    "biography": "Berlín based Panamanian brothers who have released on labels like Connected, Get Physical and Exploited, run their own Cacao Records imprint and joined the Watergate Crew since the end of 2018.",
+    "country": "Panama",
+    "region": "All",
+    "facebook": "https://www.facebook.com/duokeene",
+    "instagram": "https://www.instagram.com/Duokeene",
+    "soundcloud": "https://www.soundcloud.com/duokeene",
+    "bandcamp": "https://cacaorecords.bandcamp.com",
+    "website": "https://music.cacaorecords.com/duokeene",
+    "followerCount": 571,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2492317",
+        "title": "Late Night Music presents: Maceo Plex",
+        "date": "2026-11-21",
+        "startTime": "21:00",
+        "eventUrl": "https://ra.co/events/2492317",
+        "venue": "TBA - Aurora @ Soho City Center",
+        "genres": [
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:44.811791+00:00",
+    "relatedArtists": [
+      {
+        "id": "64991",
+        "name": "Gio Vellojin",
+        "urlSafeName": "giovellojin-pa",
+        "contentUrl": "/dj/giovellojin-pa"
+      },
+      {
+        "id": "11540",
+        "name": "Leo Perez",
+        "urlSafeName": "leoperez",
+        "contentUrl": "/dj/leoperez"
+      },
+      {
+        "id": "46106",
+        "name": "George Olmos",
+        "urlSafeName": "georgeolmos",
+        "contentUrl": "/dj/georgeolmos"
+      },
+      {
+        "id": "72176",
+        "name": "JAMIIE",
+        "urlSafeName": "jamiie",
+        "contentUrl": "/dj/jamiie"
+      },
+      {
+        "id": "31968",
+        "name": "Glenn Gonzalez",
+        "urlSafeName": "glenngonzalez",
+        "contentUrl": "/dj/glenngonzalez"
+      },
+      {
+        "id": "51904",
+        "name": "Hyenah",
+        "urlSafeName": "hyenah",
+        "contentUrl": "/dj/hyenah"
+      }
+    ]
+  }
+]

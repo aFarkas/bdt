@@ -1,0 +1,95 @@
+[
+  {
+    "artistId": "72368",
+    "name": "Sarah Wild",
+    "urlSafeName": "sarahwild",
+    "artistUrl": "https://ra.co/dj/sarahwild",
+    "imageUrl": "https://static.ra.co/images/profiles/square/sarahwild.jpg?dateUpdated=1552786200153",
+    "biography": "House Music!",
+    "country": "Germany",
+    "region": "Jena",
+    "facebook": "https://www.facebook.com/gutzeitsarah",
+    "instagram": "https://www.instagram.com/sarahwild_music",
+    "soundcloud": "https://www.soundcloud.com/wildsarah",
+    "bandcamp": "https://midnight-operators.bandcamp.com",
+    "followerCount": 923,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2390196",
+        "title": "komm schon Alter - Das Mini Festival",
+        "date": "2026-08-22",
+        "startTime": "13:00",
+        "eventUrl": "https://ra.co/events/2390196",
+        "venue": "Thuishaven",
+        "venueUrl": "https://ra.co/clubs/109027",
+        "genres": [
+          "Tech House",
+          "Deep House"
+        ]
+      },
+      {
+        "eventId": "2404353",
+        "title": "Until We Meet Again - Christian Löffler LIVE I Köln (Open Air)",
+        "date": "2026-09-05",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2404353",
+        "venue": "Südbrücke Open Air",
+        "venueUrl": "https://ra.co/clubs/288590"
+      },
+      {
+        "eventId": "2466280",
+        "title": "THE OTHER SIDE OPEN AIR 2026",
+        "date": "2026-09-05",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2466280",
+        "venue": "Houtrijk",
+        "venueUrl": "https://ra.co/clubs/201863",
+        "genres": [
+          "House",
+          "Tech House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:13.666454+00:00",
+    "relatedArtists": [
+      {
+        "id": "34877",
+        "name": "Pauli Pocket",
+        "urlSafeName": "paulipocket",
+        "contentUrl": "/dj/paulipocket"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "66744",
+        "name": "Mimi Love",
+        "urlSafeName": "mimilove",
+        "contentUrl": "/dj/mimilove"
+      },
+      {
+        "id": "90109",
+        "name": "Kotoe",
+        "urlSafeName": "kotoe",
+        "contentUrl": "/dj/kotoe"
+      },
+      {
+        "id": "67207",
+        "name": "Franca",
+        "urlSafeName": "franca-de",
+        "contentUrl": "/dj/franca-de"
+      },
+      {
+        "id": "34712",
+        "name": "Heimlich Knüller",
+        "urlSafeName": "heimlichknuller",
+        "contentUrl": "/dj/heimlichknuller"
+      }
+    ]
+  }
+]

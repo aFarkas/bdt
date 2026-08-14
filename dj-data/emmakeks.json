@@ -1,0 +1,71 @@
+[
+  {
+    "artistId": "155392",
+    "name": "Emma Keks",
+    "urlSafeName": "emmakeks",
+    "artistUrl": "https://ra.co/dj/emmakeks",
+    "imageUrl": "https://static.ra.co/images/profiles/square/emmakeks.jpg?dateUpdated=1736416787000",
+    "biography": "Emma Keks\nBerlin based DJ\nTech house\nDeep tech\nTechno",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/Emma.keks.music",
+    "soundcloud": "https://www.soundcloud.com/emmakeksmusic",
+    "followerCount": 22,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2511852",
+        "title": "Renate Klubnacht + Open Air (Free Entry) line-up curated by Lunacy Berlin",
+        "date": "2026-08-21",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2511852",
+        "venue": "Renate",
+        "venueUrl": "https://ra.co/clubs/8556",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:52.680056+00:00",
+    "relatedArtists": [
+      {
+        "id": "70475",
+        "name": "Stephan Licha",
+        "urlSafeName": "stephanlicha",
+        "contentUrl": "/dj/stephanlicha"
+      },
+      {
+        "id": "168147",
+        "name": "Licha",
+        "urlSafeName": "licha",
+        "contentUrl": "/dj/licha"
+      },
+      {
+        "id": "76886",
+        "name": "Cyranotaurus Cortex",
+        "urlSafeName": "cyranotauruscortex",
+        "contentUrl": "/dj/cyranotauruscortex"
+      },
+      {
+        "id": "51897",
+        "name": "Goldenaxe",
+        "urlSafeName": "goldenaxe",
+        "contentUrl": "/dj/goldenaxe"
+      },
+      {
+        "id": "57080",
+        "name": "Freudenthal",
+        "urlSafeName": "freudenthal-de",
+        "contentUrl": "/dj/freudenthal-de"
+      },
+      {
+        "id": "133616",
+        "name": "Don Rogall",
+        "urlSafeName": "donrogall",
+        "contentUrl": "/dj/donrogall"
+      }
+    ]
+  }
+]

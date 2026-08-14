@@ -1,0 +1,71 @@
+[
+  {
+    "artistId": "50598",
+    "name": "K.EULE",
+    "urlSafeName": "keule-de",
+    "artistUrl": "https://ra.co/dj/keule-de",
+    "imageUrl": "https://static.ra.co/images/profiles/square/keule-de.jpg?dateUpdated=1764701048070",
+    "biography": "Founder and label head of VANTA.NYX / Eulennest / nest.box / VOLTAGE. / 1/2 part of 2komponentenkleber",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/k.eule_berlin",
+    "soundcloud": "https://www.soundcloud.com/k-eule",
+    "followerCount": 102,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2500826",
+        "title": "VOID x Vanta.nyx VI with Ødium, Gabrielle, kutscher, K.EULE, Section 63 (UK), Aynaet, Shurui",
+        "date": "2026-08-22",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2500826",
+        "venue": "Void Club",
+        "venueUrl": "https://ra.co/clubs/106495",
+        "genres": [
+          "Drum & Bass",
+          "Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:50.964381+00:00",
+    "relatedArtists": [
+      {
+        "id": "76875",
+        "name": "Mr. Propellerhead",
+        "urlSafeName": "mrpropellerhead",
+        "contentUrl": "/dj/mrpropellerhead"
+      },
+      {
+        "id": "88552",
+        "name": "DE.fine",
+        "urlSafeName": "define",
+        "contentUrl": "/dj/define"
+      },
+      {
+        "id": "94325",
+        "name": "Oscar Wandel",
+        "urlSafeName": "oscarwandel",
+        "contentUrl": "/dj/oscarwandel"
+      },
+      {
+        "id": "34603",
+        "name": "Upzet",
+        "urlSafeName": "upzet",
+        "contentUrl": "/dj/upzet"
+      },
+      {
+        "id": "70727",
+        "name": "Memo.",
+        "urlSafeName": "memo",
+        "contentUrl": "/dj/memo"
+      },
+      {
+        "id": "78246",
+        "name": "Fredzen",
+        "urlSafeName": "fredzen",
+        "contentUrl": "/dj/fredzen"
+      }
+    ]
+  }
+]

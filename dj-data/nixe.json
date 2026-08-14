@@ -1,0 +1,56 @@
+[
+  {
+    "artistId": "73082",
+    "name": "Nixe",
+    "urlSafeName": "nixe",
+    "artistUrl": "https://ra.co/dj/nixe",
+    "imageUrl": "https://static.ra.co/images/profiles/nixe.jpg?dateUpdated=1517905306570",
+    "biography": "[ˈnɪksə]",
+    "country": "Germany",
+    "region": "Mecklenburg-Vorpommern",
+    "facebook": "https://www.facebook.com/jNIXE",
+    "soundcloud": "https://www.soundcloud.com/ju_nixe",
+    "followerCount": 69,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:20.123870+00:00",
+    "relatedArtists": [
+      {
+        "id": "116215",
+        "name": "Faul & Spaeth",
+        "urlSafeName": "faulspaeth",
+        "contentUrl": "/dj/faulspaeth"
+      },
+      {
+        "id": "72865",
+        "name": "Gina Sabatini",
+        "urlSafeName": "ginasabatini",
+        "contentUrl": "/dj/ginasabatini"
+      },
+      {
+        "id": "44477",
+        "name": "Baba The Knife",
+        "urlSafeName": "babatheknife",
+        "contentUrl": "/dj/babatheknife"
+      },
+      {
+        "id": "110838",
+        "name": "Frida Darko",
+        "urlSafeName": "fridadarko",
+        "contentUrl": "/dj/fridadarko"
+      },
+      {
+        "id": "94516",
+        "name": "Alma Linda",
+        "urlSafeName": "almalinda",
+        "contentUrl": "/dj/almalinda"
+      },
+      {
+        "id": "32442",
+        "name": "Schmeckefuchs",
+        "urlSafeName": "schmeckefuchs",
+        "contentUrl": "/dj/schmeckefuchs"
+      }
+    ]
+  }
+]

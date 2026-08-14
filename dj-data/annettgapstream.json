@@ -1,0 +1,58 @@
+[
+  {
+    "artistId": "61431",
+    "name": "Annett Gapstream",
+    "urlSafeName": "annettgapstream",
+    "artistUrl": "https://ra.co/dj/annettgapstream",
+    "imageUrl": "https://static.ra.co/images/profiles/square/annettgapstream.jpg?dateUpdated=1540339200000",
+    "biography": "Melodic.\nDeep.\nImpulsive.\nAnd a little Dark.\nThat’s her vision and interpretation of Techno.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/annettgapstream",
+    "instagram": "https://www.instagram.com/annettgapstream",
+    "soundcloud": "https://www.soundcloud.com/annettgapstream",
+    "website": "http://www.annettgapstream.de",
+    "followerCount": 553,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:16.637579+00:00",
+    "relatedArtists": [
+      {
+        "id": "44477",
+        "name": "Baba The Knife",
+        "urlSafeName": "babatheknife",
+        "contentUrl": "/dj/babatheknife"
+      },
+      {
+        "id": "110838",
+        "name": "Frida Darko",
+        "urlSafeName": "fridadarko",
+        "contentUrl": "/dj/fridadarko"
+      },
+      {
+        "id": "72368",
+        "name": "Sarah Wild",
+        "urlSafeName": "sarahwild",
+        "contentUrl": "/dj/sarahwild"
+      },
+      {
+        "id": "694",
+        "name": "Oliver Koletzki",
+        "urlSafeName": "oliverkoletzki",
+        "contentUrl": "/dj/oliverkoletzki"
+      },
+      {
+        "id": "110836",
+        "name": "Elias Doré",
+        "urlSafeName": "eliasdore",
+        "contentUrl": "/dj/eliasdore"
+      },
+      {
+        "id": "90109",
+        "name": "Kotoe",
+        "urlSafeName": "kotoe",
+        "contentUrl": "/dj/kotoe"
+      }
+    ]
+  }
+]

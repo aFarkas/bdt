@@ -1,0 +1,52 @@
+[
+  {
+    "artistId": "43183",
+    "name": "Alexskyspirit",
+    "urlSafeName": "alexskyspirit",
+    "artistUrl": "https://ra.co/dj/alexskyspirit",
+    "imageUrl": "https://static.ra.co/images/profiles/square/alexskyspirit.jpg?dateUpdated=1769261369963",
+    "biography": "Creating tools for mental rave.",
+    "country": "Greece",
+    "region": "All",
+    "facebook": "https://www.facebook.com/alexskyspiritOfficial",
+    "instagram": "https://www.instagram.com/alexskyspirit",
+    "soundcloud": "https://www.soundcloud.com/alexskyspirit",
+    "bandcamp": "https://alexskyspirit.bandcamp.com",
+    "followerCount": 292,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:13.183672+00:00",
+    "relatedArtists": [
+      {
+        "id": "60404",
+        "name": "Spy.K",
+        "urlSafeName": "spyk",
+        "contentUrl": "/dj/spyk"
+      },
+      {
+        "id": "72908",
+        "name": "Fac3less",
+        "urlSafeName": "fac3less",
+        "contentUrl": "/dj/fac3less"
+      },
+      {
+        "id": "69622",
+        "name": "Black Audio",
+        "urlSafeName": "blackaudio",
+        "contentUrl": "/dj/blackaudio"
+      },
+      {
+        "id": "653",
+        "name": "Christian Cambas",
+        "urlSafeName": "christiancambas",
+        "contentUrl": "/dj/christiancambas"
+      },
+      {
+        "id": "10208",
+        "name": "JMP",
+        "urlSafeName": "jmp",
+        "contentUrl": "/dj/jmp"
+      }
+    ]
+  }
+]

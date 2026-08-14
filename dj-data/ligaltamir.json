@@ -1,0 +1,91 @@
+[
+  {
+    "artistId": "113461",
+    "name": "Ligal Tamir",
+    "urlSafeName": "ligaltamir",
+    "artistUrl": "https://ra.co/dj/ligaltamir",
+    "imageUrl": "https://static.ra.co/images/profiles/square/ligaltamir.jpg?dateUpdated=1664206104000",
+    "biography": "Berlin based genre hopper- all things House, Indie Dance, Dark Disco and Electronica.",
+    "instagram": "https://www.instagram.com/ligal.t",
+    "soundcloud": "https://www.soundcloud.com/ligal-tamir",
+    "followerCount": 54,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2424432",
+        "title": "Wilde Möhre Festival 2026",
+        "date": "2026-08-21",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2424432",
+        "venue": "Wilde Möhre Festival - Göritz 5, 03116 Drebkau",
+        "venueUrl": "https://ra.co/clubs/168540"
+      },
+      {
+        "eventId": "2499799",
+        "title": "Bambule (House & Techno, 80s, 90s, Pop, Hip Hop)",
+        "date": "2026-08-22",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2499799",
+        "venue": "Cassiopeia",
+        "venueUrl": "https://ra.co/clubs/13013",
+        "genres": [
+          "House",
+          "Pop"
+        ]
+      },
+      {
+        "eventId": "2512711",
+        "title": "Hoch hinaus mit Afterhour Sounds - Welcome back arkadiusz. Edition",
+        "date": "2026-08-22",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2512711",
+        "venue": "Klunkerkranich",
+        "venueUrl": "https://ra.co/clubs/77598",
+        "genres": [
+          "House",
+          "Tech House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:57.149679+00:00",
+    "relatedArtists": [
+      {
+        "id": "122016",
+        "name": "LIZZN",
+        "urlSafeName": "lizzn",
+        "contentUrl": "/dj/lizzn"
+      },
+      {
+        "id": "86240",
+        "name": "Kaiser KuBa",
+        "urlSafeName": "kaiserkuba",
+        "contentUrl": "/dj/kaiserkuba"
+      },
+      {
+        "id": "88136",
+        "name": "Fonzy",
+        "urlSafeName": "fonzy",
+        "contentUrl": "/dj/fonzy"
+      },
+      {
+        "id": "125954",
+        "name": "Acid Foxy",
+        "urlSafeName": "acidfoxy",
+        "contentUrl": "/dj/acidfoxy"
+      },
+      {
+        "id": "161862",
+        "name": "AREA 101",
+        "urlSafeName": "area101",
+        "contentUrl": "/dj/area101"
+      },
+      {
+        "id": "161943",
+        "name": "Inch of Shadow",
+        "urlSafeName": "inchofshadow",
+        "contentUrl": "/dj/inchofshadow"
+      }
+    ]
+  }
+]

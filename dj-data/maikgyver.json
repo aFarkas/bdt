@@ -1,0 +1,80 @@
+[
+  {
+    "artistId": "40197",
+    "name": "Maik Gyver",
+    "urlSafeName": "maikgyver",
+    "artistUrl": "https://ra.co/dj/maikgyver",
+    "imageUrl": "https://static.ra.co/images/profiles/maikgyver.jpg?dateUpdated=1411520181987",
+    "biography": "Maik Gyver is a Berlin based DJ and a member of Freudentaumel - a party organizing crew, that played at the most locations of Berlin (Kater Holzig, Salon zur Wilden Renate, Ritter Butzke, Rummels Bucht ...). \nHis different music styles and his mixing..",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/maikgyverultimatewarrior",
+    "soundcloud": "https://www.soundcloud.com/maikgyver",
+    "followerCount": 60,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2505237",
+        "title": "Freudentaumel x QS1",
+        "date": "2026-08-28",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2505237",
+        "venue": "Jonny Knüppel",
+        "venueUrl": "https://ra.co/clubs/105642"
+      },
+      {
+        "eventId": "2449551",
+        "title": "Small Great House 'September Edition' (Open Air + Indoor) 19 Hours",
+        "date": "2026-09-05",
+        "startTime": "15:00",
+        "eventUrl": "https://ra.co/events/2449551",
+        "venue": "OXI",
+        "venueUrl": "https://ra.co/clubs/184646",
+        "genres": [
+          "House",
+          "Disco"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:26.903498+00:00",
+    "relatedArtists": [
+      {
+        "id": "34712",
+        "name": "Heimlich Knüller",
+        "urlSafeName": "heimlichknuller",
+        "contentUrl": "/dj/heimlichknuller"
+      },
+      {
+        "id": "27472",
+        "name": "Niconé",
+        "urlSafeName": "nicone",
+        "contentUrl": "/dj/nicone"
+      },
+      {
+        "id": "59109",
+        "name": "Prismode",
+        "urlSafeName": "prismode-de",
+        "contentUrl": "/dj/prismode-de"
+      },
+      {
+        "id": "48613",
+        "name": "Solvane",
+        "urlSafeName": "solvane",
+        "contentUrl": "/dj/solvane"
+      },
+      {
+        "id": "33436",
+        "name": "Markus Klee",
+        "urlSafeName": "markusklee",
+        "contentUrl": "/dj/markusklee"
+      },
+      {
+        "id": "50164",
+        "name": "Chris Hanke",
+        "urlSafeName": "chrishanke",
+        "contentUrl": "/dj/chrishanke"
+      }
+    ]
+  }
+]

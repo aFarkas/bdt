@@ -1,0 +1,85 @@
+[
+  {
+    "artistId": "130161",
+    "name": "Maria Theresia von Eberg",
+    "urlSafeName": "mariatheresiavoneberg",
+    "artistUrl": "https://ra.co/dj/mariatheresiavoneberg",
+    "imageUrl": "https://static.ra.co/images/profiles/square/mariatheresiavoneberg.jpg?dateUpdated=1696353359000",
+    "biography": "Bouncy Down- to Midtempo tunes from 105-116 bpm.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/mariatheresiavoneberg",
+    "instagram": "https://www.instagram.com/mariatheresiavoneberg",
+    "soundcloud": "https://www.soundcloud.com/QbXPdJM5pFnh7sf4A",
+    "followerCount": 51,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2509115",
+        "title": "Free Open Air: Schmeckt auf Eis x 44 Hertz",
+        "date": "2026-08-22",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2509115",
+        "venue": "Cassiopeia",
+        "venueUrl": "https://ra.co/clubs/13013",
+        "genres": [
+          "House",
+          "Tech House"
+        ]
+      },
+      {
+        "eventId": "2355664",
+        "title": "Rebellion der Träumer* X Afterhour Sounds - Glitter and Glue the Soli-Raveatory",
+        "date": "2026-09-19",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2355664",
+        "venue": "gART.n",
+        "venueUrl": "https://ra.co/clubs/187654",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:05.336928+00:00",
+    "relatedArtists": [
+      {
+        "id": "127985",
+        "name": "J.WOCKENFUSS",
+        "urlSafeName": "j.wockenfuss",
+        "contentUrl": "/dj/j.wockenfuss"
+      },
+      {
+        "id": "126778",
+        "name": "lisa luka",
+        "urlSafeName": "lisa-luka",
+        "contentUrl": "/dj/lisa-luka"
+      },
+      {
+        "id": "116178",
+        "name": "Corios",
+        "urlSafeName": "corios",
+        "contentUrl": "/dj/corios"
+      },
+      {
+        "id": "94937",
+        "name": "Urem",
+        "urlSafeName": "urem",
+        "contentUrl": "/dj/urem"
+      },
+      {
+        "id": "6785",
+        "name": "Francesca",
+        "urlSafeName": "francesca",
+        "contentUrl": "/dj/francesca"
+      },
+      {
+        "id": "117383",
+        "name": "LEENI",
+        "urlSafeName": "leeni",
+        "contentUrl": "/dj/leeni"
+      }
+    ]
+  }
+]

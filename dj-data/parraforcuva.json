@@ -1,0 +1,115 @@
+[
+  {
+    "artistId": "42683",
+    "name": "Parra for Cuva",
+    "urlSafeName": "parraforcuva",
+    "artistUrl": "https://ra.co/dj/parraforcuva",
+    "imageUrl": "https://static.ra.co/images/profiles/parraforcuva.jpg?dateUpdated=1368446050190",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/pages/Parra-for-Cuva/230124953719759",
+    "soundcloud": "https://www.soundcloud.com/parraforcuva",
+    "followerCount": 29113,
+    "upcomingEventsCount": 10,
+    "upcomingEvents": [
+      {
+        "eventId": "2384488",
+        "title": "Electroclette",
+        "date": "2026-08-22",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2384488",
+        "venue": "Verbier",
+        "venueUrl": "https://ra.co/clubs/168943",
+        "genres": [
+          "Electro"
+        ]
+      },
+      {
+        "eventId": "2316185",
+        "title": "Voodoo Village 2026",
+        "date": "2026-09-11",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2316185",
+        "venue": "TBA",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2395959",
+        "title": "Supernova",
+        "date": "2026-09-12",
+        "startTime": "18:00",
+        "eventUrl": "https://ra.co/events/2395959",
+        "venue": "Akasha Las Dalias Club - Ibiza",
+        "venueUrl": "https://ra.co/clubs/192039"
+      },
+      {
+        "eventId": "2413156",
+        "title": "EDEN LIVE presents Parra for Cuva",
+        "date": "2026-09-24",
+        "startTime": "20:00",
+        "eventUrl": "https://ra.co/events/2413156",
+        "venue": "Vrachon Theater",
+        "venueUrl": "https://ra.co/clubs/291305",
+        "genres": [
+          "Deep House",
+          "Electronica"
+        ]
+      },
+      {
+        "eventId": "2357584",
+        "title": "Parra for Cuva",
+        "date": "2026-09-29",
+        "startTime": "20:00",
+        "eventUrl": "https://ra.co/events/2357584",
+        "venue": "Docks",
+        "venueUrl": "https://ra.co/clubs/33557",
+        "genres": [
+          "Electro"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:00.453700+00:00",
+    "relatedArtists": [
+      {
+        "id": "10576",
+        "name": "Christian Löffler",
+        "urlSafeName": "christianloffler",
+        "contentUrl": "/dj/christianloffler"
+      },
+      {
+        "id": "35549",
+        "name": "Stavroz",
+        "urlSafeName": "stavroz",
+        "contentUrl": "/dj/stavroz"
+      },
+      {
+        "id": "60749",
+        "name": "Oceanvs Orientalis",
+        "urlSafeName": "oceanvsorientalis",
+        "contentUrl": "/dj/oceanvsorientalis"
+      },
+      {
+        "id": "35029",
+        "name": "Rampue",
+        "urlSafeName": "rampue",
+        "contentUrl": "/dj/rampue"
+      },
+      {
+        "id": "38800",
+        "name": "Viken Arman",
+        "urlSafeName": "vikenarman",
+        "contentUrl": "/dj/vikenarman"
+      },
+      {
+        "id": "38455",
+        "name": "HVOB",
+        "urlSafeName": "hvob",
+        "contentUrl": "/dj/hvob"
+      }
+    ]
+  }
+]

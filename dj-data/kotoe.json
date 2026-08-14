@@ -1,0 +1,71 @@
+[
+  {
+    "artistId": "90109",
+    "name": "Kotoe",
+    "urlSafeName": "kotoe",
+    "artistUrl": "https://ra.co/dj/kotoe",
+    "imageUrl": "https://static.ra.co/images/profiles/kotoe.jpg?dateUpdated=1559649039000",
+    "biography": "The cultural mix and the influences from Berlin`s electronic scene are the result of KOTOE’s musical work where she takes textures from the Asian culture and South American sounds mixed with dark beats and her own voice.",
+    "country": "Brazil",
+    "region": "Sao Paulo",
+    "facebook": "https://www.facebook.com/kotoek",
+    "instagram": "https://www.instagram.com/kotoekk",
+    "soundcloud": "https://www.soundcloud.com/kotoek",
+    "followerCount": 215,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2441190",
+        "title": "Stil vor Talent with Oliver Koletzki",
+        "date": "2026-11-07",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2441190",
+        "venue": "Ritter Butzke",
+        "venueUrl": "https://ra.co/clubs/6950",
+        "genres": [
+          "Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:02.208135+00:00",
+    "relatedArtists": [
+      {
+        "id": "14347",
+        "name": "Madmotormiquel",
+        "urlSafeName": "madmotormiquel",
+        "contentUrl": "/dj/madmotormiquel"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "66744",
+        "name": "Mimi Love",
+        "urlSafeName": "mimilove",
+        "contentUrl": "/dj/mimilove"
+      },
+      {
+        "id": "72368",
+        "name": "Sarah Wild",
+        "urlSafeName": "sarahwild",
+        "contentUrl": "/dj/sarahwild"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      },
+      {
+        "id": "67207",
+        "name": "Franca",
+        "urlSafeName": "franca-de",
+        "contentUrl": "/dj/franca-de"
+      }
+    ]
+  }
+]

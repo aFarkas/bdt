@@ -1,0 +1,53 @@
+[
+  {
+    "artistId": "41240",
+    "name": "Jama Deejay",
+    "urlSafeName": "jamadeejay",
+    "artistUrl": "https://ra.co/dj/jamadeejay",
+    "imageUrl": "https://static.ra.co/images/profiles/jamadeejay.jpg?dateUpdated=1362496061013",
+    "country": "Germany",
+    "region": "Berlin",
+    "followerCount": 128,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:16.779197+00:00",
+    "relatedArtists": [
+      {
+        "id": "9579",
+        "name": "Peter Schumann",
+        "urlSafeName": "peterschumann",
+        "contentUrl": "/dj/peterschumann"
+      },
+      {
+        "id": "66744",
+        "name": "Mimi Love",
+        "urlSafeName": "mimilove",
+        "contentUrl": "/dj/mimilove"
+      },
+      {
+        "id": "35807",
+        "name": "Sascha Cawa",
+        "urlSafeName": "saschacawa",
+        "contentUrl": "/dj/saschacawa"
+      },
+      {
+        "id": "35637",
+        "name": "Sokool",
+        "urlSafeName": "sokool",
+        "contentUrl": "/dj/sokool"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      },
+      {
+        "id": "39600",
+        "name": "Sven Dohse",
+        "urlSafeName": "svendohse",
+        "contentUrl": "/dj/svendohse"
+      }
+    ]
+  }
+]

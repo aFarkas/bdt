@@ -1,0 +1,106 @@
+[
+  {
+    "artistId": "39337",
+    "name": "Dr. Rubinstein",
+    "urlSafeName": "dr.rubinstein",
+    "artistUrl": "https://ra.co/dj/dr.rubinstein",
+    "imageUrl": "https://static.ra.co/images/profiles/square/dr.rubinstein.jpg?dateUpdated=1764713040870",
+    "biography": "Acid Doctor from Berlin",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/dr.rubinstein666/",
+    "soundcloud": "https://www.soundcloud.com/dr-rubinstein",
+    "discogs": "https://www.discogs.com/artist/4636229-Dr-Rubinstein",
+    "bandcamp": "https://uppersanddowners303.bandcamp.com",
+    "website": "http://acid.doctor",
+    "followerCount": 5426,
+    "upcomingEventsCount": 4,
+    "upcomingEvents": [
+      {
+        "eventId": "2384488",
+        "title": "Electroclette",
+        "date": "2026-08-22",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2384488",
+        "venue": "Verbier",
+        "venueUrl": "https://ra.co/clubs/168943",
+        "genres": [
+          "Electro"
+        ]
+      },
+      {
+        "eventId": "2376917",
+        "title": "Schwing und Stampf Festival 2026",
+        "date": "2026-08-27",
+        "startTime": "15:00",
+        "eventUrl": "https://ra.co/events/2376917",
+        "venue": "TBA - Schwing und Stampf Festival"
+      },
+      {
+        "eventId": "2466365",
+        "title": "Yoyaku x SlapFunk Paris 24 hour Marathon",
+        "date": "2026-09-12",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2466365",
+        "venue": "Fvtvr",
+        "venueUrl": "https://ra.co/clubs/215386",
+        "genres": [
+          "House",
+          "Minimal"
+        ]
+      },
+      {
+        "eventId": "2435993",
+        "title": "Shi Fu Miz Festival - 10 Year Anniversary",
+        "date": "2026-11-14",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2435993",
+        "venue": "Tai Tong Organic Ecopark",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:20.227732+00:00",
+    "relatedArtists": [
+      {
+        "id": "43227",
+        "name": "Helena Hauff",
+        "urlSafeName": "helenahauff",
+        "contentUrl": "/dj/helenahauff"
+      },
+      {
+        "id": "617",
+        "name": "Ellen Allien",
+        "urlSafeName": "ellenallien",
+        "contentUrl": "/dj/ellenallien"
+      },
+      {
+        "id": "48101",
+        "name": "Roi Perez",
+        "urlSafeName": "roiperez",
+        "contentUrl": "/dj/roiperez"
+      },
+      {
+        "id": "25436",
+        "name": "Freddy K",
+        "urlSafeName": "freddyk",
+        "contentUrl": "/dj/freddyk"
+      },
+      {
+        "id": "40732",
+        "name": "Avalon Emerson",
+        "urlSafeName": "avalonemerson",
+        "contentUrl": "/dj/avalonemerson"
+      },
+      {
+        "id": "1515",
+        "name": "Marcel Dettmann",
+        "urlSafeName": "marceldettmann",
+        "contentUrl": "/dj/marceldettmann"
+      }
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "artistId": "112580",
+    "name": "SENU",
+    "urlSafeName": "senu",
+    "artistUrl": "https://ra.co/dj/senu",
+    "imageUrl": "https://static.ra.co/images/profiles/square/senu.jpg?dateUpdated=1696828137810",
+    "biography": "Drawing from the musical and cultural richness of the Black Atlantic, SENU is continuously falling in love with old and new sounds from Africa, the Americas and from urban spaces of multiple diasporas",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/senusound",
+    "instagram": "https://www.instagram.com/senu_unofficial",
+    "soundcloud": "https://www.soundcloud.com/senusounds",
+    "website": "http://slic-unit.com",
+    "followerCount": 50,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:35.529417+00:00",
+    "relatedArtists": [
+      {
+        "id": "150062",
+        "name": "Nissa Carrington",
+        "urlSafeName": "nissacarrington",
+        "contentUrl": "/dj/nissacarrington"
+      },
+      {
+        "id": "135014",
+        "name": "SLIC Unit",
+        "urlSafeName": "slicunit",
+        "contentUrl": "/dj/slicunit"
+      },
+      {
+        "id": "31634",
+        "name": "Sarah Farina",
+        "urlSafeName": "sarahfarina",
+        "contentUrl": "/dj/sarahfarina"
+      },
+      {
+        "id": "90558",
+        "name": "JAXX TMS",
+        "urlSafeName": "jaxxtms",
+        "contentUrl": "/dj/jaxxtms"
+      },
+      {
+        "id": "117745",
+        "name": "yung_womb",
+        "urlSafeName": "yung_womb",
+        "contentUrl": "/dj/yung_womb"
+      },
+      {
+        "id": "119101",
+        "name": "Slimgirl fat",
+        "urlSafeName": "slimgirlfat",
+        "contentUrl": "/dj/slimgirlfat"
+      }
+    ]
+  }
+]

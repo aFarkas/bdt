@@ -1,0 +1,94 @@
+[
+  {
+    "artistId": "33555",
+    "name": "DJ Red",
+    "urlSafeName": "djredit",
+    "artistUrl": "https://ra.co/dj/djredit",
+    "imageUrl": "https://static.ra.co/images/profiles/djredit.jpg?dateUpdated=1548306223000",
+    "biography": "Born and raised in Italy, Dj Red is a key figure of the Roman techno scene. Resident of the iconic Goa Club and its notorious party Ultrabeat, her contribution has been essential to the development of Rome’s club culture.",
+    "country": "Italy",
+    "region": "Central",
+    "facebook": "https://www.facebook.com/djredofficial",
+    "instagram": "https://www.instagram.com/dj_red_official",
+    "soundcloud": "https://www.soundcloud.com/dj-red",
+    "discogs": "https://www.discogs.com/artist/DJ+Red+%283%29",
+    "website": "http://www.bpitch.de/en/artist/dj-red/",
+    "followerCount": 714,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2479292",
+        "title": "Vault All Vinyl WKNDR | Night | RADION",
+        "date": "2026-08-29",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2479292",
+        "venue": "RADION",
+        "venueUrl": "https://ra.co/clubs/91202",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2385008",
+        "title": "Basilar Festival 2026",
+        "date": "2026-09-10",
+        "startTime": "20:00",
+        "eventUrl": "https://ra.co/events/2385008",
+        "venue": "Barragem da Queimadela",
+        "genres": [
+          "Techno",
+          "Dub Techno"
+        ]
+      },
+      {
+        "eventId": "2478125",
+        "title": "ADE - SPIELRAUM: 55 HOURS",
+        "date": "2026-10-23",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2478125",
+        "venue": "CLUB RAUM",
+        "venueUrl": "https://ra.co/clubs/219522"
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:17.647374+00:00",
+    "relatedArtists": [
+      {
+        "id": "45485",
+        "name": "Adiel",
+        "urlSafeName": "adiel",
+        "contentUrl": "/dj/adiel"
+      },
+      {
+        "id": "31066",
+        "name": "DJ Red",
+        "urlSafeName": "",
+        "contentUrl": "/dj/"
+      },
+      {
+        "id": "21756",
+        "name": "Silvie Loto",
+        "urlSafeName": "silvieloto",
+        "contentUrl": "/dj/silvieloto"
+      },
+      {
+        "id": "32968",
+        "name": "Zerø",
+        "urlSafeName": "zer0",
+        "contentUrl": "/dj/zer0"
+      },
+      {
+        "id": "66565",
+        "name": "Marcolino",
+        "urlSafeName": "marcolino",
+        "contentUrl": "/dj/marcolino"
+      },
+      {
+        "id": "45063",
+        "name": "Fabrizio Sala",
+        "urlSafeName": "fabriziosala",
+        "contentUrl": "/dj/fabriziosala"
+      }
+    ]
+  }
+]

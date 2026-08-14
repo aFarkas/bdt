@@ -1,0 +1,70 @@
+[
+  {
+    "artistId": "136376",
+    "name": "Pilar Jordan",
+    "urlSafeName": "pilarjordan",
+    "artistUrl": "https://ra.co/dj/pilarjordan",
+    "imageUrl": "https://static.ra.co/images/profiles/square/pilarjordan.jpg?dateUpdated=1719242642000",
+    "country": "Chile",
+    "region": "All",
+    "instagram": "https://www.instagram.com/pilarjordan_shine_a_light",
+    "soundcloud": "https://www.soundcloud.com/pili-jey",
+    "followerCount": 41,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2508327",
+        "title": "Common Ground with LIFTED, Flinta Club Deck & What A Playground",
+        "date": "2026-08-21",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2508327",
+        "venue": "OXI",
+        "venueUrl": "https://ra.co/clubs/184646",
+        "genres": [
+          "House",
+          "Disco"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:51.621722+00:00",
+    "relatedArtists": [
+      {
+        "id": "111531",
+        "name": "PiliJo",
+        "urlSafeName": "pilijo",
+        "contentUrl": "/dj/pilijo"
+      },
+      {
+        "id": "111335",
+        "name": "Lena Brecht",
+        "urlSafeName": "lenabrecht",
+        "contentUrl": "/dj/lenabrecht"
+      },
+      {
+        "id": "141182",
+        "name": "Dorsch",
+        "urlSafeName": "dorsch_DE",
+        "contentUrl": "/dj/dorsch_DE"
+      },
+      {
+        "id": "147388",
+        "name": "MELLA MARA",
+        "urlSafeName": "mellamara",
+        "contentUrl": "/dj/mellamara"
+      },
+      {
+        "id": "122020",
+        "name": "Josiane",
+        "urlSafeName": "josiane",
+        "contentUrl": "/dj/josiane"
+      },
+      {
+        "id": "156879",
+        "name": "Lisatrix",
+        "urlSafeName": "lisatrix-de",
+        "contentUrl": "/dj/lisatrix-de"
+      }
+    ]
+  }
+]

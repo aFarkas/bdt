@@ -1,0 +1,54 @@
+[
+  {
+    "artistId": "123385",
+    "name": "Hot Oasis",
+    "urlSafeName": "hotoasis",
+    "artistUrl": "https://ra.co/dj/hotoasis",
+    "imageUrl": "https://static.ra.co/images/profiles/square/hotoasis.jpg?dateUpdated=1733398160000",
+    "biography": "Hot oasis represents the sound of nature with a strong influence of South Sinai peaceful spirit. Our melodic tunes reflects the sound of the oasis and the mystery of the mountains to take the ears to a psychedelic journey.",
+    "country": "United Kingdom",
+    "region": "London",
+    "followerCount": 692,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:03.948523+00:00",
+    "relatedArtists": [
+      {
+        "id": "694",
+        "name": "Oliver Koletzki",
+        "urlSafeName": "oliverkoletzki",
+        "contentUrl": "/dj/oliverkoletzki"
+      },
+      {
+        "id": "45580",
+        "name": "TIMANTI",
+        "urlSafeName": "timanti",
+        "contentUrl": "/dj/timanti"
+      },
+      {
+        "id": "74587",
+        "name": "ELIF",
+        "urlSafeName": "elif",
+        "contentUrl": "/dj/elif"
+      },
+      {
+        "id": "1984",
+        "name": "Stimming",
+        "urlSafeName": "stimming",
+        "contentUrl": "/dj/stimming"
+      },
+      {
+        "id": "93426",
+        "name": "Auric",
+        "urlSafeName": "auric",
+        "contentUrl": "/dj/auric"
+      },
+      {
+        "id": "93905",
+        "name": "Balzar",
+        "urlSafeName": "balzar",
+        "contentUrl": "/dj/balzar"
+      }
+    ]
+  }
+]

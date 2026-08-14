@@ -1,0 +1,103 @@
+[
+  {
+    "artistId": "69854",
+    "name": "Phara",
+    "urlSafeName": "phara",
+    "artistUrl": "https://ra.co/dj/phara",
+    "imageUrl": "https://static.ra.co/images/profiles/square/phara.jpg?dateUpdated=1746446306940",
+    "biography": "PHAAAR / TOKEN  / SK-ELEVEN / SOMA",
+    "country": "Belgium",
+    "region": "All",
+    "instagram": "https://www.instagram.com/phara___",
+    "soundcloud": "https://www.soundcloud.com/phara-6",
+    "discogs": "https://www.discogs.com/artist/phara",
+    "bandcamp": "https://phaaar.bandcamp.com",
+    "followerCount": 2739,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2350920",
+        "title": "XRDS festival 2026",
+        "date": "2026-08-14",
+        "startTime": "13:00",
+        "eventUrl": "https://ra.co/events/2350920",
+        "venue": "Parc des Etangs/Vijverspark",
+        "venueUrl": "https://ra.co/clubs/136140"
+      },
+      {
+        "eventId": "2361356",
+        "title": "FORMAT: DAX J / Phara (Live) / AADJA / Measure Divide",
+        "date": "2026-09-04",
+        "startTime": "21:00",
+        "eventUrl": "https://ra.co/events/2361356",
+        "venue": "TBA - Secret Location",
+        "venueUrl": "https://ra.co/clubs/193787",
+        "genres": [
+          "Techno",
+          "Acid"
+        ]
+      },
+      {
+        "eventId": "2452089",
+        "title": "Patio - Summer Closing",
+        "date": "2026-09-19",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2452089",
+        "venue": "Lofi",
+        "venueUrl": "https://ra.co/clubs/168878",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2473366",
+        "title": "Intercell x Oscar Mulero Invites | ADE By Night",
+        "date": "2026-10-23",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2473366",
+        "venue": "Levenslang Amsterdam",
+        "venueUrl": "https://ra.co/clubs/206210"
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:15.265700+00:00",
+    "relatedArtists": [
+      {
+        "id": "59237",
+        "name": "Border One",
+        "urlSafeName": "borderone",
+        "contentUrl": "/dj/borderone"
+      },
+      {
+        "id": "60129",
+        "name": "Altinbas",
+        "urlSafeName": "altinbas",
+        "contentUrl": "/dj/altinbas"
+      },
+      {
+        "id": "1758",
+        "name": "Kr!z",
+        "urlSafeName": "kr-z",
+        "contentUrl": "/dj/kr-z"
+      },
+      {
+        "id": "48194",
+        "name": "Marie-Julie",
+        "urlSafeName": "marie-julie",
+        "contentUrl": "/dj/marie-julie"
+      },
+      {
+        "id": "17892",
+        "name": "Setaoc Mass",
+        "urlSafeName": "setaocmass",
+        "contentUrl": "/dj/setaocmass"
+      },
+      {
+        "id": "70288",
+        "name": "MARRØN",
+        "urlSafeName": "marron",
+        "contentUrl": "/dj/marron"
+      }
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "artistId": "120229",
+    "name": "Qualia Trax",
+    "urlSafeName": "qualiatrax",
+    "artistUrl": "https://ra.co/dj/qualiatrax",
+    "imageUrl": "https://static.ra.co/images/profiles/square/qualiatrax.jpg?dateUpdated=1765794252533",
+    "biography": "Qualia (/ˈkwɑːliə/ or /ˈkweɪliə/; singular form: quale) \nIndividual instances of subjective, conscious experience.",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/qualiatrax",
+    "soundcloud": "https://www.soundcloud.com/qualia-trax",
+    "website": "http://linktr.ee/qualiatrax",
+    "followerCount": 32,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2489668",
+        "title": "DER GEBURTSTAG: Gurken im Olymp (+ Sunday Open Air!)",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2489668",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2470300",
+        "title": "JUICI 004 | day2nite",
+        "date": "2026-08-22",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2470300",
+        "venue": "Avalon Cafe Bermondsey",
+        "venueUrl": "https://ra.co/clubs/188711",
+        "genres": [
+          "Progressive House",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:09.051348+00:00",
+    "relatedArtists": [
+      {
+        "id": "123053",
+        "name": "Manta",
+        "urlSafeName": "manta",
+        "contentUrl": "/dj/manta"
+      },
+      {
+        "id": "120360",
+        "name": "Kosmovision",
+        "urlSafeName": "kosmovision",
+        "contentUrl": "/dj/kosmovision"
+      },
+      {
+        "id": "106821",
+        "name": "NoSpice",
+        "urlSafeName": "nospice",
+        "contentUrl": "/dj/nospice"
+      },
+      {
+        "id": "90732",
+        "name": "materia hache",
+        "urlSafeName": "materiahache",
+        "contentUrl": "/dj/materiahache"
+      },
+      {
+        "id": "158320",
+        "name": "HANICZ",
+        "urlSafeName": "hanicz",
+        "contentUrl": "/dj/hanicz"
+      },
+      {
+        "id": "112384",
+        "name": "Loutouse",
+        "urlSafeName": "loutouse",
+        "contentUrl": "/dj/loutouse"
+      }
+    ]
+  }
+]

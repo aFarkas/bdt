@@ -1,0 +1,53 @@
+[
+  {
+    "artistId": "131413",
+    "name": "Sahra Bass",
+    "urlSafeName": "sahrabass",
+    "artistUrl": "https://ra.co/dj/sahrabass",
+    "imageUrl": "https://static.ra.co/images/profiles/square/sahrabass.jpg?dateUpdated=1698336962000",
+    "biography": "All of her stories are about how Sahra meets the Bass and how they, hand in hand, come across some nice soulful harmonies to jointly set out for a journey of vibrancy.",
+    "soundcloud": "https://www.soundcloud.com/sahrabass",
+    "followerCount": 243,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:28.645166+00:00",
+    "relatedArtists": [
+      {
+        "id": "142832",
+        "name": "FLAVE",
+        "urlSafeName": "flave",
+        "contentUrl": "/dj/flave"
+      },
+      {
+        "id": "94937",
+        "name": "Urem",
+        "urlSafeName": "urem",
+        "contentUrl": "/dj/urem"
+      },
+      {
+        "id": "110838",
+        "name": "Frida Darko",
+        "urlSafeName": "fridadarko",
+        "contentUrl": "/dj/fridadarko"
+      },
+      {
+        "id": "34877",
+        "name": "Pauli Pocket",
+        "urlSafeName": "paulipocket",
+        "contentUrl": "/dj/paulipocket"
+      },
+      {
+        "id": "155971",
+        "name": "NUAH",
+        "urlSafeName": "nuah",
+        "contentUrl": "/dj/nuah"
+      },
+      {
+        "id": "61431",
+        "name": "Annett Gapstream",
+        "urlSafeName": "annettgapstream",
+        "contentUrl": "/dj/annettgapstream"
+      }
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "artistId": "35029",
+    "name": "Rampue",
+    "urlSafeName": "rampue",
+    "artistUrl": "https://ra.co/dj/rampue",
+    "imageUrl": "https://static.ra.co/images/profiles/square/rampue.jpg?dateUpdated=1567269533000",
+    "biography": "\"Ach, krass. So'n Sound macht der jetzt?\" - das ist so ziemlich die erste Reaktion, wenn jemand Rampues \"Sonne, Park und Sterni\" hÃ¶rt - ein Hit. Und ehrlich gesagt, ja, Audiolith, Rampue, das war alles mal anders. Der Junge hat vieles durch, weil er g..",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/rampuerampue",
+    "instagram": "https://www.instagram.com/rampue",
+    "soundcloud": "https://www.soundcloud.com/rampue",
+    "discogs": "https://www.discogs.com/artist/rampue",
+    "followerCount": 9269,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2316185",
+        "title": "Voodoo Village 2026",
+        "date": "2026-09-11",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2316185",
+        "venue": "TBA",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2442235",
+        "title": "WooMooN",
+        "date": "2026-09-18",
+        "startTime": "18:00",
+        "eventUrl": "https://ra.co/events/2442235",
+        "venue": "Cova Santa",
+        "venueUrl": "https://ra.co/clubs/92050",
+        "genres": [
+          "Electronica"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:23.539342+00:00",
+    "relatedArtists": [
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "20192",
+        "name": "Britta Arnold",
+        "urlSafeName": "brittaarnold",
+        "contentUrl": "/dj/brittaarnold"
+      },
+      {
+        "id": "11558",
+        "name": "David Dorad",
+        "urlSafeName": "daviddorad",
+        "contentUrl": "/dj/daviddorad"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      },
+      {
+        "id": "14347",
+        "name": "Madmotormiquel",
+        "urlSafeName": "madmotormiquel",
+        "contentUrl": "/dj/madmotormiquel"
+      },
+      {
+        "id": "39600",
+        "name": "Sven Dohse",
+        "urlSafeName": "svendohse",
+        "contentUrl": "/dj/svendohse"
+      }
+    ]
+  }
+]

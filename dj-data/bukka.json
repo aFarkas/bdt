@@ -1,0 +1,27 @@
+[
+  {
+    "artistId": "122883",
+    "name": "BUKKA",
+    "urlSafeName": "bukka",
+    "artistUrl": "https://ra.co/dj/bukka",
+    "imageUrl": "https://static.ra.co/images/profiles/square/bukka.jpg?dateUpdated=1683151255000",
+    "biography": "BUKKA currently enjoys playing Disco, house, and Techno sets, using his experience to subtly navigate through styles in elaborate sets that resonate well on the dancefloor.",
+    "country": "Spain",
+    "region": "Madrid",
+    "facebook": "https://www.facebook.com/Bukkadj",
+    "soundcloud": "https://www.soundcloud.com/bukka-dj",
+    "website": "https://www.mixcloud.com/bukka/",
+    "followerCount": 9,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:24.775926+00:00",
+    "relatedArtists": [
+      {
+        "id": "128925",
+        "name": "Killamanjaro",
+        "urlSafeName": "killamanjaro",
+        "contentUrl": "/dj/killamanjaro"
+      }
+    ]
+  }
+]

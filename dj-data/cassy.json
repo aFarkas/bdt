@@ -1,0 +1,123 @@
+[
+  {
+    "artistId": "752",
+    "name": "Cassy",
+    "urlSafeName": "cassy",
+    "artistUrl": "https://ra.co/dj/cassy",
+    "imageUrl": "https://static.ra.co/images/profiles/square/cassy.jpg?dateUpdated=1774627628427",
+    "biography": "Cassy’s enthusiasm and faithfulness to the music that fuels club culture has been revived. We’re seeing the beginning of a new era for Cassy.",
+    "country": "United Kingdom",
+    "region": "London",
+    "facebook": "https://www.facebook.com/cassyofficial",
+    "instagram": "https://www.instagram.com/cassyofficial",
+    "soundcloud": "https://www.soundcloud.com/cassy-official",
+    "discogs": "https://www.discogs.com/artist/Cassy",
+    "bandcamp": "https://kwenchrecords.bandcamp.com",
+    "website": "http://www.lb-agency.net/artists/cassy",
+    "followerCount": 8994,
+    "upcomingEventsCount": 12,
+    "upcomingEvents": [
+      {
+        "eventId": "2384393",
+        "title": "[CANCELLED] Back of House Festival 2026",
+        "date": "2026-08-14",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2384393",
+        "venue": "Kelvedon Hall",
+        "venueUrl": "https://ra.co/clubs/105521",
+        "genres": [
+          "House",
+          "Funk / Soul"
+        ]
+      },
+      {
+        "eventId": "2489668",
+        "title": "DER GEBURTSTAG: Gurken im Olymp (+ Sunday Open Air!)",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2489668",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2442498",
+        "title": "Sophie #6 - Richie Hawtin, Sama' Abdulhadi, Objekt, Alci",
+        "date": "2026-09-05",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2442498",
+        "venue": "Sophie Festival",
+        "venueUrl": "https://ra.co/clubs/244756"
+      },
+      {
+        "eventId": "2477418",
+        "title": "Home Again Festival - 10 Years",
+        "date": "2026-09-12",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2477418",
+        "venue": "RSO.BERLIN",
+        "venueUrl": "https://ra.co/clubs/185172",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2485710",
+        "title": "EndUp presents - Cassy",
+        "date": "2026-09-18",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2485710",
+        "venue": "The Pav",
+        "venueUrl": "https://ra.co/clubs/103403",
+        "genres": [
+          "House",
+          "Deep House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:49.251903+00:00",
+    "relatedArtists": [
+      {
+        "id": "1013",
+        "name": "Seth Troxler",
+        "urlSafeName": "sethtroxler",
+        "contentUrl": "/dj/sethtroxler"
+      },
+      {
+        "id": "853",
+        "name": "Jamie Jones",
+        "urlSafeName": "jamiejones",
+        "contentUrl": "/dj/jamiejones"
+      },
+      {
+        "id": "3051",
+        "name": "Davide Squillace",
+        "urlSafeName": "davidesquillace",
+        "contentUrl": "/dj/davidesquillace"
+      },
+      {
+        "id": "966",
+        "name": "Ben Klock",
+        "urlSafeName": "benklock",
+        "contentUrl": "/dj/benklock"
+      },
+      {
+        "id": "503",
+        "name": "Ricardo Villalobos",
+        "urlSafeName": "ricardovillalobos",
+        "contentUrl": "/dj/ricardovillalobos"
+      },
+      {
+        "id": "747",
+        "name": "Matthias Tanzmann",
+        "urlSafeName": "matthiastanzmann",
+        "contentUrl": "/dj/matthiastanzmann"
+      }
+    ]
+  }
+]

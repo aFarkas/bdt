@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "131127",
+    "name": "Ciao 3lla",
+    "urlSafeName": "ciao3lla-2",
+    "artistUrl": "https://ra.co/dj/ciao3lla-2",
+    "imageUrl": "https://static.ra.co/images/profiles/square/ciao3lla-2.jpg?dateUpdated=1701104292000",
+    "biography": "something sassy with dark disco, indie dance & space 🪐",
+    "country": "Germany",
+    "region": "Berlin",
+    "soundcloud": "https://www.soundcloud.com/ciaoella",
+    "followerCount": 94,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:45.287481+00:00",
+    "relatedArtists": [
+      {
+        "id": "126778",
+        "name": "lisa luka",
+        "urlSafeName": "lisa-luka",
+        "contentUrl": "/dj/lisa-luka"
+      },
+      {
+        "id": "165242",
+        "name": "Francis FF",
+        "urlSafeName": "francisff",
+        "contentUrl": "/dj/francisff"
+      },
+      {
+        "id": "130566",
+        "name": "Baerbel",
+        "urlSafeName": "baerbel",
+        "contentUrl": "/dj/baerbel"
+      },
+      {
+        "id": "116568",
+        "name": "Horst Haller",
+        "urlSafeName": "horsthaller",
+        "contentUrl": "/dj/horsthaller"
+      },
+      {
+        "id": "114875",
+        "name": "bīsu",
+        "urlSafeName": "bisu",
+        "contentUrl": "/dj/bisu"
+      },
+      {
+        "id": "61431",
+        "name": "Annett Gapstream",
+        "urlSafeName": "annettgapstream",
+        "contentUrl": "/dj/annettgapstream"
+      }
+    ]
+  }
+]

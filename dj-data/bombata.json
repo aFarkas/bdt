@@ -1,0 +1,70 @@
+[
+  {
+    "artistId": "111747",
+    "name": "Bombata",
+    "urlSafeName": "bombata",
+    "artistUrl": "https://ra.co/dj/bombata",
+    "imageUrl": "https://static.ra.co/images/profiles/square/bombata.jpg?dateUpdated=1709247059630",
+    "biography": "Through countless projects and collectives, Benny Bombata quickly made a name for himself in\nthe scene as an event organizer — making the step behind the decks a natural progression.",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/bennybombata",
+    "soundcloud": "https://www.soundcloud.com/bennybombata",
+    "followerCount": 31,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2488752",
+        "title": "Fab Massimo",
+        "date": "2026-08-22",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2488752",
+        "venue": "Ritter Butzke",
+        "venueUrl": "https://ra.co/clubs/6950",
+        "genres": [
+          "Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:36.939221+00:00",
+    "relatedArtists": [
+      {
+        "id": "51332",
+        "name": "Dennis Beutler",
+        "urlSafeName": "dennisbeutler",
+        "contentUrl": "/dj/dennisbeutler"
+      },
+      {
+        "id": "120883",
+        "name": "Peet Flower",
+        "urlSafeName": "peetflower",
+        "contentUrl": "/dj/peetflower"
+      },
+      {
+        "id": "102485",
+        "name": "Fab Massimo",
+        "urlSafeName": "fabmassimo",
+        "contentUrl": "/dj/fabmassimo"
+      },
+      {
+        "id": "94304",
+        "name": "Elternhouse",
+        "urlSafeName": "elternhouse",
+        "contentUrl": "/dj/elternhouse"
+      },
+      {
+        "id": "87462",
+        "name": "LOVRA",
+        "urlSafeName": "lovra",
+        "contentUrl": "/dj/lovra"
+      },
+      {
+        "id": "108610",
+        "name": "Maze Kashi",
+        "urlSafeName": "mazekashi",
+        "contentUrl": "/dj/mazekashi"
+      }
+    ]
+  }
+]

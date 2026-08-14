@@ -1,0 +1,88 @@
+[
+  {
+    "artistId": "47162",
+    "name": "Kalipo",
+    "urlSafeName": "kalipo",
+    "artistUrl": "https://ra.co/dj/kalipo",
+    "imageUrl": "https://static.ra.co/images/profiles/square/kalipo.jpg?dateUpdated=1749201304897",
+    "biography": "Kalipo is one of the most creative forces in Berlin’s electronic music scene.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/127968897277107",
+    "instagram": "https://www.instagram.com/itskalipo",
+    "soundcloud": "https://www.soundcloud.com/kalipo-1",
+    "discogs": "https://www.discogs.com/artist/2616600-Kalipo",
+    "bandcamp": "https://kalipo.bandcamp.com",
+    "website": "https://vdhaardt.com/",
+    "followerCount": 1794,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2375888",
+        "title": "Kalipo presents: Garden of Synths (open-air daytime rave w. Italo Brutalo, Kalipo...)",
+        "date": "2026-08-22",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2375888",
+        "venue": "gART.n",
+        "venueUrl": "https://ra.co/clubs/187654",
+        "genres": [
+          "House",
+          "Electro"
+        ]
+      },
+      {
+        "eventId": "2475644",
+        "title": "DARK ROOM x NAGNAGNAG HALLOWEEN",
+        "date": "2026-10-31",
+        "startTime": "21:00",
+        "eventUrl": "https://ra.co/events/2475644",
+        "venue": "Colours Hoxton",
+        "venueUrl": "https://ra.co/clubs/173144",
+        "genres": [
+          "Electro",
+          "Post-Punk"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:26.414050+00:00",
+    "relatedArtists": [
+      {
+        "id": "35029",
+        "name": "Rampue",
+        "urlSafeName": "rampue",
+        "contentUrl": "/dj/rampue"
+      },
+      {
+        "id": "34712",
+        "name": "Heimlich Knüller",
+        "urlSafeName": "heimlichknuller",
+        "contentUrl": "/dj/heimlichknuller"
+      },
+      {
+        "id": "14347",
+        "name": "Madmotormiquel",
+        "urlSafeName": "madmotormiquel",
+        "contentUrl": "/dj/madmotormiquel"
+      },
+      {
+        "id": "39600",
+        "name": "Sven Dohse",
+        "urlSafeName": "svendohse",
+        "contentUrl": "/dj/svendohse"
+      },
+      {
+        "id": "27472",
+        "name": "Niconé",
+        "urlSafeName": "nicone",
+        "contentUrl": "/dj/nicone"
+      },
+      {
+        "id": "53874",
+        "name": "Midas 104",
+        "urlSafeName": "midas104",
+        "contentUrl": "/dj/midas104"
+      }
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "117273",
+    "name": "LENI",
+    "urlSafeName": "leni",
+    "artistUrl": "https://ra.co/dj/leni",
+    "imageUrl": "https://static.ra.co/images/profiles/square/leni.jpg?dateUpdated=1719411410000",
+    "biography": "LENI is an Amsterdam based DJ and a co-founder of LAWAAI Collective.",
+    "country": "Netherlands",
+    "region": "Amsterdam",
+    "soundcloud": "https://www.soundcloud.com/hey_itsleni",
+    "followerCount": 39,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:33.145482+00:00",
+    "relatedArtists": [
+      {
+        "id": "116564",
+        "name": "INA (3)",
+        "urlSafeName": "ina-3",
+        "contentUrl": "/dj/ina-3"
+      },
+      {
+        "id": "117980",
+        "name": "LAN the Wireless",
+        "urlSafeName": "lanthewireless",
+        "contentUrl": "/dj/lanthewireless"
+      },
+      {
+        "id": "67398",
+        "name": "Caleesi",
+        "urlSafeName": "caleesi",
+        "contentUrl": "/dj/caleesi"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "69365",
+        "name": "Sarah Kreis",
+        "urlSafeName": "sarahkreis",
+        "contentUrl": "/dj/sarahkreis"
+      },
+      {
+        "id": "72865",
+        "name": "Gina Sabatini",
+        "urlSafeName": "ginasabatini",
+        "contentUrl": "/dj/ginasabatini"
+      }
+    ]
+  }
+]

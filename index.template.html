@@ -73,6 +73,10 @@ select:focus{border-color:var(--acc)}
 .status b{color:var(--txt)}
 .linkbtn{background:none;border:0;color:var(--acc2);cursor:pointer;font-size:13px;padding:4px 6px;border-radius:8px}
 .linkbtn:hover{background:rgba(34,211,238,.1)}
+.filtertoggle{display:none;margin-left:auto;flex-shrink:0}
+.filtertoggle::after{content:"▾";font-size:10px}
+.filtertoggle[aria-expanded="true"]::after{content:"▴"}
+.filterpanel{display:flex;flex-direction:column;gap:10px}
 details.more{width:100%}
 details.more>summary{cursor:pointer;font-size:13px;color:var(--txt-dim);list-style:none;padding:2px 0;user-select:none}
 details.more>summary::-webkit-details-marker{display:none}
@@ -117,15 +121,61 @@ main{padding:22px 0 80px}
 .tag{font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--txt-dim2);background:rgba(255,255,255,.03);cursor:pointer;font-family:inherit}
 .tag:hover{color:var(--txt);border-color:#3a4268}
 .tag.hit{border-color:var(--acc);color:#cfc4ff;background:rgba(124,92,255,.14)}
+.related{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+.related-label{font-size:11px;color:var(--txt-dim2)}
+.tag.rel{border-color:rgba(34,211,238,.3);color:var(--acc2);background:rgba(34,211,238,.08)}
+.tag.rel:hover{color:var(--txt);border-color:rgba(34,211,238,.55);background:rgba(34,211,238,.18)}
+.tag.rel.muted{cursor:default;color:var(--txt-dim2);background:rgba(255,255,255,.03);border-color:var(--line)}
+.card.flash{animation:flash 1.6s ease-out}
+@keyframes flash{0%{box-shadow:0 0 0 2px rgba(34,211,238,.6)}100%{box-shadow:0 0 0 0 rgba(34,211,238,0)}}
+.links{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:auto}
 .sc{
-  display:inline-flex;align-items:center;gap:7px;align-self:flex-start;margin-top:auto;
+  display:inline-flex;align-items:center;gap:7px;align-self:flex-start;
   font-size:13px;color:#ff7a3d;text-decoration:none;padding:5px 9px;border-radius:9px;
   border:1px solid rgba(255,122,61,.3);background:rgba(255,122,61,.08);
 }
 .sc:hover{background:rgba(255,122,61,.18)}
 .sc .conf{font-size:10.5px;color:var(--txt-dim2)}
 .sc.low{filter:saturate(.55)}
-.nosc{font-size:12px;color:var(--txt-dim2);margin-top:auto}
+.ra{
+  display:inline-flex;align-items:center;gap:7px;align-self:flex-start;
+  font-size:13px;color:var(--acc2);text-decoration:none;padding:5px 9px;border-radius:9px;
+  border:1px solid rgba(34,211,238,.3);background:rgba(34,211,238,.08);
+}
+.ra:hover{background:rgba(34,211,238,.18)}
+.ra .conf{font-size:10.5px;color:var(--txt-dim2)}
+.ra.low{filter:saturate(.55)}
+.nosc{font-size:12px;color:var(--txt-dim2)}
+.tracks{display:flex;flex-direction:column;gap:4px}
+.track{
+  display:flex;align-items:center;gap:8px;width:100%;text-align:left;font-family:inherit;
+  background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:8px;
+  padding:5px 9px;font-size:12.5px;color:var(--txt-dim);cursor:pointer;
+}
+.track:hover{background:rgba(255,122,61,.1);border-color:rgba(255,122,61,.3);color:var(--txt)}
+.track.playing{background:rgba(255,122,61,.18);border-color:rgba(255,122,61,.45);color:var(--txt)}
+.track .picon{flex:0 0 auto;width:14px;text-align:center;color:#ff7a3d;font-size:10px}
+.track.playing .picon{color:#ff7a3d}
+.track .ttitle{flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track .tdur{flex:0 0 auto;font-variant-numeric:tabular-nums;color:var(--txt-dim2);font-size:11.5px}
+
+#miniplayer{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card-hi);
+  border-top:1px solid var(--line);box-shadow:0 -8px 28px rgba(0,0,0,.4);
+  transform:translateY(100%);transition:transform .25s ease;
+}
+#miniplayer.open{transform:translateY(0)}
+#miniplayer .mpbar{display:flex;align-items:center;gap:10px;padding:8px 12px 6px}
+#miniplayer .mpinfo{flex:1 1 auto;overflow:hidden}
+#miniplayer .mptitle{font-size:13px;color:var(--txt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#miniplayer .mpartist{font-size:11.5px;color:var(--txt-dim2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#miniplayer .mpclose{
+  flex:0 0 auto;background:none;border:0;color:var(--txt-dim);font-size:20px;line-height:1;
+  cursor:pointer;padding:4px 9px;border-radius:8px;
+}
+#miniplayer .mpclose:hover{background:rgba(255,255,255,.08);color:var(--txt)}
+#miniplayer iframe{width:100%;height:110px;border:0;display:block}
+body.has-miniplayer{padding-bottom:var(--mp-h,0px)}
 mark{background:rgba(34,211,238,.28);color:#eafcff;border-radius:3px;padding:0 2px}
 .empty{text-align:center;padding:70px 20px;color:var(--txt-dim)}
 .empty h2{margin:0 0 8px;color:var(--txt)}
@@ -135,6 +185,9 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--txt-dim2
   .slot{grid-template-columns:58px 1fr;gap:10px}
   .slot .time{font-size:14px;padding-top:11px}
   .cards{grid-template-columns:1fr}
+  .filtertoggle{display:inline-flex}
+  .filterpanel{display:none}
+  .filterpanel.open{display:flex}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -150,6 +203,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--txt-dim2
       <div class="kpi"><b id="kpiStages">–</b> Bühnen</div>
       <div class="kpi"><b id="kpiDays">–</b> Nächte</div>
       <div class="kpi"><b id="kpiSc">–</b> mit SoundCloud</div>
+      <div class="kpi"><b id="kpiRa">–</b> mit Resident Advisor</div>
     </div>
   </div>
 </header>
@@ -162,31 +216,48 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--txt-dim2
         <input id="q" type="search" autocomplete="off" placeholder="Volltextsuche: Act, Bühne, Genre, Label … (Taste /)" aria-label="Volltextsuche">
         <button class="clear" id="qClear" title="Suche löschen" aria-label="Suche löschen" hidden>×</button>
       </div>
-      <select id="stage" aria-label="Bühne filtern"><option value="">Alle Bühnen</option></select>
-      <button class="chip preset" id="presetTechno" aria-pressed="false" title="Techno, Tech House, Melodic, Minimal, Acid, Hard">🔊 Techno &amp; Tech House</button>
-      <button class="chip" id="onlySc" aria-pressed="false" title="Nur Acts mit SoundCloud-Link">☁︎ nur mit SoundCloud</button>
-      <button class="chip" id="nowBtn" aria-pressed="false" title="Was läuft gerade / als nächstes">● jetzt</button>
+      <button class="chip filtertoggle" id="filterToggle" aria-expanded="false" aria-controls="filterPanel">Filter <span class="n" id="filterSummary"></span></button>
     </div>
 
-    <div class="chips" id="dayChips"><span class="lbl">Tag</span></div>
-
-    <details class="more" id="genreBox">
-      <summary>Genre-Filter <span id="genreSummary"></span></summary>
-      <div class="inner">
-        <div class="chips" id="genreChips"></div>
+    <div class="filterpanel" id="filterPanel">
+      <div class="searchrow">
+        <select id="stage" aria-label="Bühne filtern"><option value="">Alle Bühnen</option></select>
+        <button class="chip preset" id="presetTechno" aria-pressed="false" title="Techno, Tech House, Melodic, Minimal, Acid, Hard">🔊 Techno &amp; Tech House</button>
+        <button class="chip" id="onlySc" aria-pressed="false" title="Nur Acts mit SoundCloud-Link">☁︎ nur mit SoundCloud</button>
+        <button class="chip" id="nowBtn" aria-pressed="false" title="Was läuft gerade / als nächstes">● jetzt</button>
       </div>
-    </details>
 
-    <div class="toolbar">
-      <div class="status" id="status">–</div>
-      <div>
-        <button class="linkbtn" id="reset">Filter zurücksetzen</button>
+      <div class="chips" id="dayChips"><span class="lbl">Tag</span></div>
+
+      <details class="more" id="genreBox">
+        <summary>Genre-Filter <span id="genreSummary"></span></summary>
+        <div class="inner">
+          <div class="chips" id="genreChips"></div>
+        </div>
+      </details>
+
+      <div class="toolbar">
+        <div class="status" id="status">–</div>
+        <div>
+          <button class="linkbtn" id="reset">Filter zurücksetzen</button>
+        </div>
       </div>
     </div>
   </div>
 </div>
 
 <main class="wrap" id="list"></main>
+
+<div id="miniplayer">
+  <div class="mpbar">
+    <div class="mpinfo">
+      <div class="mptitle" id="mpTitle"></div>
+      <div class="mpartist" id="mpArtist"></div>
+    </div>
+    <button class="mpclose" id="mpClose" aria-label="Player schließen" title="Player schließen">×</button>
+  </div>
+  <div id="mpFrame"></div>
+</div>
 
 <footer class="wrap">
   Daten aus <code>music.json</code>. Genres werden automatisch aus der Genre-Beschreibung abgeleitet – Mehrfachzuordnung ist gewollt.
@@ -208,6 +279,7 @@ const norm = s => String(s ?? '').toLowerCase()
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pad = n => String(n).padStart(2,'0');
 const mins = t => { const [h,m] = t.split(':').map(Number); return h*60+m; };
+const raSlug = url => { const m = /\/dj\/([^/?#]+)/i.exec(String(url ?? '')); return m ? m[1].toLowerCase() : null; };
 const NIGHT_CUT = 7*60; // alles vor 07:00 gehört zur Nacht des Vortages
 
 /* ---------- Genre-Erkennung aus genreDetailDescription ---------- */
@@ -268,9 +340,30 @@ const EVENTS = RAW.events.map(e => {
     nightKey, nightLabel:`${WD[night.getDay()]} ${pad(night.getDate())}.${pad(night.getMonth()+1)}.`,
     sort,
     soundcloud:e.soundcloud, conf:e.soundcloudConfidence,
+    ra:e.residentAdvisor, raConf:e.residentAdvisorConfidence,
+    tracks:e.tracks || [],
+    related:(e.relatedArtists || []).map(r => ({name:decode(r.name), urlSafeName:r.urlSafeName, matchId:null})),
     hay: norm([title, e.stage_label, desc, genres.map(g=>GENRE_META[g].label).join(' ')].join(' ')),
   };
 }).sort((a,b) => a.nightKey.localeCompare(b.nightKey) || a.sort - b.sort || a.stage.localeCompare(b.stage));
+
+// Verlinkte Künstler: nur wer selbst auch auf dem Festival auftritt, bekommt einen klickbaren Sprung-Chip
+{
+  const byRaSlug = new Map(), byName = new Map();
+  for (const e of EVENTS){
+    const slug = raSlug(e.ra);
+    if (slug && !byRaSlug.has(slug)) byRaSlug.set(slug, e.id);
+    const key = norm(e.title);
+    if (key && !byName.has(key)) byName.set(key, e.id);
+  }
+  for (const e of EVENTS){
+    for (const r of e.related){
+      const slug = (r.urlSafeName || '').toLowerCase();
+      const id = (slug && byRaSlug.get(slug)) ?? byName.get(norm(r.name)) ?? null;
+      r.matchId = (id != null && id !== e.id) ? id : null;
+    }
+  }
+}
 
 const NIGHTS = [...new Map(EVENTS.map(e => [e.nightKey, e.nightLabel])).entries()]
   .map(([key,label]) => {
@@ -341,6 +434,13 @@ function highlight(text, toks){
 
 const CONF_LABEL = { high:'Link geprüft', medium:'Link wahrscheinlich', low:'Link unsicher', none:'' };
 
+function fmtDur(ms){
+  if (!ms) return '';
+  const s = Math.round(ms/1000);
+  const h = Math.floor(s/3600), m = Math.floor((s%3600)/60), sec = s%60;
+  return (h ? h + ':' + pad(m) : m) + ':' + pad(sec);
+}
+
 function cardHTML(e, toks){
   const g = e.genres.map(k => {
     const m = GENRE_META[k];
@@ -352,7 +452,23 @@ function cardHTML(e, toks){
     ? `<a class="sc ${e.conf === 'low' ? 'low' : ''}" href="${esc(e.soundcloud)}" target="_blank" rel="noopener">
          ☁︎ SoundCloud <span class="conf">${CONF_LABEL[e.conf] || ''}</span></a>`
     : `<span class="nosc">kein SoundCloud-Profil gefunden</span>`;
-  return `<article class="card${isNow(e) ? ' now' : ''}">
+  const ra = e.ra
+    ? `<a class="ra ${e.raConf === 'low' ? 'low' : ''}" href="${esc(e.ra)}" target="_blank" rel="noopener">
+         RA Resident Advisor <span class="conf">${CONF_LABEL[e.raConf] || ''}</span></a>`
+    : '';
+  const tracks = e.tracks.length
+    ? `<div class="tracks">${e.tracks.map(t => `
+        <button class="track" type="button" data-url="${esc(t.permalink_url)}" data-title="${esc(t.title)}" data-artist="${esc(t.artist || e.title)}">
+          <span class="picon">▶</span><span class="ttitle">${esc(t.title)}</span><span class="tdur">${fmtDur(t.duration)}</span>
+        </button>`).join('')}</div>`
+    : '';
+  const related = e.related.length
+    ? `<div class="related"><span class="related-label">Verbunden mit</span>${e.related.map(r => r.matchId
+        ? `<button class="tag rel" type="button" data-jump="${r.matchId}" title="Zu ${esc(r.name)} springen">${esc(r.name)}</button>`
+        : `<span class="tag rel muted" title="Tritt nicht auf diesem Festival auf">${esc(r.name)}</span>`
+      ).join('')}</div>`
+    : '';
+  return `<article class="card${isNow(e) ? ' now' : ''}" data-id="${e.id}">
     <div class="top">
       <h3>${highlight(e.title, toks)}</h3>
       ${isNow(e) ? '<span class="badge-now">läuft</span>' : ''}
@@ -364,7 +480,9 @@ function cardHTML(e, toks){
     </div>
     <div class="tags">${g}</div>
     <p class="desc">${highlight(e.desc, toks)}</p>
-    ${sc}
+    ${tracks}
+    ${related}
+    <div class="links">${sc}${ra}</div>
   </article>`;
 }
 
@@ -380,6 +498,9 @@ function render(){
   document.getElementById('status').innerHTML = hits.length
     ? `<b>${hits.length}</b> von ${EVENTS.length} Acts${describeFilters()}`
     : `<b>0</b> Treffer${describeFilters()}`;
+
+  const n = activeFilterCount();
+  document.getElementById('filterSummary').textContent = n ? `(${n})` : '';
 
   if (!hits.length){
     list.innerHTML = `<div class="empty"><h2>Nichts gefunden</h2><p>${
@@ -419,6 +540,18 @@ function describeFilters(){
   if (state.onlySc) p.push('mit SoundCloud');
   if (state.now) p.push('jetzt & nächste 3 h');
   return p.length ? ' · ' + p.join(' · ') : '';
+}
+
+/* Anzahl aktiver Filter fürs Toggle-Badge auf Mobile */
+function activeFilterCount(){
+  let n = 0;
+  if (state.q) n++;
+  if (state.genres.size) n++;
+  if (state.stage) n++;
+  if (state.night) n++;
+  if (state.onlySc) n++;
+  if (state.now) n++;
+  return n;
 }
 
 /* Chip-Zähler zeigen die Treffer, wenn nur dieser eine Filter zusätzlich greift */
@@ -515,8 +648,12 @@ function buildUI(){
     syncUI(); render(); window.scrollTo({top:0});
   });
 
-  // Genre-Tag auf einer Karte anklicken = nach diesem Stil filtern
+  // Track anklicken = SoundCloud-Mini-Player öffnen; Genre-Tag anklicken = nach Stil filtern
   document.getElementById('list').addEventListener('click', ev => {
+    const tr = ev.target.closest('.track');
+    if (tr){ openPlayer(tr); return; }
+    const rel = ev.target.closest('.tag.rel');
+    if (rel){ if (rel.dataset.jump) jumpToEvent(rel.dataset.jump); return; }
     const b = ev.target.closest('.tag'); if (!b) return;
     const k = b.dataset.genre;
     state.genres.has(k) ? state.genres.delete(k) : state.genres.add(k);
@@ -527,6 +664,27 @@ function buildUI(){
   document.getElementById('kpiStages').textContent = STAGES.length;
   document.getElementById('kpiDays').textContent = NIGHTS.length;
   document.getElementById('kpiSc').textContent = EVENTS.filter(e => e.soundcloud).length;
+  document.getElementById('kpiRa').textContent = EVENTS.filter(e => e.ra).length;
+
+  // Mobile: Filterleiste ein-/ausklappen (bleibt auf Desktop per CSS immer offen)
+  const filterToggle = document.getElementById('filterToggle');
+  const filterPanel = document.getElementById('filterPanel');
+  filterToggle.addEventListener('click', () => {
+    const open = filterPanel.classList.toggle('open');
+    filterToggle.setAttribute('aria-expanded', String(open));
+  });
+}
+/* Sprung zu einem verlinkten Act: alle Filter zurücksetzen, damit die Karte sichtbar ist, dann hinscrollen */
+function jumpToEvent(id){
+  state.q=''; state.genres.clear(); state.stage=''; state.night=''; state.onlySc=false; state.now=false;
+  syncUI(); render();
+  requestAnimationFrame(() => {
+    const el = document.querySelector(`.card[data-id="${id}"]`);
+    if (!el) return;
+    el.scrollIntoView({behavior:'smooth', block:'center'});
+    el.classList.add('flash');
+    setTimeout(() => el.classList.remove('flash'), 1600);
+  });
 }
 function syncGenreChips(){
   document.querySelectorAll('.chip[data-genre]').forEach(c =>
@@ -544,7 +702,45 @@ function syncUI(){
     c.setAttribute('aria-pressed', String(c.dataset.night === state.night)));
   if (state.genres.size) document.getElementById('genreBox').open = true;
   syncGenreChips();
+  if (activeFilterCount()){
+    document.getElementById('filterPanel').classList.add('open');
+    document.getElementById('filterToggle').setAttribute('aria-expanded', 'true');
+  }
 }
+
+/* ---------- SoundCloud Mini-Player ---------- */
+const miniplayer = document.getElementById('miniplayer');
+const mpFrame = document.getElementById('mpFrame');
+let activeTrackBtn = null;
+
+function openPlayer(btn){
+  if (activeTrackBtn) activeTrackBtn.classList.remove('playing');
+  activeTrackBtn = btn; btn.classList.add('playing');
+  document.getElementById('mpTitle').textContent = btn.dataset.title;
+  document.getElementById('mpArtist').textContent = btn.dataset.artist;
+  const src = 'https://w.soundcloud.com/player/?url=' + encodeURIComponent(btn.dataset.url) +
+    '&color=%23ff5d00&auto_play=true&hide_related=true&show_comments=false' +
+    '&show_user=true&show_reposts=false&show_teaser=false&visual=false';
+  mpFrame.innerHTML = `<iframe width="100%" height="110" scrolling="no" frameborder="no"
+    allow="autoplay" src="${src}"></iframe>`;
+  miniplayer.classList.add('open');
+  document.body.classList.add('has-miniplayer');
+}
+function closePlayer(){
+  miniplayer.classList.remove('open');
+  mpFrame.innerHTML = '';
+  if (activeTrackBtn) activeTrackBtn.classList.remove('playing');
+  activeTrackBtn = null;
+  document.body.classList.remove('has-miniplayer');
+}
+document.getElementById('mpClose').addEventListener('click', closePlayer);
+document.addEventListener('keydown', ev => {
+  if (ev.key === 'Escape' && miniplayer.classList.contains('open')) closePlayer();
+});
+const mpRO = new ResizeObserver(() => {
+  document.documentElement.style.setProperty('--mp-h', miniplayer.getBoundingClientRect().height + 'px');
+});
+mpRO.observe(miniplayer);
 
 /* Sticky-Offset der Tagesüberschriften an die Höhe der Filterleiste koppeln */
 const ro = new ResizeObserver(() => {

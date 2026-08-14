@@ -1,0 +1,57 @@
+[
+  {
+    "artistId": "34712",
+    "name": "Heimlich Knüller",
+    "urlSafeName": "heimlichknuller",
+    "artistUrl": "https://ra.co/dj/heimlichknuller",
+    "imageUrl": "https://static.ra.co/images/profiles/heimlichknuller.jpg?dateUpdated=1336571200000",
+    "biography": "Heimlich Knüller ist einer der wenigen Djs.....",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/profile.php?id=100000679674357",
+    "soundcloud": "https://www.soundcloud.com/heimlich-muller",
+    "website": "http://www.freudentaumel.com",
+    "followerCount": 853,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:10.949695+00:00",
+    "relatedArtists": [
+      {
+        "id": "39600",
+        "name": "Sven Dohse",
+        "urlSafeName": "svendohse",
+        "contentUrl": "/dj/svendohse"
+      },
+      {
+        "id": "11558",
+        "name": "David Dorad",
+        "urlSafeName": "daviddorad",
+        "contentUrl": "/dj/daviddorad"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "14347",
+        "name": "Madmotormiquel",
+        "urlSafeName": "madmotormiquel",
+        "contentUrl": "/dj/madmotormiquel"
+      },
+      {
+        "id": "14537",
+        "name": "Kuriose Naturale",
+        "urlSafeName": "kuriosenaturale",
+        "contentUrl": "/dj/kuriosenaturale"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      }
+    ]
+  }
+]

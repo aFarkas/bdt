@@ -1,0 +1,73 @@
+[
+  {
+    "artistId": "56863",
+    "name": "Whrikk",
+    "urlSafeName": "whrikk",
+    "artistUrl": "https://ra.co/dj/whrikk",
+    "imageUrl": "https://static.ra.co/images/profiles/square/whrikk.jpg?dateUpdated=1429789619000",
+    "biography": "Whrikk’s raw, heavy and surprising sets morph through the farther depths of the underground trance scene, to contemporary techno and hardware-drenched productions of his own.",
+    "country": "Netherlands",
+    "region": "Amsterdam",
+    "facebook": "https://www.facebook.com/Whrikk",
+    "instagram": "https://www.instagram.com/whrikk",
+    "soundcloud": "https://www.soundcloud.com/whrikk",
+    "discogs": "https://www.discogs.com/artist/1128716-Whrikk",
+    "bandcamp": "https://whrikk.bandcamp.com",
+    "followerCount": 121,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2385114",
+        "title": "PSYLÂN 2026 · Alien Paradise",
+        "date": "2026-09-04",
+        "startTime": "10:00",
+        "eventUrl": "https://ra.co/events/2385114",
+        "venue": "Scoutinglandgoed Zeewolde",
+        "genres": [
+          "Techno",
+          "Psytrance"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:02.565646+00:00",
+    "relatedArtists": [
+      {
+        "id": "180144",
+        "name": "Traskel",
+        "urlSafeName": "traskel",
+        "contentUrl": "/dj/traskel"
+      },
+      {
+        "id": "62724",
+        "name": "Ruby My Dear",
+        "urlSafeName": "rubymydear",
+        "contentUrl": "/dj/rubymydear"
+      },
+      {
+        "id": "169678",
+        "name": "OOZE",
+        "urlSafeName": "ooze",
+        "contentUrl": "/dj/ooze"
+      },
+      {
+        "id": "96977",
+        "name": "Val Vashar",
+        "urlSafeName": "valvashar",
+        "contentUrl": "/dj/valvashar"
+      },
+      {
+        "id": "79282",
+        "name": "HypoGeo",
+        "urlSafeName": "hypogeo",
+        "contentUrl": "/dj/hypogeo"
+      },
+      {
+        "id": "76638",
+        "name": "Spekki Webu",
+        "urlSafeName": "spekkiwebu",
+        "contentUrl": "/dj/spekkiwebu"
+      }
+    ]
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "artistId": "130566",
+    "name": "Baerbel",
+    "urlSafeName": "baerbel",
+    "artistUrl": "https://ra.co/dj/baerbel",
+    "imageUrl": "https://static.ra.co/images/profiles/square/baerbel.jpg?dateUpdated=1697042029000",
+    "biography": "High energy emotional rollercoaster with provocative vocals and punchy basslines. There are no rules! Bad twin Baerbel traps you on the dancefloor with groovey, crazy psytechno with a twist. Good twin Baerbelle lifts you up with trashy baerbelhouse madness",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/baerbal_official",
+    "soundcloud": "https://www.soundcloud.com/baerbel_official",
+    "followerCount": 50,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2486058",
+        "title": "Pfandidos Klubnacht (8 Jahre Thälmannpark Special) w/ Sire Jonah, Mareike Bautz, SACID uvm",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2486058",
+        "venue": "Jonny Knüppel",
+        "venueUrl": "https://ra.co/clubs/105642",
+        "genres": [
+          "Trance",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2488934",
+        "title": "Petrified Phoenix Showcase in Odonien",
+        "date": "2026-08-29",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2488934",
+        "venue": "Odonien",
+        "venueUrl": "https://ra.co/clubs/10929",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2506540",
+        "title": "10 Jahre Wolke x Scholli Openair Closing",
+        "date": "2026-09-12",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2506540",
+        "venue": "Lieberscholli",
+        "venueUrl": "https://ra.co/clubs/226763",
+        "genres": [
+          "Techno",
+          "Tech House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:28.962369+00:00",
+    "relatedArtists": [
+      {
+        "id": "131127",
+        "name": "Ciao 3lla",
+        "urlSafeName": "ciao3lla-2",
+        "contentUrl": "/dj/ciao3lla-2"
+      },
+      {
+        "id": "138079",
+        "name": "JUSTICE (DE)",
+        "urlSafeName": "justicede",
+        "contentUrl": "/dj/justicede"
+      },
+      {
+        "id": "126778",
+        "name": "lisa luka",
+        "urlSafeName": "lisa-luka",
+        "contentUrl": "/dj/lisa-luka"
+      },
+      {
+        "id": "110527",
+        "name": "Ele Luz",
+        "urlSafeName": "eleluz",
+        "contentUrl": "/dj/eleluz"
+      },
+      {
+        "id": "112025",
+        "name": "TraumaMia",
+        "urlSafeName": "traumamia",
+        "contentUrl": "/dj/traumamia"
+      },
+      {
+        "id": "116568",
+        "name": "Horst Haller",
+        "urlSafeName": "horsthaller",
+        "contentUrl": "/dj/horsthaller"
+      }
+    ]
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "artistId": "41589",
+    "name": "Zombies In Miami",
+    "urlSafeName": "zombiesinmiami",
+    "artistUrl": "https://ra.co/dj/zombiesinmiami",
+    "imageUrl": "https://static.ra.co/images/profiles/square/zombiesinmiami.jpg?dateUpdated=1771885263407",
+    "biography": "ZIM",
+    "country": "Mexico",
+    "region": "Aguascalientes",
+    "facebook": "https://www.facebook.com/zombiesinmiami",
+    "instagram": "https://www.instagram.com/zombiesinmiami",
+    "soundcloud": "https://www.soundcloud.com/zombiesinmiami",
+    "discogs": "https://www.discogs.com/artist/Zombies-In-Miami",
+    "bandcamp": "https://zombiesinmiami.bandcamp.com",
+    "website": "http://www.sweatlodgeagency.com/artist/zombies-in-miami/",
+    "followerCount": 3766,
+    "upcomingEventsCount": 5,
+    "upcomingEvents": [
+      {
+        "eventId": "2510338",
+        "title": "Kaiku presents: Zombies In Miami",
+        "date": "2026-08-15",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2510338",
+        "venue": "Kaiku",
+        "venueUrl": "https://ra.co/clubs/84949"
+      },
+      {
+        "eventId": "2485463",
+        "title": "Klubnacht",
+        "date": "2026-08-22",
+        "startTime": "23:59",
+        "eventUrl": "https://ra.co/events/2485463",
+        "venue": "Berghain | Panorama Bar | Säule",
+        "venueUrl": "https://ra.co/clubs/5031"
+      },
+      {
+        "eventId": "2487239",
+        "title": "Pangaea & Zombies In Miami X POLIFONIC.MX",
+        "date": "2026-08-29",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2487239",
+        "venue": "Polifonic.MX",
+        "venueUrl": "https://ra.co/clubs/251462",
+        "genres": [
+          "House"
+        ]
+      },
+      {
+        "eventId": "2489939",
+        "title": "Festival Não Existe 2026",
+        "date": "2026-09-05",
+        "startTime": "18:00",
+        "eventUrl": "https://ra.co/events/2489939",
+        "venue": "Central 1926",
+        "venueUrl": "https://ra.co/clubs/204698",
+        "genres": [
+          "Experimental",
+          "Electronica"
+        ]
+      },
+      {
+        "eventId": "2444591",
+        "title": "Sights & Sounds: Zombies In Miami",
+        "date": "2026-11-07",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2444591",
+        "venue": "The Chocolate Factory",
+        "venueUrl": "https://ra.co/clubs/213602",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:03.073175+00:00",
+    "relatedArtists": [
+      {
+        "id": "4415",
+        "name": "Sakro",
+        "urlSafeName": "sakro",
+        "contentUrl": "/dj/sakro"
+      },
+      {
+        "id": "15807",
+        "name": "Rebolledo",
+        "urlSafeName": "rebolledo",
+        "contentUrl": "/dj/rebolledo"
+      },
+      {
+        "id": "699",
+        "name": "Jen Cardini",
+        "urlSafeName": "jencardini",
+        "contentUrl": "/dj/jencardini"
+      },
+      {
+        "id": "17993",
+        "name": "PARAMIDA",
+        "urlSafeName": "paramida",
+        "contentUrl": "/dj/paramida"
+      },
+      {
+        "id": "73526",
+        "name": "Mystery Affair",
+        "urlSafeName": "mysteryaffair",
+        "contentUrl": "/dj/mysteryaffair"
+      },
+      {
+        "id": "3839",
+        "name": "CarlosGrant",
+        "urlSafeName": "carlosgrant",
+        "contentUrl": "/dj/carlosgrant"
+      }
+    ]
+  }
+]

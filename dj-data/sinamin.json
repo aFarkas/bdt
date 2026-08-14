@@ -1,0 +1,58 @@
+[
+  {
+    "artistId": "106972",
+    "name": "Sinamin",
+    "urlSafeName": "sinamin",
+    "artistUrl": "https://ra.co/dj/sinamin",
+    "imageUrl": "https://static.ra.co/images/profiles/square/sinamin.jpg?dateUpdated=1648028963000",
+    "biography": "Disco & House with a sense of sun – positive dance music",
+    "country": "Germany",
+    "region": "Dresden",
+    "facebook": "https://www.facebook.com/sinaminsound",
+    "instagram": "https://www.instagram.com/__sinamin",
+    "soundcloud": "https://www.soundcloud.com/sinamin_sound",
+    "website": "https://biglink.to/sinamin",
+    "followerCount": 130,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:06.123669+00:00",
+    "relatedArtists": [
+      {
+        "id": "117612",
+        "name": "Bert Radscho",
+        "urlSafeName": "bertradscho",
+        "contentUrl": "/dj/bertradscho"
+      },
+      {
+        "id": "116568",
+        "name": "Horst Haller",
+        "urlSafeName": "horsthaller",
+        "contentUrl": "/dj/horsthaller"
+      },
+      {
+        "id": "101759",
+        "name": "Temple Tears",
+        "urlSafeName": "templetears",
+        "contentUrl": "/dj/templetears"
+      },
+      {
+        "id": "114875",
+        "name": "bīsu",
+        "urlSafeName": "bisu",
+        "contentUrl": "/dj/bisu"
+      },
+      {
+        "id": "110838",
+        "name": "Frida Darko",
+        "urlSafeName": "fridadarko",
+        "contentUrl": "/dj/fridadarko"
+      },
+      {
+        "id": "14954",
+        "name": "Ronald Koon",
+        "urlSafeName": "ronaldkoon",
+        "contentUrl": "/dj/ronaldkoon"
+      }
+    ]
+  }
+]

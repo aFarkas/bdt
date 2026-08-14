@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "118087",
+    "name": "Haensen&Gretel",
+    "urlSafeName": "haensengretel",
+    "artistUrl": "https://ra.co/dj/haensengretel",
+    "imageUrl": "https://static.ra.co/images/profiles/square/haensengretel.jpg?dateUpdated=1675093024000",
+    "biography": "Knusper, knusper Knäuschen..der Bass droppt in ihrm Häuschen",
+    "country": "Germany",
+    "region": "Berlin",
+    "soundcloud": "https://www.soundcloud.com/haensenundgretel",
+    "followerCount": 118,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:05.454569+00:00",
+    "relatedArtists": [
+      {
+        "id": "94516",
+        "name": "Alma Linda",
+        "urlSafeName": "almalinda",
+        "contentUrl": "/dj/almalinda"
+      },
+      {
+        "id": "94355",
+        "name": "Judith van Waterkant",
+        "urlSafeName": "judithvanwaterkant",
+        "contentUrl": "/dj/judithvanwaterkant"
+      },
+      {
+        "id": "117907",
+        "name": "ELIZEN THE EMPEROR",
+        "urlSafeName": "elizentheemperor",
+        "contentUrl": "/dj/elizentheemperor"
+      },
+      {
+        "id": "126777",
+        "name": "Carlo Bonanza",
+        "urlSafeName": "carlobonanza",
+        "contentUrl": "/dj/carlobonanza"
+      },
+      {
+        "id": "130566",
+        "name": "Baerbel",
+        "urlSafeName": "baerbel",
+        "contentUrl": "/dj/baerbel"
+      },
+      {
+        "id": "106972",
+        "name": "Sinamin",
+        "urlSafeName": "sinamin",
+        "contentUrl": "/dj/sinamin"
+      }
+    ]
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "artistId": "88096",
+    "name": "Henri Bergmann",
+    "urlSafeName": "henribergmann",
+    "artistUrl": "https://ra.co/dj/henribergmann",
+    "imageUrl": "https://static.ra.co/images/profiles/henribergmann.jpg?dateUpdated=1553513206000",
+    "biography": "Henri Bergmann is a house & techno producer and DJ, with an emotive and melodic sound.",
+    "country": "United Kingdom",
+    "region": "London",
+    "facebook": "https://www.facebook.com/henribergmannofficial",
+    "instagram": "https://www.instagram.com/henri",
+    "soundcloud": "https://www.soundcloud.com/henribergmannofficial",
+    "website": "http://www.henribergmann.com",
+    "followerCount": 2529,
+    "upcomingEventsCount": 6,
+    "upcomingEvents": [
+      {
+        "eventId": "2375358",
+        "title": "Anyma presents ÆDEN",
+        "date": "2026-08-18",
+        "startTime": "23:30",
+        "eventUrl": "https://ra.co/events/2375358",
+        "venue": "[UNVRS]",
+        "venueUrl": "https://ra.co/clubs/245319",
+        "genres": [
+          "Progressive House"
+        ]
+      },
+      {
+        "eventId": "2384275",
+        "title": "Resistance Ibiza",
+        "date": "2026-08-26",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2384275",
+        "venue": "Amnesia Ibiza",
+        "venueUrl": "https://ra.co/clubs/764",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2489340",
+        "title": "ZAMNA COLOGNE 2026",
+        "date": "2026-08-29",
+        "startTime": "15:00",
+        "eventUrl": "https://ra.co/events/2489340",
+        "venue": "Mediapark Köln",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2478099",
+        "title": "Frequency Forest 2026 - 2 Stages - 3-Day Camping Festival NSW",
+        "date": "2026-09-25",
+        "startTime": "09:00",
+        "eventUrl": "https://ra.co/events/2478099",
+        "venue": "Maitland Showground",
+        "venueUrl": "https://ra.co/clubs/10214",
+        "genres": [
+          "Techno",
+          "Psytrance"
+        ]
+      },
+      {
+        "eventId": "2266894",
+        "title": "Henri Bergmann CDMX",
+        "date": "2026-10-03",
+        "startTime": "20:00",
+        "eventUrl": "https://ra.co/events/2266894",
+        "venue": "Pasaje America",
+        "venueUrl": "https://ra.co/clubs/11260",
+        "genres": [
+          "Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:12.010355+00:00",
+    "relatedArtists": [
+      {
+        "id": "83909",
+        "name": "Brina Knauss",
+        "urlSafeName": "brinaknauss",
+        "contentUrl": "/dj/brinaknauss"
+      },
+      {
+        "id": "43856",
+        "name": "Agents Of Time",
+        "urlSafeName": "agentsoftime",
+        "contentUrl": "/dj/agentsoftime"
+      },
+      {
+        "id": "133653",
+        "name": "Zamna Soundsystem",
+        "urlSafeName": "zamnasoundsystem",
+        "contentUrl": "/dj/zamnasoundsystem"
+      },
+      {
+        "id": "16885",
+        "name": "Fideles",
+        "urlSafeName": "fideles",
+        "contentUrl": "/dj/fideles"
+      },
+      {
+        "id": "78238",
+        "name": "Øostil",
+        "urlSafeName": "oostil",
+        "contentUrl": "/dj/oostil"
+      },
+      {
+        "id": "1018",
+        "name": "Argy",
+        "urlSafeName": "argy",
+        "contentUrl": "/dj/argy"
+      }
+    ]
+  }
+]

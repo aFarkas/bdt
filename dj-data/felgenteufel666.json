@@ -1,0 +1,29 @@
+[
+  {
+    "artistId": "146397",
+    "name": "FELGENTEUFEL666",
+    "urlSafeName": "felgenteufel666",
+    "artistUrl": "https://ra.co/dj/felgenteufel666",
+    "imageUrl": "https://static.ra.co/images/profiles/square/felgenteufel666.jpg?dateUpdated=1721754571000",
+    "country": "Germany",
+    "region": "Berlin",
+    "followerCount": 29,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:40.541752+00:00",
+    "relatedArtists": [
+      {
+        "id": "48830",
+        "name": "Juan Ramos",
+        "urlSafeName": "juanramos",
+        "contentUrl": "/dj/juanramos"
+      },
+      {
+        "id": "29983",
+        "name": "Ady Toledano",
+        "urlSafeName": "adytoledano",
+        "contentUrl": "/dj/adytoledano"
+      }
+    ]
+  }
+]

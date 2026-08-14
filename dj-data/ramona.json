@@ -1,0 +1,57 @@
+[
+  {
+    "artistId": "59017",
+    "name": "Ramona Wouters",
+    "urlSafeName": "ramona",
+    "artistUrl": "https://ra.co/dj/ramona",
+    "imageUrl": "https://static.ra.co/images/profiles/ramona.jpg?dateUpdated=1657141791000",
+    "biography": "l",
+    "country": "United States of America",
+    "region": "San Francisco/Oakland",
+    "facebook": "https://www.facebook.com/RamonaWoutersDJ",
+    "soundcloud": "https://www.soundcloud.com/ramonawouters",
+    "website": "http://ramonawouters.com",
+    "followerCount": 80,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:38.801874+00:00",
+    "relatedArtists": [
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "66744",
+        "name": "Mimi Love",
+        "urlSafeName": "mimilove",
+        "contentUrl": "/dj/mimilove"
+      },
+      {
+        "id": "67398",
+        "name": "Caleesi",
+        "urlSafeName": "caleesi",
+        "contentUrl": "/dj/caleesi"
+      },
+      {
+        "id": "69365",
+        "name": "Sarah Kreis",
+        "urlSafeName": "sarahkreis",
+        "contentUrl": "/dj/sarahkreis"
+      },
+      {
+        "id": "72368",
+        "name": "Sarah Wild",
+        "urlSafeName": "sarahwild",
+        "contentUrl": "/dj/sarahwild"
+      },
+      {
+        "id": "9552",
+        "name": "Acid Pauli",
+        "urlSafeName": "acidpauli",
+        "contentUrl": "/dj/acidpauli"
+      }
+    ]
+  }
+]

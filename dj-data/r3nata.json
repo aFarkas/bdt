@@ -1,0 +1,54 @@
+[
+  {
+    "artistId": "92392",
+    "name": "R3NATA",
+    "urlSafeName": "r3nata",
+    "artistUrl": "https://ra.co/dj/r3nata",
+    "imageUrl": "https://static.ra.co/images/profiles/r3nata.jpg?dateUpdated=1776796470330",
+    "biography": "∧,,,∧\n( ̳• · • ̳)\n/ づ♫",
+    "instagram": "https://www.instagram.com/r3nata.unofficial",
+    "soundcloud": "https://www.soundcloud.com/r_3_n_a_t_a",
+    "followerCount": 51,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:57.806195+00:00",
+    "relatedArtists": [
+      {
+        "id": "116178",
+        "name": "Corios",
+        "urlSafeName": "corios",
+        "contentUrl": "/dj/corios"
+      },
+      {
+        "id": "94937",
+        "name": "Urem",
+        "urlSafeName": "urem",
+        "contentUrl": "/dj/urem"
+      },
+      {
+        "id": "118209",
+        "name": "Naicet",
+        "urlSafeName": "naicet",
+        "contentUrl": "/dj/naicet"
+      },
+      {
+        "id": "133618",
+        "name": "Elias Goldmund",
+        "urlSafeName": "eliasgoldmund",
+        "contentUrl": "/dj/eliasgoldmund"
+      },
+      {
+        "id": "125141",
+        "name": "Mona Pirzad",
+        "urlSafeName": "monapirzad",
+        "contentUrl": "/dj/monapirzad"
+      },
+      {
+        "id": "91549",
+        "name": "Tvísker",
+        "urlSafeName": "tvisker",
+        "contentUrl": "/dj/tvisker"
+      }
+    ]
+  }
+]

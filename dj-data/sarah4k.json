@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "130335",
+    "name": "sarah4K",
+    "urlSafeName": "sarah4k",
+    "artistUrl": "https://ra.co/dj/sarah4k",
+    "imageUrl": "https://static.ra.co/images/profiles/square/sarah4k.jpg?dateUpdated=1696585860000",
+    "country": "Germany",
+    "region": "Bremen",
+    "instagram": "https://www.instagram.com/sarah4k.wav",
+    "soundcloud": "https://www.soundcloud.com/sarah4k",
+    "followerCount": 2257,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:45.913839+00:00",
+    "relatedArtists": [
+      {
+        "id": "115683",
+        "name": "DJ https",
+        "urlSafeName": "djhttps",
+        "contentUrl": "/dj/djhttps"
+      },
+      {
+        "id": "119814",
+        "name": "Lenny Fuck",
+        "urlSafeName": "lennyfuck",
+        "contentUrl": "/dj/lennyfuck"
+      },
+      {
+        "id": "154896",
+        "name": "S.3000",
+        "urlSafeName": "s3000-de",
+        "contentUrl": "/dj/s3000-de"
+      },
+      {
+        "id": "130019",
+        "name": "DJ Buona Sara",
+        "urlSafeName": "djbuonasara",
+        "contentUrl": "/dj/djbuonasara"
+      },
+      {
+        "id": "132101",
+        "name": "DJ-Ween",
+        "urlSafeName": "dj-ween",
+        "contentUrl": "/dj/dj-ween"
+      },
+      {
+        "id": "116681",
+        "name": "EUROBABES",
+        "urlSafeName": "eurobabes",
+        "contentUrl": "/dj/eurobabes"
+      }
+    ]
+  }
+]

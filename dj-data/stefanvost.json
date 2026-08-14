@@ -1,0 +1,30 @@
+[
+  {
+    "artistId": "158269",
+    "name": "Stefan Vöst",
+    "urlSafeName": "stefanvost",
+    "artistUrl": "https://ra.co/dj/stefanvost",
+    "imageUrl": "https://static.ra.co/images/profiles/square/stefanvost.jpg?dateUpdated=1740650476000",
+    "country": "Germany",
+    "region": "Augsburg",
+    "soundcloud": "https://www.soundcloud.com/stefan-voest",
+    "followerCount": 3,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:29.574260+00:00",
+    "relatedArtists": [
+      {
+        "id": "139950",
+        "name": "Le.Fu",
+        "urlSafeName": "le.fu",
+        "contentUrl": "/dj/le.fu"
+      },
+      {
+        "id": "77977",
+        "name": "ESSHAR",
+        "urlSafeName": "esshar",
+        "contentUrl": "/dj/esshar"
+      }
+    ]
+  }
+]

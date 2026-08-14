@@ -1,0 +1,58 @@
+[
+  {
+    "artistId": "73785",
+    "name": "Kuestenklatsch",
+    "urlSafeName": "kuestenklatsch",
+    "artistUrl": "https://ra.co/dj/kuestenklatsch",
+    "imageUrl": "https://static.ra.co/images/profiles/kuestenklatsch.jpg?dateUpdated=1516184935507",
+    "biography": "Kuestenklatsch – this ist he name of the Tech-House project of long-time friends Roman & Joerg",
+    "country": "Germany",
+    "region": "Hamburg",
+    "facebook": "https://www.facebook.com/kuestenklatsch",
+    "instagram": "https://www.instagram.com/kuestenklatsch_music",
+    "soundcloud": "https://www.soundcloud.com/kuestenklatsch",
+    "website": "http://www.kuestenklatsch.com",
+    "followerCount": 121,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:12.708348+00:00",
+    "relatedArtists": [
+      {
+        "id": "118813",
+        "name": "VABU",
+        "urlSafeName": "vabu",
+        "contentUrl": "/dj/vabu"
+      },
+      {
+        "id": "64796",
+        "name": "DirrtyDishes",
+        "urlSafeName": "dirrtydishes-de",
+        "contentUrl": "/dj/dirrtydishes-de"
+      },
+      {
+        "id": "70321",
+        "name": "Normanski",
+        "urlSafeName": "normanski",
+        "contentUrl": "/dj/normanski"
+      },
+      {
+        "id": "44937",
+        "name": "Erhardt Schuster",
+        "urlSafeName": "erhardtschuster",
+        "contentUrl": "/dj/erhardtschuster"
+      },
+      {
+        "id": "107613",
+        "name": "Sabura",
+        "urlSafeName": "sabura",
+        "contentUrl": "/dj/sabura"
+      },
+      {
+        "id": "115087",
+        "name": "Nina Hepburn",
+        "urlSafeName": "ninahepburn",
+        "contentUrl": "/dj/ninahepburn"
+      }
+    ]
+  }
+]

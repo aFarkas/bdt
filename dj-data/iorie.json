@@ -1,0 +1,72 @@
+[
+  {
+    "artistId": "62862",
+    "name": "Iorie",
+    "urlSafeName": "iorie",
+    "artistUrl": "https://ra.co/dj/iorie",
+    "imageUrl": "https://static.ra.co/images/profiles/square/iorie.jpg?dateUpdated=1478818914973",
+    "biography": "Iorie is a producer and DJ from Germany. He started young singing, playing instruments and combined it all later by starting to produce at the age of 15. His music ranges through all tempos always conjunct in the prupose to shake your body, move your h..",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/ioriemusic",
+    "soundcloud": "https://www.soundcloud.com/iorie",
+    "bandcamp": "https://iorie.bandcamp.com",
+    "followerCount": 3521,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2353106",
+        "title": "FOREVER 25 curated by Franca & Mimi Love",
+        "date": "2026-09-11",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2353106",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "House",
+          "Tech House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:27.763023+00:00",
+    "relatedArtists": [
+      {
+        "id": "14598",
+        "name": "Coss",
+        "urlSafeName": "coss",
+        "contentUrl": "/dj/coss"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "3338",
+        "name": "Mario Aureo",
+        "urlSafeName": "marioaureo",
+        "contentUrl": "/dj/marioaureo"
+      },
+      {
+        "id": "34712",
+        "name": "Heimlich Knüller",
+        "urlSafeName": "heimlichknuller",
+        "contentUrl": "/dj/heimlichknuller"
+      },
+      {
+        "id": "14347",
+        "name": "Madmotormiquel",
+        "urlSafeName": "madmotormiquel",
+        "contentUrl": "/dj/madmotormiquel"
+      }
+    ]
+  }
+]

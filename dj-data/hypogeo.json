@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "79282",
+    "name": "HypoGeo",
+    "urlSafeName": "hypogeo",
+    "artistUrl": "https://ra.co/dj/hypogeo",
+    "imageUrl": "https://static.ra.co/images/profiles/hypogeo.jpg?dateUpdated=1522166697000",
+    "country": "Germany",
+    "region": "Berlin",
+    "soundcloud": "https://www.soundcloud.com/hypogeo",
+    "bandcamp": "https://hypogeo.bandcamp.com",
+    "followerCount": 276,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:39.137357+00:00",
+    "relatedArtists": [
+      {
+        "id": "28314",
+        "name": "Josephine Wedekind",
+        "urlSafeName": "josephinewedekind",
+        "contentUrl": "/dj/josephinewedekind"
+      },
+      {
+        "id": "96977",
+        "name": "Val Vashar",
+        "urlSafeName": "valvashar",
+        "contentUrl": "/dj/valvashar"
+      },
+      {
+        "id": "8382",
+        "name": "Ash Roy",
+        "urlSafeName": "ashroy",
+        "contentUrl": "/dj/ashroy"
+      },
+      {
+        "id": "89963",
+        "name": "Ajja",
+        "urlSafeName": "ajja",
+        "contentUrl": "/dj/ajja"
+      },
+      {
+        "id": "160245",
+        "name": "Lilian",
+        "urlSafeName": "lilian",
+        "contentUrl": "/dj/lilian"
+      },
+      {
+        "id": "86329",
+        "name": "Emok",
+        "urlSafeName": "emok",
+        "contentUrl": "/dj/emok"
+      }
+    ]
+  }
+]

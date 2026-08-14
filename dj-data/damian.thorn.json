@@ -1,0 +1,58 @@
+[
+  {
+    "artistId": "5609",
+    "name": "Damian.Thorn",
+    "urlSafeName": "damian.thorn",
+    "artistUrl": "https://ra.co/dj/damian.thorn",
+    "imageUrl": "https://static.ra.co/images/profiles/square/damian.thorn.jpg?dateUpdated=1484645045603",
+    "biography": "\"magic happens on the fly and not with preparation\"\nbehind the decks since 1998.\nvinyl lover and audio nerd.\nberlin nightlife dompteur.\nthe enfant terrible of electronic music.\ni am what i am.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/Damian.Thorn.DJ",
+    "instagram": "https://www.instagram.com/damian.thorn",
+    "soundcloud": "https://www.soundcloud.com/damianthorn",
+    "website": "http://www.facebook.com/damian.thorn.dj",
+    "followerCount": 106,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:18.123082+00:00",
+    "relatedArtists": [
+      {
+        "id": "38919",
+        "name": "deep.thru.sound",
+        "urlSafeName": "deep.thru.sound",
+        "contentUrl": "/dj/deep.thru.sound"
+      },
+      {
+        "id": "13422",
+        "name": "Meggy",
+        "urlSafeName": "meggy",
+        "contentUrl": "/dj/meggy"
+      },
+      {
+        "id": "7016",
+        "name": "Yannick Robyns",
+        "urlSafeName": "yannickrobyns",
+        "contentUrl": "/dj/yannickrobyns"
+      },
+      {
+        "id": "1803",
+        "name": "Sven Weisemann",
+        "urlSafeName": "svenweisemann",
+        "contentUrl": "/dj/svenweisemann"
+      },
+      {
+        "id": "13929",
+        "name": "Charly Delhom",
+        "urlSafeName": "charlydelhom",
+        "contentUrl": "/dj/charlydelhom"
+      },
+      {
+        "id": "35637",
+        "name": "Sokool",
+        "urlSafeName": "sokool",
+        "contentUrl": "/dj/sokool"
+      }
+    ]
+  }
+]

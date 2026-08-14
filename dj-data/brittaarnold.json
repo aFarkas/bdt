@@ -1,0 +1,99 @@
+[
+  {
+    "artistId": "20192",
+    "name": "Britta Arnold",
+    "urlSafeName": "brittaarnold",
+    "artistUrl": "https://ra.co/dj/brittaarnold",
+    "imageUrl": "https://static.ra.co/images/profiles/square/brittaarnold.jpg?dateUpdated=1741007631447",
+    "biography": "Between the Berlin grey and grey you’ll sometimes find some fresh colors. A red bike, a girl with an unique style, in front of a wooden door. She opens it and shows you her home, her life, her studio. \nBritta Arnold is a child of Berlin.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/brittaarnold25/?ref=bookmarks",
+    "instagram": "https://www.instagram.com/brittaarnold25/",
+    "soundcloud": "https://www.soundcloud.com/britta-1",
+    "website": "http://wearee.nl/artist/britta-arnold/?o=management",
+    "followerCount": 2459,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2489668",
+        "title": "DER GEBURTSTAG: Gurken im Olymp (+ Sunday Open Air!)",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2489668",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2353106",
+        "title": "FOREVER 25 curated by Franca & Mimi Love",
+        "date": "2026-09-11",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2353106",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "House",
+          "Tech House"
+        ]
+      },
+      {
+        "eventId": "2469400",
+        "title": "Kater on THE OTHER SIDE",
+        "date": "2026-10-23",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2469400",
+        "venue": "THE OTHER SIDE",
+        "venueUrl": "https://ra.co/clubs/202249",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:49.884577+00:00",
+    "relatedArtists": [
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "10790",
+        "name": "Dirty Doering",
+        "urlSafeName": "dirtydoering",
+        "contentUrl": "/dj/dirtydoering"
+      },
+      {
+        "id": "5154",
+        "name": "Marcus Meinhardt",
+        "urlSafeName": "marcusmeinhardt",
+        "contentUrl": "/dj/marcusmeinhardt"
+      },
+      {
+        "id": "39600",
+        "name": "Sven Dohse",
+        "urlSafeName": "svendohse",
+        "contentUrl": "/dj/svendohse"
+      },
+      {
+        "id": "11558",
+        "name": "David Dorad",
+        "urlSafeName": "daviddorad",
+        "contentUrl": "/dj/daviddorad"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      }
+    ]
+  }
+]

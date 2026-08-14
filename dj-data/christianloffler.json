@@ -1,0 +1,121 @@
+[
+  {
+    "artistId": "10576",
+    "name": "Christian Löffler",
+    "urlSafeName": "christianloffler",
+    "artistUrl": "https://ra.co/dj/christianloffler",
+    "imageUrl": "https://static.ra.co/images/profiles/square/christianloffler.jpg?dateUpdated=1472561286383",
+    "biography": "Christian Löffler is a renowned German musician, DJ, and producer, widely celebrated for his distinctive electronic music blend that seamlessly integrates ambient, techno, and house elements.",
+    "country": "Germany",
+    "region": "Mecklenburg-Vorpommern",
+    "facebook": "https://www.facebook.com/christianloefflerofficial",
+    "instagram": "https://www.instagram.com/christianloeffler",
+    "soundcloud": "https://www.soundcloud.com/christianloeffler",
+    "discogs": "https://www.discogs.com/artist/Christian+Löffler",
+    "bandcamp": "https://christianloffler.bandcamp.com",
+    "website": "http://www.christian-loeffler.net",
+    "followerCount": 32431,
+    "upcomingEventsCount": 7,
+    "upcomingEvents": [
+      {
+        "eventId": "2419530",
+        "title": "Christian Löffler presents 'Until We Meet Again'",
+        "date": "2026-08-23",
+        "startTime": "15:00",
+        "eventUrl": "https://ra.co/events/2419530",
+        "venue": "The Cause",
+        "venueUrl": "https://ra.co/clubs/198121",
+        "genres": [
+          "Techno",
+          "Deep House"
+        ]
+      },
+      {
+        "eventId": "2248516",
+        "title": "Karrusel | 27–29 Aug 2026",
+        "date": "2026-08-27",
+        "startTime": "18:00",
+        "eventUrl": "https://ra.co/events/2248516",
+        "venue": "Hangaren",
+        "venueUrl": "https://ra.co/clubs/188249",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2496634",
+        "title": "Christian Löffler Open Air Berlin",
+        "date": "2026-08-29",
+        "startTime": "15:00",
+        "eventUrl": "https://ra.co/events/2496634",
+        "venue": "SAGE",
+        "venueUrl": "https://ra.co/clubs/47291",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2404353",
+        "title": "Until We Meet Again - Christian Löffler LIVE I Köln (Open Air)",
+        "date": "2026-09-05",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2404353",
+        "venue": "Südbrücke Open Air",
+        "venueUrl": "https://ra.co/clubs/288590"
+      },
+      {
+        "eventId": "2442240",
+        "title": "WooMooN CLOSING PARTY",
+        "date": "2026-10-02",
+        "startTime": "18:00",
+        "eventUrl": "https://ra.co/events/2442240",
+        "venue": "Cova Santa",
+        "venueUrl": "https://ra.co/clubs/92050",
+        "genres": [
+          "Electronica"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:09.850257+00:00",
+    "relatedArtists": [
+      {
+        "id": "42683",
+        "name": "Parra for Cuva",
+        "urlSafeName": "parraforcuva",
+        "contentUrl": "/dj/parraforcuva"
+      },
+      {
+        "id": "75147",
+        "name": "Fejká",
+        "urlSafeName": "fejka",
+        "contentUrl": "/dj/fejka"
+      },
+      {
+        "id": "1984",
+        "name": "Stimming",
+        "urlSafeName": "stimming",
+        "contentUrl": "/dj/stimming"
+      },
+      {
+        "id": "44672",
+        "name": "Kiasmos",
+        "urlSafeName": "kiasmos",
+        "contentUrl": "/dj/kiasmos"
+      },
+      {
+        "id": "23172",
+        "name": "Mind Against",
+        "urlSafeName": "mindagainst",
+        "contentUrl": "/dj/mindagainst"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      }
+    ]
+  }
+]

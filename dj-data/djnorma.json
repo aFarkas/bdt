@@ -1,0 +1,96 @@
+[
+  {
+    "artistId": "102474",
+    "name": "Dj Norma",
+    "urlSafeName": "djnorma",
+    "artistUrl": "https://ra.co/dj/djnorma",
+    "imageUrl": "https://static.ra.co/images/profiles/square/djnorma.jpg?dateUpdated=1751455628843",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/djnorma_",
+    "soundcloud": "https://www.soundcloud.com/djnorma",
+    "followerCount": 29,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2468441",
+        "title": "Katernacht with Felix Dickinson, Toribio, Desirée Falessi, Bell Towers + more",
+        "date": "2026-08-15",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2468441",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2284200",
+        "title": "The Island Festival 2026",
+        "date": "2026-09-03",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2284200",
+        "venue": "Obonjan",
+        "venueUrl": "https://ra.co/clubs/119514",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2477418",
+        "title": "Home Again Festival - 10 Years",
+        "date": "2026-09-12",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2477418",
+        "venue": "RSO.BERLIN",
+        "venueUrl": "https://ra.co/clubs/185172",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:31.047445+00:00",
+    "relatedArtists": [
+      {
+        "id": "148453",
+        "name": "Greta Spark",
+        "urlSafeName": "gretaspark",
+        "contentUrl": "/dj/gretaspark"
+      },
+      {
+        "id": "143123",
+        "name": "Power Squad",
+        "urlSafeName": "powersquad",
+        "contentUrl": "/dj/powersquad"
+      },
+      {
+        "id": "698",
+        "name": "Âme",
+        "urlSafeName": "ame",
+        "contentUrl": "/dj/ame"
+      },
+      {
+        "id": "38599",
+        "name": "Jimi Jules",
+        "urlSafeName": "jimijules",
+        "contentUrl": "/dj/jimijules"
+      },
+      {
+        "id": "79164",
+        "name": "Immy",
+        "urlSafeName": "immy",
+        "contentUrl": "/dj/immy"
+      },
+      {
+        "id": "1513",
+        "name": "Prosumer",
+        "urlSafeName": "prosumer",
+        "contentUrl": "/dj/prosumer"
+      }
+    ]
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "artistId": "67398",
+    "name": "Caleesi",
+    "urlSafeName": "caleesi",
+    "artistUrl": "https://ra.co/dj/caleesi",
+    "imageUrl": "https://static.ra.co/images/profiles/square/caleesi.jpg?dateUpdated=1488476488647",
+    "biography": "Electronic music artist based in Berlin.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com//djcaleesi",
+    "instagram": "https://www.instagram.com/caleesi_music",
+    "soundcloud": "https://www.soundcloud.com/caleesi",
+    "website": "https://www.circles-and-stones.com/caleesi",
+    "followerCount": 1031,
+    "upcomingEventsCount": 4,
+    "upcomingEvents": [
+      {
+        "eventId": "2501979",
+        "title": "Expedition Südpol",
+        "date": "2026-08-14",
+        "startTime": "23:59",
+        "eventUrl": "https://ra.co/events/2501979",
+        "venue": "Südpol",
+        "venueUrl": "https://ra.co/clubs/125232"
+      },
+      {
+        "eventId": "2489668",
+        "title": "DER GEBURTSTAG: Gurken im Olymp (+ Sunday Open Air!)",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2489668",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2417963",
+        "title": "Else x Innellea, Massano, Dyzen, Ede and many more",
+        "date": "2026-08-29",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2417963",
+        "venue": "Else",
+        "venueUrl": "https://ra.co/clubs/79607",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2424027",
+        "title": "Sonntags by Caleesi & Kreis",
+        "date": "2026-09-06",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2424027",
+        "venue": "gART.n",
+        "venueUrl": "https://ra.co/clubs/187654",
+        "genres": [
+          "Tech House",
+          "Disco"
+        ]
+      },
+      {
+        "eventId": "2469400",
+        "title": "Kater on THE OTHER SIDE",
+        "date": "2026-10-23",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2469400",
+        "venue": "THE OTHER SIDE",
+        "venueUrl": "https://ra.co/clubs/202249",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:13.336610+00:00",
+    "relatedArtists": [
+      {
+        "id": "69365",
+        "name": "Sarah Kreis",
+        "urlSafeName": "sarahkreis",
+        "contentUrl": "/dj/sarahkreis"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "66744",
+        "name": "Mimi Love",
+        "urlSafeName": "mimilove",
+        "contentUrl": "/dj/mimilove"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      },
+      {
+        "id": "34877",
+        "name": "Pauli Pocket",
+        "urlSafeName": "paulipocket",
+        "contentUrl": "/dj/paulipocket"
+      },
+      {
+        "id": "39600",
+        "name": "Sven Dohse",
+        "urlSafeName": "svendohse",
+        "contentUrl": "/dj/svendohse"
+      }
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "artistId": "58186",
+    "name": "Courtesy",
+    "urlSafeName": "courtesy",
+    "artistUrl": "https://ra.co/dj/courtesy",
+    "imageUrl": "https://static.ra.co/images/profiles/square/courtesy.jpg?dateUpdated=1743448467723",
+    "biography": "Courtesy maintains a residency on NTS Radio and is the founder and artistic director of the interdisciplinary arts platform Against Interpretation Club fka. Kulør, curating epochal music releases, publications and events.",
+    "country": "Denmark",
+    "region": "All",
+    "facebook": "https://www.facebook.com/courtesyDK",
+    "instagram": "https://www.instagram.com/courtesy707",
+    "soundcloud": "https://www.soundcloud.com/courtesy707",
+    "followerCount": 6260,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2431592",
+        "title": "Origins: Courtesy, Surusinghe & Mahnoor",
+        "date": "2026-08-15",
+        "startTime": "20:00",
+        "eventUrl": "https://ra.co/events/2431592",
+        "venue": "Palais",
+        "venueUrl": "https://ra.co/clubs/278318",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2376917",
+        "title": "Schwing und Stampf Festival 2026",
+        "date": "2026-08-27",
+        "startTime": "15:00",
+        "eventUrl": "https://ra.co/events/2376917",
+        "venue": "TBA - Schwing und Stampf Festival"
+      },
+      {
+        "eventId": "2482179",
+        "title": "CHUDO Festival 2026",
+        "date": "2026-09-04",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2482179",
+        "venue": "Niška Tvrdava - Fortress",
+        "venueUrl": "https://ra.co/clubs/20458",
+        "genres": [
+          "Club"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:08.417527+00:00",
+    "relatedArtists": [
+      {
+        "id": "40732",
+        "name": "Avalon Emerson",
+        "urlSafeName": "avalonemerson",
+        "contentUrl": "/dj/avalonemerson"
+      },
+      {
+        "id": "39337",
+        "name": "Dr. Rubinstein",
+        "urlSafeName": "dr.rubinstein",
+        "contentUrl": "/dj/dr.rubinstein"
+      },
+      {
+        "id": "26085",
+        "name": "Job Jobse",
+        "urlSafeName": "jobjobse",
+        "contentUrl": "/dj/jobjobse"
+      },
+      {
+        "id": "16587",
+        "name": "Ben UFO",
+        "urlSafeName": "benufo",
+        "contentUrl": "/dj/benufo"
+      },
+      {
+        "id": "4561",
+        "name": "Hunee",
+        "urlSafeName": "hunee",
+        "contentUrl": "/dj/hunee"
+      },
+      {
+        "id": "84447",
+        "name": "KI/KI",
+        "urlSafeName": "ki-ki",
+        "contentUrl": "/dj/ki-ki"
+      }
+    ]
+  }
+]

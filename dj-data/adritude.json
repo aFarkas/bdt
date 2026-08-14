@@ -1,0 +1,38 @@
+[
+  {
+    "artistId": "162903",
+    "name": "Adri Tüde",
+    "urlSafeName": "adritude",
+    "artistUrl": "https://ra.co/dj/adritude",
+    "imageUrl": "https://static.ra.co/images/profiles/square/adritude.jpg?dateUpdated=1770025328910",
+    "biography": "One part of Adri Tüde & The Bille, a Berlin based DJ-Duo obsessed with Melodic Techno and residents @ Neustockland",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/adri.tuede?igsh=bDl3bTBhbGo4Nm4y",
+    "soundcloud": "https://www.soundcloud.com/adrituede",
+    "followerCount": 3,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:07.296611+00:00",
+    "relatedArtists": [
+      {
+        "id": "162904",
+        "name": "The Bille",
+        "urlSafeName": "thebille",
+        "contentUrl": "/dj/thebille"
+      },
+      {
+        "id": "41240",
+        "name": "Jama Deejay",
+        "urlSafeName": "jamadeejay",
+        "contentUrl": "/dj/jamadeejay"
+      },
+      {
+        "id": "50123",
+        "name": "Joma Beton",
+        "urlSafeName": "jomabeton-de",
+        "contentUrl": "/dj/jomabeton-de"
+      }
+    ]
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "artistId": "1886",
+    "name": "Len Faki",
+    "urlSafeName": "lenfaki",
+    "artistUrl": "https://ra.co/dj/lenfaki",
+    "imageUrl": "https://static.ra.co/images/profiles/lenfaki.jpg?dateUpdated=1507717993000",
+    "biography": "Berlin based DJ, producer and label owner Len Faki is one of the most outstanding and in-demand artists in techno's present age. Being a resident at Berlin’s prime techno club Berghain since its opening in 2004",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/lenfakiofficial",
+    "soundcloud": "https://www.soundcloud.com/lenfaki",
+    "discogs": "https://www.discogs.com/artist/Levent+Faki",
+    "website": "http://www.figure-music.com",
+    "followerCount": 26607,
+    "upcomingEventsCount": 7,
+    "upcomingEvents": [
+      {
+        "eventId": "2452377",
+        "title": "GRÜV : Len Faki, Tigerhead, Beau Didier, Alex Nantaya // KALT",
+        "date": "2026-08-15",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2452377",
+        "venue": "KALT",
+        "venueUrl": "https://ra.co/clubs/150355"
+      },
+      {
+        "eventId": "2506314",
+        "title": "Len Faki B2b Frazi.er + residents",
+        "date": "2026-08-29",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2506314",
+        "venue": "The Liquid Room",
+        "venueUrl": "https://ra.co/clubs/3676",
+        "genres": [
+          "Techno",
+          "Dub Techno"
+        ]
+      },
+      {
+        "eventId": "2316185",
+        "title": "Voodoo Village 2026",
+        "date": "2026-09-11",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2316185",
+        "venue": "TBA",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2460158",
+        "title": "Phonox: Len Faki + Alba Heidari",
+        "date": "2026-09-19",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2460158",
+        "venue": "Phonox",
+        "venueUrl": "https://ra.co/clubs/106730",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2488547",
+        "title": "PRISM & NOIZER pres Len Faki",
+        "date": "2026-09-26",
+        "startTime": "23:59",
+        "eventUrl": "https://ra.co/events/2488547",
+        "venue": "INPUT High Fidelity Dance Club",
+        "venueUrl": "https://ra.co/clubs/26873",
+        "genres": [
+          "Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:08.728157+00:00",
+    "relatedArtists": [
+      {
+        "id": "966",
+        "name": "Ben Klock",
+        "urlSafeName": "benklock",
+        "contentUrl": "/dj/benklock"
+      },
+      {
+        "id": "160",
+        "name": "Chris Liebing",
+        "urlSafeName": "chrisliebing",
+        "contentUrl": "/dj/chrisliebing"
+      },
+      {
+        "id": "190",
+        "name": "Adam Beyer",
+        "urlSafeName": "adambeyer",
+        "contentUrl": "/dj/adambeyer"
+      },
+      {
+        "id": "1515",
+        "name": "Marcel Dettmann",
+        "urlSafeName": "marceldettmann",
+        "contentUrl": "/dj/marceldettmann"
+      },
+      {
+        "id": "79",
+        "name": "Sven Vath",
+        "urlSafeName": "svenvath",
+        "contentUrl": "/dj/svenvath"
+      },
+      {
+        "id": "996",
+        "name": "Pan-Pot",
+        "urlSafeName": "pan-pot",
+        "contentUrl": "/dj/pan-pot"
+      }
+    ]
+  }
+]

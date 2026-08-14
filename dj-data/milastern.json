@@ -1,0 +1,87 @@
+[
+  {
+    "artistId": "20548",
+    "name": "Mila Stern",
+    "urlSafeName": "milastern",
+    "artistUrl": "https://ra.co/dj/milastern",
+    "imageUrl": "https://static.ra.co/images/profiles/square/milastern.jpg?dateUpdated=1755538338093",
+    "biography": "Mila Stern's nearly two-decade career has taken her from squat parties in Halle, where she first learned her craft, through the restless energy of Tel Aviv, to her adopted home of Berlin at the epicenter of electronic club music.",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/milastern1234/",
+    "soundcloud": "https://www.soundcloud.com/mila-stern",
+    "discogs": "https://www.discogs.com/artist/8902531-Mila-Stern",
+    "bandcamp": "https://mizimuzik.bandcamp.com",
+    "website": "http://www.neptunemusic.net/mila-stern",
+    "followerCount": 364,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2489668",
+        "title": "DER GEBURTSTAG: Gurken im Olymp (+ Sunday Open Air!)",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2489668",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2353135",
+        "title": "FOREVER 25 curated by Mila Stern & Esther Silex",
+        "date": "2026-10-30",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2353135",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "House",
+          "Tech House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:58.347730+00:00",
+    "relatedArtists": [
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "11558",
+        "name": "David Dorad",
+        "urlSafeName": "daviddorad",
+        "contentUrl": "/dj/daviddorad"
+      },
+      {
+        "id": "34877",
+        "name": "Pauli Pocket",
+        "urlSafeName": "paulipocket",
+        "contentUrl": "/dj/paulipocket"
+      },
+      {
+        "id": "39600",
+        "name": "Sven Dohse",
+        "urlSafeName": "svendohse",
+        "contentUrl": "/dj/svendohse"
+      },
+      {
+        "id": "80866",
+        "name": "Sonnensysteme",
+        "urlSafeName": "sonnensysteme",
+        "contentUrl": "/dj/sonnensysteme"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      }
+    ]
+  }
+]

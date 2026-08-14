@@ -1,0 +1,57 @@
+[
+  {
+    "artistId": "23829",
+    "name": "Patryk Molinari",
+    "urlSafeName": "patrykmolinari",
+    "artistUrl": "https://ra.co/dj/patrykmolinari",
+    "imageUrl": "https://static.ra.co/images/profiles/patrykmolinari.jpg?dateUpdated=1436400000000",
+    "biography": "\"I like lots of things, but there're three things I like most:…music, music and music.\"",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/pages/Patryk-Molinari-Official/101384349930573?sk=info",
+    "soundcloud": "https://www.soundcloud.com/patrykmolinari",
+    "discogs": "https://www.discogs.com/artist/Patryk+Molinari",
+    "followerCount": 754,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:24.866138+00:00",
+    "relatedArtists": [
+      {
+        "id": "3338",
+        "name": "Mario Aureo",
+        "urlSafeName": "marioaureo",
+        "contentUrl": "/dj/marioaureo"
+      },
+      {
+        "id": "14537",
+        "name": "Kuriose Naturale",
+        "urlSafeName": "kuriosenaturale",
+        "contentUrl": "/dj/kuriosenaturale"
+      },
+      {
+        "id": "19558",
+        "name": "Jan Mir",
+        "urlSafeName": "janmir",
+        "contentUrl": "/dj/janmir"
+      },
+      {
+        "id": "11558",
+        "name": "David Dorad",
+        "urlSafeName": "daviddorad",
+        "contentUrl": "/dj/daviddorad"
+      },
+      {
+        "id": "9720",
+        "name": "Soukie & Windish",
+        "urlSafeName": "soukiewindish",
+        "contentUrl": "/dj/soukiewindish"
+      },
+      {
+        "id": "12030",
+        "name": "Manuel Moreno",
+        "urlSafeName": "manuelmoreno",
+        "contentUrl": "/dj/manuelmoreno"
+      }
+    ]
+  }
+]

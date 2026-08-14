@@ -1,0 +1,58 @@
+[
+  {
+    "artistId": "59385",
+    "name": "WolleXDP",
+    "urlSafeName": "wollexdp",
+    "artistUrl": "https://ra.co/dj/wollexdp",
+    "imageUrl": "https://static.ra.co/images/profiles/square/wollexdp.jpg?dateUpdated=1746153891280",
+    "biography": "WOLLE XDP has been at the forefront of techno right from the start.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/profile.php?id=1567292490",
+    "soundcloud": "https://www.soundcloud.com/wollexdp",
+    "discogs": "https://www.discogs.com/artist/1163895-Wolle-XDP",
+    "website": "http://wollexdp.info",
+    "followerCount": 101,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:09.955615+00:00",
+    "relatedArtists": [
+      {
+        "id": "13142",
+        "name": "Tanith",
+        "urlSafeName": "tanith",
+        "contentUrl": "/dj/tanith"
+      },
+      {
+        "id": "109083",
+        "name": "Der Würfler",
+        "urlSafeName": "derwurfler",
+        "contentUrl": "/dj/derwurfler"
+      },
+      {
+        "id": "77987",
+        "name": "DJ Jauche",
+        "urlSafeName": "djjauche",
+        "contentUrl": "/dj/djjauche"
+      },
+      {
+        "id": "48198",
+        "name": "ED2000",
+        "urlSafeName": "ed2000",
+        "contentUrl": "/dj/ed2000"
+      },
+      {
+        "id": "7698",
+        "name": "Wittes",
+        "urlSafeName": "wittes",
+        "contentUrl": "/dj/wittes"
+      },
+      {
+        "id": "10277",
+        "name": "Cynthia Stern",
+        "urlSafeName": "cynthiastern",
+        "contentUrl": "/dj/cynthiastern"
+      }
+    ]
+  }
+]

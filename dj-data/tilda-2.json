@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "156814",
+    "name": "TILDA (2)",
+    "urlSafeName": "tilda-2",
+    "artistUrl": "https://ra.co/dj/tilda-2",
+    "imageUrl": "https://static.ra.co/images/profiles/square/tilda-2.jpg?dateUpdated=1738317327000",
+    "biography": "TILDA is known for high-energy sets packed with hard breaks, basslines and singalong flair — for the heads and the huns. From jungle to hardcore to bass, she’s making waves the scene solo and with the NRG CRU collective.",
+    "country": "United Kingdom",
+    "region": "South + East",
+    "instagram": "https://www.instagram.com/tilda.djj",
+    "followerCount": 8,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:31.986194+00:00",
+    "relatedArtists": [
+      {
+        "id": "119765",
+        "name": "CICELY",
+        "urlSafeName": "cicely",
+        "contentUrl": "/dj/cicely"
+      },
+      {
+        "id": "104255",
+        "name": "Highlander",
+        "urlSafeName": "highlander",
+        "contentUrl": "/dj/highlander"
+      },
+      {
+        "id": "151794",
+        "name": "Abby Daze",
+        "urlSafeName": "abbydaze",
+        "contentUrl": "/dj/abbydaze"
+      },
+      {
+        "id": "107983",
+        "name": "Xosé",
+        "urlSafeName": "xose",
+        "contentUrl": "/dj/xose"
+      },
+      {
+        "id": "135892",
+        "name": "Amelia Leigh",
+        "urlSafeName": "amelialeigh",
+        "contentUrl": "/dj/amelialeigh"
+      },
+      {
+        "id": "174266",
+        "name": "Tallboy",
+        "urlSafeName": "tallboy",
+        "contentUrl": "/dj/tallboy"
+      }
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "artistId": "54184",
+    "name": "Blasha & Allatt",
+    "urlSafeName": "blashaallatt",
+    "artistUrl": "https://ra.co/dj/blashaallatt",
+    "imageUrl": "https://static.ra.co/images/profiles/square/blashaallatt.jpg?dateUpdated=1753960509243",
+    "biography": "Meat Free, Vault Sessions & Tech Couture Residents.",
+    "country": "United Kingdom",
+    "region": "Manchester",
+    "facebook": "https://www.facebook.com/BlashaAllatt",
+    "instagram": "https://www.instagram.com/blashaallatt",
+    "soundcloud": "https://www.soundcloud.com/blasha-allatt",
+    "followerCount": 1836,
+    "upcomingEventsCount": 14,
+    "upcomingEvents": [
+      {
+        "eventId": "2493186",
+        "title": "Dark Side of the Moon 2026",
+        "date": "2026-08-14",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2493186",
+        "venue": "Hall",
+        "venueUrl": "https://ra.co/clubs/140150",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2292112",
+        "title": "Dekmantel Selectors 2026",
+        "date": "2026-08-20",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2292112",
+        "venue": "The Garden Tisno",
+        "venueUrl": "https://ra.co/clubs/22786"
+      },
+      {
+        "eventId": "2343654",
+        "title": "AOS FESTIVAL 2026",
+        "date": "2026-08-22",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2343654",
+        "venue": "Phoxxi Green Area",
+        "venueUrl": "https://ra.co/clubs/261341"
+      },
+      {
+        "eventId": "2491481",
+        "title": "Macadam • Blasha & Allatt (house set) ~ Jorg Kuning (live) ~ Maï-Linh",
+        "date": "2026-08-29",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2491481",
+        "venue": "Macadam",
+        "venueUrl": "https://ra.co/clubs/136779",
+        "genres": [
+          "House"
+        ]
+      },
+      {
+        "eventId": "2242541",
+        "title": "Body Movements Festival 2026",
+        "date": "2026-08-30",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2242541",
+        "venue": "Southwark Park",
+        "venueUrl": "https://ra.co/clubs/211686"
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:41.786541+00:00",
+    "relatedArtists": [
+      {
+        "id": "89443",
+        "name": "aalice",
+        "urlSafeName": "aalice",
+        "contentUrl": "/dj/aalice"
+      },
+      {
+        "id": "25436",
+        "name": "Freddy K",
+        "urlSafeName": "freddyk",
+        "contentUrl": "/dj/freddyk"
+      },
+      {
+        "id": "31058",
+        "name": "Tasha",
+        "urlSafeName": "tasha",
+        "contentUrl": "/dj/tasha"
+      },
+      {
+        "id": "426",
+        "name": "Ben Sims",
+        "urlSafeName": "bensims",
+        "contentUrl": "/dj/bensims"
+      },
+      {
+        "id": "2953",
+        "name": "Steffi",
+        "urlSafeName": "steffi",
+        "contentUrl": "/dj/steffi"
+      },
+      {
+        "id": "70288",
+        "name": "MARRØN",
+        "urlSafeName": "marron",
+        "contentUrl": "/dj/marron"
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "artistId": "126778",
+    "name": "lisa luka",
+    "urlSafeName": "lisa-luka",
+    "artistUrl": "https://ra.co/dj/lisa-luka",
+    "imageUrl": "https://static.ra.co/images/profiles/square/lisa-luka.jpg?dateUpdated=1691174656617",
+    "biography": "♡ GROOVE, BOUNCE & HAPPINESS ♡",
+    "country": "Germany",
+    "region": "Bavaria",
+    "facebook": "https://www.facebook.com/itslisaluka",
+    "instagram": "https://www.instagram.com/lisa.luka",
+    "soundcloud": "https://www.soundcloud.com/lisa_luka",
+    "website": "http://lisaluka.de",
+    "followerCount": 83,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2506540",
+        "title": "10 Jahre Wolke x Scholli Openair Closing",
+        "date": "2026-09-12",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2506540",
+        "venue": "Lieberscholli",
+        "venueUrl": "https://ra.co/clubs/226763",
+        "genres": [
+          "Techno",
+          "Tech House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:17.304178+00:00",
+    "relatedArtists": [
+      {
+        "id": "126777",
+        "name": "Carlo Bonanza",
+        "urlSafeName": "carlobonanza",
+        "contentUrl": "/dj/carlobonanza"
+      },
+      {
+        "id": "131127",
+        "name": "Ciao 3lla",
+        "urlSafeName": "ciao3lla-2",
+        "contentUrl": "/dj/ciao3lla-2"
+      },
+      {
+        "id": "116568",
+        "name": "Horst Haller",
+        "urlSafeName": "horsthaller",
+        "contentUrl": "/dj/horsthaller"
+      },
+      {
+        "id": "130566",
+        "name": "Baerbel",
+        "urlSafeName": "baerbel",
+        "contentUrl": "/dj/baerbel"
+      },
+      {
+        "id": "69442",
+        "name": "Maurice Mino",
+        "urlSafeName": "mauricemino-de",
+        "contentUrl": "/dj/mauricemino-de"
+      },
+      {
+        "id": "99463",
+        "name": "Kaufmann",
+        "urlSafeName": "kaufmann",
+        "contentUrl": "/dj/kaufmann"
+      }
+    ]
+  }
+]

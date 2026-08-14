@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "110834",
+    "name": "2 Girls 1 Club",
+    "urlSafeName": "2girls1club",
+    "artistUrl": "https://ra.co/dj/2girls1club",
+    "imageUrl": "https://static.ra.co/images/profiles/square/2girls1club.jpg?dateUpdated=1660727597000",
+    "biography": "2 Girls 1 Club is a DJ duo based in Berlin and Leipzig.",
+    "facebook": "https://www.facebook.com/2Girlss1Club",
+    "instagram": "https://www.instagram.com/2girls1club_",
+    "soundcloud": "https://www.soundcloud.com/2girls1club",
+    "followerCount": 171,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:21.186320+00:00",
+    "relatedArtists": [
+      {
+        "id": "72865",
+        "name": "Gina Sabatini",
+        "urlSafeName": "ginasabatini",
+        "contentUrl": "/dj/ginasabatini"
+      },
+      {
+        "id": "72368",
+        "name": "Sarah Wild",
+        "urlSafeName": "sarahwild",
+        "contentUrl": "/dj/sarahwild"
+      },
+      {
+        "id": "86398",
+        "name": "Crille & Tamalt",
+        "urlSafeName": "crilletamalt",
+        "contentUrl": "/dj/crilletamalt"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "117907",
+        "name": "ELIZEN THE EMPEROR",
+        "urlSafeName": "elizentheemperor",
+        "contentUrl": "/dj/elizentheemperor"
+      },
+      {
+        "id": "169734",
+        "name": "G4F4RØU",
+        "urlSafeName": "g4f4rou",
+        "contentUrl": "/dj/g4f4rou"
+      }
+    ]
+  }
+]

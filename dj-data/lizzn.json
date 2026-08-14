@@ -1,0 +1,57 @@
+[
+  {
+    "artistId": "122016",
+    "name": "LIZZN",
+    "urlSafeName": "lizzn",
+    "artistUrl": "https://ra.co/dj/lizzn",
+    "imageUrl": "https://static.ra.co/images/profiles/square/lizzn.jpg?dateUpdated=1681807652000",
+    "biography": "Blending high-energy, sexy house beats with inclusivity, as the Co-founder of House Queens energizing Berlin’s music scene through must-attend events.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/LIZZNdj",
+    "instagram": "https://www.instagram.com/lizzn.music",
+    "soundcloud": "https://www.soundcloud.com/lizzn-official",
+    "followerCount": 91,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:32.167626+00:00",
+    "relatedArtists": [
+      {
+        "id": "86017",
+        "name": "justUS",
+        "urlSafeName": "justus",
+        "contentUrl": "/dj/justus"
+      },
+      {
+        "id": "113461",
+        "name": "Ligal Tamir",
+        "urlSafeName": "ligaltamir",
+        "contentUrl": "/dj/ligaltamir"
+      },
+      {
+        "id": "128405",
+        "name": "Ana Cover",
+        "urlSafeName": "anacover",
+        "contentUrl": "/dj/anacover"
+      },
+      {
+        "id": "91782",
+        "name": "MUKKIMIAU",
+        "urlSafeName": "mukkimiau",
+        "contentUrl": "/dj/mukkimiau"
+      },
+      {
+        "id": "84787",
+        "name": "Max Joni",
+        "urlSafeName": "maxjoni",
+        "contentUrl": "/dj/maxjoni"
+      },
+      {
+        "id": "127590",
+        "name": "Othertune",
+        "urlSafeName": "othertune",
+        "contentUrl": "/dj/othertune"
+      }
+    ]
+  }
+]

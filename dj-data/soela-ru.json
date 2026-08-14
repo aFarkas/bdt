@@ -1,0 +1,84 @@
+[
+  {
+    "artistId": "65790",
+    "name": "Soela",
+    "urlSafeName": "soela-ru",
+    "artistUrl": "https://ra.co/dj/soela-ru",
+    "imageUrl": "https://static.ra.co/images/profiles/square/soela-ru.jpg?dateUpdated=1535328000000",
+    "biography": "German-based DJ and producer",
+    "facebook": "https://www.facebook.com/musicbysoela",
+    "instagram": "https://www.instagram.com/soelaela",
+    "soundcloud": "https://www.soundcloud.com/soelaela",
+    "discogs": "https://www.discogs.com/artist/5179169-Soela",
+    "followerCount": 1096,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2497599",
+        "title": "OXI WEEKENDER 'OPEN AIR + INDOOR' W/ Alison Swing , Soela, Baroć ,",
+        "date": "2026-08-29",
+        "startTime": "15:00",
+        "eventUrl": "https://ra.co/events/2497599",
+        "venue": "OXI",
+        "venueUrl": "https://ra.co/clubs/184646",
+        "genres": [
+          "House",
+          "Disco"
+        ]
+      },
+      {
+        "eventId": "2493329",
+        "title": "Soft Power Festival",
+        "date": "2026-09-11",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2493329",
+        "venue": "Haus der Visionäre",
+        "venueUrl": "https://ra.co/clubs/266964",
+        "genres": [
+          "House",
+          "Minimal"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:50.487007+00:00",
+    "relatedArtists": [
+      {
+        "id": "44113",
+        "name": "Module One",
+        "urlSafeName": "moduleone",
+        "contentUrl": "/dj/moduleone"
+      },
+      {
+        "id": "77492",
+        "name": "Sandilé",
+        "urlSafeName": "sandile-de",
+        "contentUrl": "/dj/sandile-de"
+      },
+      {
+        "id": "56544",
+        "name": "Black Loops",
+        "urlSafeName": "blackloops",
+        "contentUrl": "/dj/blackloops"
+      },
+      {
+        "id": "106787",
+        "name": "Marie Lung",
+        "urlSafeName": "marielung",
+        "contentUrl": "/dj/marielung"
+      },
+      {
+        "id": "66974",
+        "name": "Bonjour Ben",
+        "urlSafeName": "bonjourben",
+        "contentUrl": "/dj/bonjourben"
+      },
+      {
+        "id": "2841",
+        "name": "Eli Verveine",
+        "urlSafeName": "eliverveine",
+        "contentUrl": "/dj/eliverveine"
+      }
+    ]
+  }
+]

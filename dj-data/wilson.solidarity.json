@@ -1,0 +1,27 @@
+[
+  {
+    "artistId": "143895",
+    "name": "wilson.solidarity",
+    "urlSafeName": "wilson.solidarity",
+    "artistUrl": "https://ra.co/dj/wilson.solidarity",
+    "imageUrl": "https://static.ra.co/images/profiles/square/wilson.solidarity.jpg?dateUpdated=1742261138707",
+    "biography": "Music against racism.\nTechno for everyone!",
+    "country": "Germany",
+    "region": "Bielefeld",
+    "instagram": "https://www.instagram.com/wilson_solidarity",
+    "soundcloud": "https://www.soundcloud.com/wilsonsolidarity",
+    "website": "http://linktr.ee/wilson.solidarity",
+    "followerCount": 1,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:06.592251+00:00",
+    "relatedArtists": [
+      {
+        "id": "114875",
+        "name": "bīsu",
+        "urlSafeName": "bisu",
+        "contentUrl": "/dj/bisu"
+      }
+    ]
+  }
+]

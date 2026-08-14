@@ -1,0 +1,121 @@
+[
+  {
+    "artistId": "80014",
+    "name": "Sin:port",
+    "urlSafeName": "sinport",
+    "artistUrl": "https://ra.co/dj/sinport",
+    "imageUrl": "https://static.ra.co/images/profiles/square/sinport.jpg?dateUpdated=1547657979000",
+    "biography": "Berlin based DJ, producer and festival director.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/sinportberlin",
+    "instagram": "https://www.instagram.com/sin.portofficial",
+    "soundcloud": "https://www.soundcloud.com/sinport",
+    "followerCount": 376,
+    "upcomingEventsCount": 7,
+    "upcomingEvents": [
+      {
+        "eventId": "2496480",
+        "title": "Naughty Vibes - Afterparade Party 'Wir sind RAW'",
+        "date": "2026-08-15",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2496480",
+        "venue": "Cassiopeia",
+        "venueUrl": "https://ra.co/clubs/13013",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2459715",
+        "title": "Naughty Vibes Float at Rave the Planet Parade 2026",
+        "date": "2026-08-15",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2459715",
+        "venue": "Straße des 17. Juni",
+        "venueUrl": "https://ra.co/clubs/3719",
+        "genres": [
+          "Techno",
+          "Tech House"
+        ]
+      },
+      {
+        "eventId": "2512390",
+        "title": "Kerwarauschen 4.0 at Sandkerwa Zapfhahn",
+        "date": "2026-08-21",
+        "startTime": "18:00",
+        "eventUrl": "https://ra.co/events/2512390",
+        "venue": "Zapfhahn In & Outdoor",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2463909",
+        "title": "Echos of Utopia (Open Air & Indoor) - free entry until 7pm",
+        "date": "2026-09-12",
+        "startTime": "18:00",
+        "eventUrl": "https://ra.co/events/2463909",
+        "venue": "Ritter Butzke",
+        "venueUrl": "https://ra.co/clubs/6950",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2504858",
+        "title": "Praerie Festival Reboot at Kater",
+        "date": "2026-09-18",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2504858",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Tech House",
+          "Minimal Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:58.970945+00:00",
+    "relatedArtists": [
+      {
+        "id": "69442",
+        "name": "Maurice Mino",
+        "urlSafeName": "mauricemino-de",
+        "contentUrl": "/dj/mauricemino-de"
+      },
+      {
+        "id": "20709",
+        "name": "Leon Licht",
+        "urlSafeName": "leonlicht",
+        "contentUrl": "/dj/leonlicht"
+      },
+      {
+        "id": "107613",
+        "name": "Sabura",
+        "urlSafeName": "sabura",
+        "contentUrl": "/dj/sabura"
+      },
+      {
+        "id": "70863",
+        "name": "Mehr is Mehr",
+        "urlSafeName": "mehrismehr",
+        "contentUrl": "/dj/mehrismehr"
+      },
+      {
+        "id": "67764",
+        "name": "Martin Ka",
+        "urlSafeName": "martinka",
+        "contentUrl": "/dj/martinka"
+      },
+      {
+        "id": "34877",
+        "name": "Pauli Pocket",
+        "urlSafeName": "paulipocket",
+        "contentUrl": "/dj/paulipocket"
+      }
+    ]
+  }
+]

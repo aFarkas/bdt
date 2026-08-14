@@ -1,0 +1,57 @@
+[
+  {
+    "artistId": "61208",
+    "name": "Brigade",
+    "urlSafeName": "brigade",
+    "artistUrl": "https://ra.co/dj/brigade",
+    "imageUrl": "https://static.ra.co/images/profiles/square/brigade.jpg?dateUpdated=1505140394000",
+    "biography": "Brigade cultivate the wellness soundtrack for your favorite clubs and festivals.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/brigadeberlin",
+    "instagram": "https://www.instagram.com/brigade_international",
+    "soundcloud": "https://www.soundcloud.com/brigadeberlin",
+    "followerCount": 710,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:52.954179+00:00",
+    "relatedArtists": [
+      {
+        "id": "51342",
+        "name": "Acud",
+        "urlSafeName": "acud",
+        "contentUrl": "/dj/acud"
+      },
+      {
+        "id": "8706",
+        "name": "Nicorus",
+        "urlSafeName": "nicorus",
+        "contentUrl": "/dj/nicorus"
+      },
+      {
+        "id": "72197",
+        "name": "ohne alles",
+        "urlSafeName": "ohnealles",
+        "contentUrl": "/dj/ohnealles"
+      },
+      {
+        "id": "52771",
+        "name": "Niels Poensgen",
+        "urlSafeName": "nielspoensgen-de",
+        "contentUrl": "/dj/nielspoensgen-de"
+      },
+      {
+        "id": "88832",
+        "name": "Bongbeck",
+        "urlSafeName": "bongbeck",
+        "contentUrl": "/dj/bongbeck"
+      },
+      {
+        "id": "76805",
+        "name": "Von Stolzing",
+        "urlSafeName": "vonstolzing",
+        "contentUrl": "/dj/vonstolzing"
+      }
+    ]
+  }
+]

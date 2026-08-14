@@ -1,0 +1,74 @@
+[
+  {
+    "artistId": "88743",
+    "name": "Megatronic",
+    "urlSafeName": "megatronic",
+    "artistUrl": "https://ra.co/dj/megatronic",
+    "imageUrl": "https://static.ra.co/images/profiles/square/megatronic.jpg?dateUpdated=1556064000000",
+    "biography": "Megatronic is a culture producer, Dj and a music enthusiast specialising in conversations and musical trends from around the world.",
+    "country": "United Kingdom",
+    "region": "London",
+    "facebook": "https://www.facebook.com/megatronicuk",
+    "instagram": "https://www.instagram.com/megatronicuk",
+    "soundcloud": "https://www.soundcloud.com/megatronicuk",
+    "discogs": "https://www.discogs.com/artist/3681581-Megane-Quashie",
+    "bandcamp": "https://megatronic.bandcamp.com.bandcamp.com",
+    "website": "http://www.megatronicmgmt.com",
+    "followerCount": 177,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2499751",
+        "title": "Crazy P & Megatronic - AMIGOS GO OUT",
+        "date": "2026-09-26",
+        "startTime": "14:30",
+        "eventUrl": "https://ra.co/events/2499751",
+        "venue": "Salema ECO Camp",
+        "genres": [
+          "House",
+          "Electronica"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:30.719364+00:00",
+    "relatedArtists": [
+      {
+        "id": "73305",
+        "name": "4AM NYC",
+        "urlSafeName": "4amnyc",
+        "contentUrl": "/dj/4amnyc"
+      },
+      {
+        "id": "34677",
+        "name": "JKriv",
+        "urlSafeName": "jkriv",
+        "contentUrl": "/dj/jkriv"
+      },
+      {
+        "id": "61510",
+        "name": "Disgonuts",
+        "urlSafeName": "disgonuts",
+        "contentUrl": "/dj/disgonuts"
+      },
+      {
+        "id": "65967",
+        "name": "Willy Soul",
+        "urlSafeName": "willysoul",
+        "contentUrl": "/dj/willysoul"
+      },
+      {
+        "id": "85373",
+        "name": "Natasha Diggs",
+        "urlSafeName": "natashadiggs",
+        "contentUrl": "/dj/natashadiggs"
+      },
+      {
+        "id": "24739",
+        "name": "Aaron Dae",
+        "urlSafeName": "aarondae",
+        "contentUrl": "/dj/aarondae"
+      }
+    ]
+  }
+]

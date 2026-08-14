@@ -1,0 +1,56 @@
+[
+  {
+    "artistId": "106345",
+    "name": "Alina Viktoria",
+    "urlSafeName": "alinaviktoria",
+    "artistUrl": "https://ra.co/dj/alinaviktoria",
+    "imageUrl": "https://static.ra.co/images/profiles/square/alinaviktoria.jpg?dateUpdated=1673261626000",
+    "biography": "ALINA VIKTORIA AKA DJ SCHÜCHTERN",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/alina.viktoria",
+    "soundcloud": "https://www.soundcloud.com/alina_viktoria",
+    "followerCount": 160,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:23.695978+00:00",
+    "relatedArtists": [
+      {
+        "id": "106585",
+        "name": "SACID",
+        "urlSafeName": "sacid",
+        "contentUrl": "/dj/sacid"
+      },
+      {
+        "id": "108919",
+        "name": "Dexy's Midnight",
+        "urlSafeName": "dexysmidnight",
+        "contentUrl": "/dj/dexysmidnight"
+      },
+      {
+        "id": "103685",
+        "name": "Aexhy",
+        "urlSafeName": "aexhy",
+        "contentUrl": "/dj/aexhy"
+      },
+      {
+        "id": "103763",
+        "name": "Trancemaster Krause",
+        "urlSafeName": "trancemasterkrause",
+        "contentUrl": "/dj/trancemasterkrause"
+      },
+      {
+        "id": "110985",
+        "name": "Dallaniel",
+        "urlSafeName": "dallaniel",
+        "contentUrl": "/dj/dallaniel"
+      },
+      {
+        "id": "115163",
+        "name": "DJ Local B",
+        "urlSafeName": "djlocalb",
+        "contentUrl": "/dj/djlocalb"
+      }
+    ]
+  }
+]

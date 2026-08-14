@@ -1,0 +1,58 @@
+[
+  {
+    "artistId": "42884",
+    "name": "Niklaus Katzorke",
+    "urlSafeName": "niklauskatzorke",
+    "artistUrl": "https://ra.co/dj/niklauskatzorke",
+    "imageUrl": "https://static.ra.co/images/profiles/niklauskatzorke.jpg?dateUpdated=1399497569733",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/niklaus.katzorke",
+    "instagram": "https://www.instagram.com/katzorki",
+    "soundcloud": "https://www.soundcloud.com/niklauskatzorke",
+    "discogs": "https://www.discogs.com/artist/6253704-Niklaus-Katzorke",
+    "bandcamp": "https://niklauskatzorke.bandcamp.com",
+    "followerCount": 138,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:22.135413+00:00",
+    "relatedArtists": [
+      {
+        "id": "109148",
+        "name": "Tobi Dei (DE)",
+        "urlSafeName": "tobidei-de",
+        "contentUrl": "/dj/tobidei-de"
+      },
+      {
+        "id": "39023",
+        "name": "Jacob Groening",
+        "urlSafeName": "jacobgroening",
+        "contentUrl": "/dj/jacobgroening"
+      },
+      {
+        "id": "3183",
+        "name": "Jonty Skrufff",
+        "urlSafeName": "jontyskrufff",
+        "contentUrl": "/dj/jontyskrufff"
+      },
+      {
+        "id": "33698",
+        "name": "Foolik",
+        "urlSafeName": "foolik",
+        "contentUrl": "/dj/foolik"
+      },
+      {
+        "id": "20709",
+        "name": "Leon Licht",
+        "urlSafeName": "leonlicht",
+        "contentUrl": "/dj/leonlicht"
+      },
+      {
+        "id": "44477",
+        "name": "Baba The Knife",
+        "urlSafeName": "babatheknife",
+        "contentUrl": "/dj/babatheknife"
+      }
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "artistId": "54778",
+    "name": "Lotte Ahoi",
+    "urlSafeName": "lotteahoi",
+    "artistUrl": "https://ra.co/dj/lotteahoi",
+    "imageUrl": "https://static.ra.co/images/profiles/square/lotteahoi.jpg?dateUpdated=1740913491937",
+    "biography": "Lotte Ahoi’s sound is a melting pot of music selected from various decades and gathered from around the world, beautifully mixed up in a cocktail she calls funkumbiafrorientropical slothdisco.",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/ahoilotte",
+    "instagram": "https://www.instagram.com/lotteahoi",
+    "soundcloud": "https://www.soundcloud.com/lotte-ahoi",
+    "website": "https://urbancosmonaut.com/artists/",
+    "followerCount": 184,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2423985",
+        "title": "Sonntags by Lotte Ahoi",
+        "date": "2026-08-23",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2423985",
+        "venue": "gART.n",
+        "venueUrl": "https://ra.co/clubs/187654",
+        "genres": [
+          "Downtempo"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:26.373368+00:00",
+    "relatedArtists": [
+      {
+        "id": "74841",
+        "name": "BurnTale",
+        "urlSafeName": "burntale",
+        "contentUrl": "/dj/burntale"
+      },
+      {
+        "id": "136336",
+        "name": "Nigel Nagel",
+        "urlSafeName": "nigelnagel",
+        "contentUrl": "/dj/nigelnagel"
+      },
+      {
+        "id": "67398",
+        "name": "Caleesi",
+        "urlSafeName": "caleesi",
+        "contentUrl": "/dj/caleesi"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      },
+      {
+        "id": "66744",
+        "name": "Mimi Love",
+        "urlSafeName": "mimilove",
+        "contentUrl": "/dj/mimilove"
+      }
+    ]
+  }
+]

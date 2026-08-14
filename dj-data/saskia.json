@@ -1,0 +1,43 @@
+[
+  {
+    "artistId": "177748",
+    "name": "Saskia",
+    "urlSafeName": "saskia",
+    "artistUrl": "https://ra.co/dj/saskia",
+    "imageUrl": "https://static.ra.co/images/profiles/square/saskia.jpg?dateUpdated=1771322757000",
+    "biography": "A sound artist from Kanagawa, Japan, Saskia explores the deep connections between space, emotion, and music.",
+    "country": "Japan",
+    "region": "Kanto",
+    "instagram": "https://www.instagram.com/saskia.n3/",
+    "soundcloud": "https://www.soundcloud.com/saskia-n3",
+    "bandcamp": "https://saskia-n3.bandcamp.com",
+    "website": "http://www.0osaskiao0.com/",
+    "followerCount": 185,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2499432",
+        "title": "The Secret Shade: Lena Willikens, Lynne b2b Anina, Saskia (live)",
+        "date": "2026-10-09",
+        "startTime": "22:30",
+        "eventUrl": "https://ra.co/events/2499432",
+        "venue": "Strange Brew",
+        "venueUrl": "https://ra.co/clubs/187582",
+        "genres": [
+          "Drum & Bass",
+          "Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:21.486383+00:00",
+    "relatedArtists": [
+      {
+        "id": "61327",
+        "name": "Jurango",
+        "urlSafeName": "jurango",
+        "contentUrl": "/dj/jurango"
+      }
+    ]
+  }
+]

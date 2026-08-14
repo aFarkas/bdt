@@ -1,0 +1,56 @@
+[
+  {
+    "artistId": "26887",
+    "name": "Daniel Hauser",
+    "urlSafeName": "danielhauser",
+    "artistUrl": "https://ra.co/dj/danielhauser",
+    "imageUrl": "https://static.ra.co/images/profiles/danielhauser.jpg?dateUpdated=1546646400000",
+    "biography": "Daniel Hauser. Born in Jena, he found his first big love – electronic dance music – in 2002 and has remained faithful to her to this day. At that time, disco and house formed the foundation of his record collection and were therefore the first tonal ex..",
+    "country": "Germany",
+    "region": "Jena",
+    "facebook": "https://www.facebook.com/daniel.hauser.944",
+    "soundcloud": "https://www.soundcloud.com/daniel-hauser",
+    "followerCount": 26,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:31.419343+00:00",
+    "relatedArtists": [
+      {
+        "id": "5421",
+        "name": "Thomas Stieler",
+        "urlSafeName": "thomasstieler",
+        "contentUrl": "/dj/thomasstieler"
+      },
+      {
+        "id": "1427",
+        "name": "Jamy Wing",
+        "urlSafeName": "jamywing",
+        "contentUrl": "/dj/jamywing"
+      },
+      {
+        "id": "126777",
+        "name": "Carlo Bonanza",
+        "urlSafeName": "carlobonanza",
+        "contentUrl": "/dj/carlobonanza"
+      },
+      {
+        "id": "134040",
+        "name": "Sugar D.",
+        "urlSafeName": "sugard.",
+        "contentUrl": "/dj/sugard."
+      },
+      {
+        "id": "12440",
+        "name": "Falk Dobermann",
+        "urlSafeName": "falkdobermann",
+        "contentUrl": "/dj/falkdobermann"
+      },
+      {
+        "id": "703",
+        "name": "Daniel Stefanik",
+        "urlSafeName": "danielstefanik",
+        "contentUrl": "/dj/danielstefanik"
+      }
+    ]
+  }
+]

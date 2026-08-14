@@ -1,0 +1,82 @@
+[
+  {
+    "artistId": "107706",
+    "name": "Rafush",
+    "urlSafeName": "rafush",
+    "artistUrl": "https://ra.co/dj/rafush",
+    "imageUrl": "https://static.ra.co/images/profiles/square/rafush.jpg?dateUpdated=1649768157000",
+    "country": "Brazil",
+    "region": "All",
+    "instagram": "https://www.instagram.com/rafush___",
+    "soundcloud": "https://www.soundcloud.com/rafush",
+    "followerCount": 93,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2472365",
+        "title": "Simulterra // cross-genre micro-festival",
+        "date": "2026-09-12",
+        "startTime": "13:00",
+        "eventUrl": "https://ra.co/events/2472365",
+        "venue": "TBA - Secret Location, Berlin",
+        "genres": [
+          "Bass",
+          "Electronica"
+        ]
+      },
+      {
+        "eventId": "2435851",
+        "title": "ouch",
+        "date": "2026-12-17",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2435851",
+        "venue": "OHM",
+        "venueUrl": "https://ra.co/clubs/75457",
+        "genres": [
+          "Bass",
+          "Experimental"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:14.139955+00:00",
+    "relatedArtists": [
+      {
+        "id": "107709",
+        "name": "Dj Goodboy",
+        "urlSafeName": "djgoodboy",
+        "contentUrl": "/dj/djgoodboy"
+      },
+      {
+        "id": "96346",
+        "name": "O/Y",
+        "urlSafeName": "oyberlin",
+        "contentUrl": "/dj/oyberlin"
+      },
+      {
+        "id": "122990",
+        "name": "Punani",
+        "urlSafeName": "punani",
+        "contentUrl": "/dj/punani"
+      },
+      {
+        "id": "110653",
+        "name": "Kontronatura",
+        "urlSafeName": "kontronatura",
+        "contentUrl": "/dj/kontronatura"
+      },
+      {
+        "id": "104007",
+        "name": "ADAM MUNNINGS",
+        "urlSafeName": "adammunnings",
+        "contentUrl": "/dj/adammunnings"
+      },
+      {
+        "id": "144773",
+        "name": "IDLIBRA",
+        "urlSafeName": "idlibra",
+        "contentUrl": "/dj/idlibra"
+      }
+    ]
+  }
+]

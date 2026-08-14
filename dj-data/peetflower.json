@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "120883",
+    "name": "Peet Flower",
+    "urlSafeName": "peetflower",
+    "artistUrl": "https://ra.co/dj/peetflower",
+    "imageUrl": "https://static.ra.co/images/profiles/square/peetflower.jpg?dateUpdated=1740723632730",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/peet_flower?igshid=OGQ5ZDc2ODk2ZA==",
+    "soundcloud": "https://www.soundcloud.com/VzVxa6FYmnEmACyx5",
+    "followerCount": 8,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:02.928288+00:00",
+    "relatedArtists": [
+      {
+        "id": "51332",
+        "name": "Dennis Beutler",
+        "urlSafeName": "dennisbeutler",
+        "contentUrl": "/dj/dennisbeutler"
+      },
+      {
+        "id": "111747",
+        "name": "Bombata",
+        "urlSafeName": "bombata",
+        "contentUrl": "/dj/bombata"
+      },
+      {
+        "id": "102485",
+        "name": "Fab Massimo",
+        "urlSafeName": "fabmassimo",
+        "contentUrl": "/dj/fabmassimo"
+      },
+      {
+        "id": "94304",
+        "name": "Elternhouse",
+        "urlSafeName": "elternhouse",
+        "contentUrl": "/dj/elternhouse"
+      },
+      {
+        "id": "112595",
+        "name": "FRÆD",
+        "urlSafeName": "fræd",
+        "contentUrl": "/dj/fræd"
+      },
+      {
+        "id": "108610",
+        "name": "Maze Kashi",
+        "urlSafeName": "mazekashi",
+        "contentUrl": "/dj/mazekashi"
+      }
+    ]
+  }
+]

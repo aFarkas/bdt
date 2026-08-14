@@ -1,0 +1,102 @@
+[
+  {
+    "artistId": "79746",
+    "name": "Elisa Elisa",
+    "urlSafeName": "elisaelisa",
+    "artistUrl": "https://ra.co/dj/elisaelisa",
+    "imageUrl": "https://static.ra.co/images/profiles/square/elisaelisa.jpg?dateUpdated=1777640797557",
+    "biography": "Elisa Elisa is a Franco-Algerian & Ibiza-based DJ/Producer/Vocalist.",
+    "country": "France",
+    "region": "Lyon",
+    "facebook": "https://www.facebook.com/elisaelisaofficial",
+    "instagram": "https://www.instagram.com/elisaelisamusic",
+    "soundcloud": "https://www.soundcloud.com/elisaelisamusic",
+    "followerCount": 418,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2468427",
+        "title": "Kater x Bird House",
+        "date": "2026-08-14",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2468427",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2501979",
+        "title": "Expedition Südpol",
+        "date": "2026-08-14",
+        "startTime": "23:59",
+        "eventUrl": "https://ra.co/events/2501979",
+        "venue": "Südpol",
+        "venueUrl": "https://ra.co/clubs/125232"
+      },
+      {
+        "eventId": "2395961",
+        "title": "SUPERNOVA",
+        "date": "2026-09-19",
+        "startTime": "18:00",
+        "eventUrl": "https://ra.co/events/2395961",
+        "venue": "Akasha Las Dalias Club - Ibiza",
+        "venueUrl": "https://ra.co/clubs/192039"
+      },
+      {
+        "eventId": "2441190",
+        "title": "Stil vor Talent with Oliver Koletzki",
+        "date": "2026-11-07",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2441190",
+        "venue": "Ritter Butzke",
+        "venueUrl": "https://ra.co/clubs/6950",
+        "genres": [
+          "Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:49.419944+00:00",
+    "relatedArtists": [
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      },
+      {
+        "id": "68911",
+        "name": "Parallelle",
+        "urlSafeName": "parallelle",
+        "contentUrl": "/dj/parallelle"
+      },
+      {
+        "id": "51904",
+        "name": "Hyenah",
+        "urlSafeName": "hyenah",
+        "contentUrl": "/dj/hyenah"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "25931",
+        "name": "KEENE",
+        "urlSafeName": "keene",
+        "contentUrl": "/dj/keene"
+      },
+      {
+        "id": "34877",
+        "name": "Pauli Pocket",
+        "urlSafeName": "paulipocket",
+        "contentUrl": "/dj/paulipocket"
+      }
+    ]
+  }
+]

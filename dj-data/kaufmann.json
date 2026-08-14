@@ -1,0 +1,120 @@
+[
+  {
+    "artistId": "99463",
+    "name": "Kaufmann",
+    "urlSafeName": "kaufmann",
+    "artistUrl": "https://ra.co/dj/kaufmann",
+    "imageUrl": "https://static.ra.co/images/profiles/square/kaufmann.jpg?dateUpdated=1754742574613",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/kaufmann.unofficial",
+    "soundcloud": "https://www.soundcloud.com/kaufmann_unofficial",
+    "website": "https://www.beatport.com/artist/kaufmann-de/866330",
+    "followerCount": 1840,
+    "upcomingEventsCount": 6,
+    "upcomingEvents": [
+      {
+        "eventId": "2408194",
+        "title": "NIBIRII Festival 2026",
+        "date": "2026-08-28",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2408194",
+        "venue": "Dürener Badesee",
+        "venueUrl": "https://ra.co/clubs/161789",
+        "genres": [
+          "Techno",
+          "Psytrance"
+        ]
+      },
+      {
+        "eventId": "2506375",
+        "title": "Eclectic Zoo presents: Kaufmann",
+        "date": "2026-09-04",
+        "startTime": "20:00",
+        "eventUrl": "https://ra.co/events/2506375",
+        "venue": "Tereza Joanne Boat",
+        "venueUrl": "https://ra.co/clubs/77441",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2473229",
+        "title": "COLOURS with Kaufmann - Petrified Phoenix Showcase - Day & Night",
+        "date": "2026-09-05",
+        "startTime": "15:00",
+        "eventUrl": "https://ra.co/events/2473229",
+        "venue": "Tanzhaus West",
+        "venueUrl": "https://ra.co/clubs/6185",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2512126",
+        "title": "Kaufmann • Electric Circus • 2nd October",
+        "date": "2026-10-02",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2512126",
+        "venue": "Electric Circus",
+        "venueUrl": "https://ra.co/clubs/5008",
+        "genres": [
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2439636",
+        "title": "Kaufmann (DE) - Winter Series pres. by Thick As Thieves",
+        "date": "2026-10-04",
+        "startTime": "07:00",
+        "eventUrl": "https://ra.co/events/2439636",
+        "venue": "Revolver Upstairs",
+        "venueUrl": "https://ra.co/clubs/390",
+        "genres": [
+          "Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:59.156155+00:00",
+    "relatedArtists": [
+      {
+        "id": "20709",
+        "name": "Leon Licht",
+        "urlSafeName": "leonlicht",
+        "contentUrl": "/dj/leonlicht"
+      },
+      {
+        "id": "70727",
+        "name": "Memo.",
+        "urlSafeName": "memo",
+        "contentUrl": "/dj/memo"
+      },
+      {
+        "id": "69442",
+        "name": "Maurice Mino",
+        "urlSafeName": "mauricemino-de",
+        "contentUrl": "/dj/mauricemino-de"
+      },
+      {
+        "id": "102691",
+        "name": "ADAMN",
+        "urlSafeName": "adamn",
+        "contentUrl": "/dj/adamn"
+      },
+      {
+        "id": "34877",
+        "name": "Pauli Pocket",
+        "urlSafeName": "paulipocket",
+        "contentUrl": "/dj/paulipocket"
+      },
+      {
+        "id": "80014",
+        "name": "Sin:port",
+        "urlSafeName": "sinport",
+        "contentUrl": "/dj/sinport"
+      }
+    ]
+  }
+]

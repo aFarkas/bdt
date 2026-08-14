@@ -1,0 +1,56 @@
+[
+  {
+    "artistId": "31292",
+    "name": "Vittjas Tief",
+    "urlSafeName": "vittjastief",
+    "artistUrl": "https://ra.co/dj/vittjastief",
+    "imageUrl": "https://static.ra.co/images/profiles/vittjastief.jpg?dateUpdated=1338992421000",
+    "biography": "Dj since 1995, first love was House Music and Trip Hop, then more and more into  technoid Breaks. Since 2000 straight Techno Music. Greatest Influence where the Berlin based Djs Gianni Vitiello and early Sven Dohse. Played along with Amon Tobin, Dj Foo..",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/people/Vittjas-Tief/100003336724364",
+    "soundcloud": "https://www.soundcloud.com/vittjas-tief",
+    "followerCount": 72,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:19.639010+00:00",
+    "relatedArtists": [
+      {
+        "id": "14754",
+        "name": "Bill Robin",
+        "urlSafeName": "billrobin",
+        "contentUrl": "/dj/billrobin"
+      },
+      {
+        "id": "13094",
+        "name": "Pau_Lee",
+        "urlSafeName": "pau_lee",
+        "contentUrl": "/dj/pau_lee"
+      },
+      {
+        "id": "37449",
+        "name": "Elliver",
+        "urlSafeName": "elliver",
+        "contentUrl": "/dj/elliver"
+      },
+      {
+        "id": "20709",
+        "name": "Leon Licht",
+        "urlSafeName": "leonlicht",
+        "contentUrl": "/dj/leonlicht"
+      },
+      {
+        "id": "161165",
+        "name": "Melbo",
+        "urlSafeName": "melbo",
+        "contentUrl": "/dj/melbo"
+      },
+      {
+        "id": "32887",
+        "name": "Karina Qanir",
+        "urlSafeName": "karinaqanir",
+        "contentUrl": "/dj/karinaqanir"
+      }
+    ]
+  }
+]

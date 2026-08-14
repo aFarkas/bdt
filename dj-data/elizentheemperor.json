@@ -1,0 +1,83 @@
+[
+  {
+    "artistId": "117907",
+    "name": "ELIZEN THE EMPEROR",
+    "urlSafeName": "elizentheemperor",
+    "artistUrl": "https://ra.co/dj/elizentheemperor",
+    "imageUrl": "https://static.ra.co/images/profiles/square/elizentheemperor.jpg?dateUpdated=1678371424257",
+    "biography": "genrefluid bass bitch",
+    "country": "Germany",
+    "region": "Berlin",
+    "soundcloud": "https://www.soundcloud.com/elizentheemperor",
+    "followerCount": 81,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2489668",
+        "title": "DER GEBURTSTAG: Gurken im Olymp (+ Sunday Open Air!)",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2489668",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2507135",
+        "title": "://blank off summer - garden closing 2026",
+        "date": "2026-09-26",
+        "startTime": "19:00",
+        "eventUrl": "https://ra.co/events/2507135",
+        "venue": "://about blank",
+        "venueUrl": "https://ra.co/clubs/28354",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:17.722352+00:00",
+    "relatedArtists": [
+      {
+        "id": "94516",
+        "name": "Alma Linda",
+        "urlSafeName": "almalinda",
+        "contentUrl": "/dj/almalinda"
+      },
+      {
+        "id": "33698",
+        "name": "Foolik",
+        "urlSafeName": "foolik",
+        "contentUrl": "/dj/foolik"
+      },
+      {
+        "id": "90143",
+        "name": "Mona Moore",
+        "urlSafeName": "monamoore",
+        "contentUrl": "/dj/monamoore"
+      },
+      {
+        "id": "94355",
+        "name": "Judith van Waterkant",
+        "urlSafeName": "judithvanwaterkant",
+        "contentUrl": "/dj/judithvanwaterkant"
+      },
+      {
+        "id": "9579",
+        "name": "Peter Schumann",
+        "urlSafeName": "peterschumann",
+        "contentUrl": "/dj/peterschumann"
+      },
+      {
+        "id": "61431",
+        "name": "Annett Gapstream",
+        "urlSafeName": "annettgapstream",
+        "contentUrl": "/dj/annettgapstream"
+      }
+    ]
+  }
+]

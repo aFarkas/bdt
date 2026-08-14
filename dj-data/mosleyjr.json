@@ -1,0 +1,56 @@
+[
+  {
+    "artistId": "141189",
+    "name": "Mosley Jr",
+    "urlSafeName": "mosleyjr",
+    "artistUrl": "https://ra.co/dj/mosleyjr",
+    "imageUrl": "https://static.ra.co/images/profiles/square/mosleyjr.jpg?dateUpdated=1713541589000",
+    "biography": "Mosley Jr is a Belgian electronic outlet comprising of Niels Blondeel also known as AMyn and IJsbrand De Wilde, member of the band Stavroz.",
+    "country": "Belgium",
+    "region": "All",
+    "soundcloud": "https://www.soundcloud.com/mosley-jr",
+    "bandcamp": "https://lonestar-retreat.bandcamp.com",
+    "followerCount": 717,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:46.697130+00:00",
+    "relatedArtists": [
+      {
+        "id": "35549",
+        "name": "Stavroz",
+        "urlSafeName": "stavroz",
+        "contentUrl": "/dj/stavroz"
+      },
+      {
+        "id": "77689",
+        "name": "Oulad Omar",
+        "urlSafeName": "ouladomar",
+        "contentUrl": "/dj/ouladomar"
+      },
+      {
+        "id": "96346",
+        "name": "O/Y",
+        "urlSafeName": "oyberlin",
+        "contentUrl": "/dj/oyberlin"
+      },
+      {
+        "id": "56735",
+        "name": "Walrus",
+        "urlSafeName": "walrus",
+        "contentUrl": "/dj/walrus"
+      },
+      {
+        "id": "18441",
+        "name": "Vlada",
+        "urlSafeName": "vlada",
+        "contentUrl": "/dj/vlada"
+      },
+      {
+        "id": "131594",
+        "name": "Flieder",
+        "urlSafeName": "flieder",
+        "contentUrl": "/dj/flieder"
+      }
+    ]
+  }
+]

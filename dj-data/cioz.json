@@ -1,0 +1,98 @@
+[
+  {
+    "artistId": "62118",
+    "name": "CIOZ",
+    "urlSafeName": "cioz",
+    "artistUrl": "https://ra.co/dj/cioz",
+    "imageUrl": "https://static.ra.co/images/profiles/square/cioz.jpg?dateUpdated=1493331077910",
+    "biography": "An italian producer and dj class '92 from Bergamo (Italy).\nResident dj of Bauhaus Party and sounds lover.",
+    "country": "Italy",
+    "region": "Milan",
+    "facebook": "https://www.facebook.com/CiozOfficial",
+    "instagram": "https://www.instagram.com/cioz_",
+    "soundcloud": "https://www.soundcloud.com/cioz",
+    "followerCount": 3969,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2504756",
+        "title": "LUKINS goes Klunkerkranich",
+        "date": "2026-08-27",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2504756",
+        "venue": "Klunkerkranich",
+        "venueUrl": "https://ra.co/clubs/77598",
+        "genres": [
+          "Disco",
+          "Afro House"
+        ]
+      },
+      {
+        "eventId": "2501006",
+        "title": "RAAMO - Label Launch Party",
+        "date": "2026-09-20",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2501006",
+        "venue": "gART.n",
+        "venueUrl": "https://ra.co/clubs/187654",
+        "genres": [
+          "Club",
+          "Afro Tech"
+        ]
+      },
+      {
+        "eventId": "2490629",
+        "title": "Get Physical! - ADE",
+        "date": "2026-10-23",
+        "startTime": "18:00",
+        "eventUrl": "https://ra.co/events/2490629",
+        "venue": "Melkweg",
+        "venueUrl": "https://ra.co/clubs/2693",
+        "genres": [
+          "Tech House",
+          "Deep House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:20.479678+00:00",
+    "relatedArtists": [
+      {
+        "id": "694",
+        "name": "Oliver Koletzki",
+        "urlSafeName": "oliverkoletzki",
+        "contentUrl": "/dj/oliverkoletzki"
+      },
+      {
+        "id": "12670",
+        "name": "Bebetta",
+        "urlSafeName": "bebetta",
+        "contentUrl": "/dj/bebetta"
+      },
+      {
+        "id": "66744",
+        "name": "Mimi Love",
+        "urlSafeName": "mimilove",
+        "contentUrl": "/dj/mimilove"
+      },
+      {
+        "id": "2341",
+        "name": "Super Flu",
+        "urlSafeName": "superflu",
+        "contentUrl": "/dj/superflu"
+      },
+      {
+        "id": "57066",
+        "name": "Hidden Empire",
+        "urlSafeName": "hiddenempire",
+        "contentUrl": "/dj/hiddenempire"
+      },
+      {
+        "id": "14347",
+        "name": "Madmotormiquel",
+        "urlSafeName": "madmotormiquel",
+        "contentUrl": "/dj/madmotormiquel"
+      }
+    ]
+  }
+]

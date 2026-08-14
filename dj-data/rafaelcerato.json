@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "33887",
+    "name": "Rafael Cerato",
+    "urlSafeName": "rafaelcerato",
+    "artistUrl": "https://ra.co/dj/rafaelcerato",
+    "imageUrl": "https://static.ra.co/images/profiles/rafaelcerato.jpg?dateUpdated=1441040650113",
+    "country": "United Kingdom",
+    "region": "London",
+    "facebook": "https://www.facebook.com/RafaelCerato?fref=ts",
+    "soundcloud": "https://www.soundcloud.com/rafaelcerato",
+    "followerCount": 8062,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:45.104179+00:00",
+    "relatedArtists": [
+      {
+        "id": "1707",
+        "name": "Einmusik",
+        "urlSafeName": "einmusik",
+        "contentUrl": "/dj/einmusik"
+      },
+      {
+        "id": "21546",
+        "name": "Pavel Petrov",
+        "urlSafeName": "pavelpetrov",
+        "contentUrl": "/dj/pavelpetrov"
+      },
+      {
+        "id": "27472",
+        "name": "Niconé",
+        "urlSafeName": "nicone",
+        "contentUrl": "/dj/nicone"
+      },
+      {
+        "id": "4377",
+        "name": "Andreas Henneberg",
+        "urlSafeName": "andreashenneberg",
+        "contentUrl": "/dj/andreashenneberg"
+      },
+      {
+        "id": "155415",
+        "name": "VALOUR",
+        "urlSafeName": "valour",
+        "contentUrl": "/dj/valour"
+      },
+      {
+        "id": "57971",
+        "name": "Artbat",
+        "urlSafeName": "Artbat",
+        "contentUrl": "/dj/Artbat"
+      }
+    ]
+  }
+]

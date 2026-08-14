@@ -1,0 +1,58 @@
+[
+  {
+    "artistId": "100837",
+    "name": "Pulli & Chomba",
+    "urlSafeName": "pullichomba",
+    "artistUrl": "https://ra.co/dj/pullichomba",
+    "imageUrl": "https://static.ra.co/images/profiles/square/pullichomba.jpg?dateUpdated=1708598262807",
+    "biography": "Producer-Duo based between Santiago de Chile and Berlin.\nTheir sound: Groovy Organic, dreamy Melodic and some darkness too.  \nPart of Mystic Creatures (Berlin), Underyourskin Records (worldwide) and O’Tawa (Paris).",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/Pulli-Chomba-685827631862596/?notif_id=1613982148717115&notif_t=page_tag&ref=notif",
+    "instagram": "https://www.instagram.com/pulli_chomba",
+    "soundcloud": "https://www.soundcloud.com/pullichomba",
+    "website": "https://pullichomba.wixsite.com/music",
+    "followerCount": 333,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:23.341526+00:00",
+    "relatedArtists": [
+      {
+        "id": "159466",
+        "name": "pulli",
+        "urlSafeName": "pulli",
+        "contentUrl": "/dj/pulli"
+      },
+      {
+        "id": "118209",
+        "name": "Naicet",
+        "urlSafeName": "naicet",
+        "contentUrl": "/dj/naicet"
+      },
+      {
+        "id": "88349",
+        "name": "Robine",
+        "urlSafeName": "robine",
+        "contentUrl": "/dj/robine"
+      },
+      {
+        "id": "26062",
+        "name": "Jan Oberlaender",
+        "urlSafeName": "janoberlaender",
+        "contentUrl": "/dj/janoberlaender"
+      },
+      {
+        "id": "40329",
+        "name": "Esther Silex",
+        "urlSafeName": "esthersilex",
+        "contentUrl": "/dj/esthersilex"
+      },
+      {
+        "id": "116568",
+        "name": "Horst Haller",
+        "urlSafeName": "horsthaller",
+        "contentUrl": "/dj/horsthaller"
+      }
+    ]
+  }
+]

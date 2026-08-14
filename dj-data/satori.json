@@ -1,0 +1,122 @@
+[
+  {
+    "artistId": "55705",
+    "name": "Satori",
+    "urlSafeName": "satori",
+    "artistUrl": "https://ra.co/dj/satori",
+    "imageUrl": "https://static.ra.co/images/profiles/square/satori.jpg?dateUpdated=1694787821000",
+    "biography": "Satori is the project of Djordje Petrovic — electronic world music drawn from deep, organic and afro house, performed live. Flute, keys, synth and drum machine, nothing pre-programmed: no two shows sound the same.",
+    "country": "Netherlands",
+    "region": "All",
+    "facebook": "https://www.facebook.com/satoriofficialpage",
+    "instagram": "https://www.instagram.com/satorimusica",
+    "soundcloud": "https://www.soundcloud.com/satorimusica",
+    "discogs": "https://www.discogs.com/artist/2208923-Satori-16",
+    "website": "https://satorimusica.com",
+    "followerCount": 13555,
+    "upcomingEventsCount": 5,
+    "upcomingEvents": [
+      {
+        "eventId": "2507941",
+        "title": "Dixon, Satori (Live), PAAX",
+        "date": "2026-09-17",
+        "startTime": "17:00",
+        "eventUrl": "https://ra.co/events/2507941",
+        "venue": "Scorpios",
+        "venueUrl": "https://ra.co/clubs/105331",
+        "genres": [
+          "Tech House"
+        ]
+      },
+      {
+        "eventId": "2401237",
+        "title": "SUNSET SERIES: Satori",
+        "date": "2026-09-18",
+        "startTime": "19:00",
+        "eventUrl": "https://ra.co/events/2401237",
+        "venue": "Ace Hotel & Swim Club Athens",
+        "venueUrl": "https://ra.co/clubs/253391",
+        "genres": [
+          "Downtempo",
+          "Electronica"
+        ]
+      },
+      {
+        "eventId": "2502494",
+        "title": "Satori (Live)",
+        "date": "2026-09-26",
+        "startTime": "20:00",
+        "eventUrl": "https://ra.co/events/2502494",
+        "venue": "Zumana Bali",
+        "genres": [
+          "Deep House"
+        ]
+      },
+      {
+        "eventId": "2367189",
+        "title": "Francis Mercier presents Solèy - CLOSING PARTY",
+        "date": "2026-10-05",
+        "startTime": "23:30",
+        "eventUrl": "https://ra.co/events/2367189",
+        "venue": "Hï Ibiza",
+        "venueUrl": "https://ra.co/clubs/130160",
+        "genres": [
+          "Afro House"
+        ]
+      },
+      {
+        "eventId": "2312599",
+        "title": "Belladonna SEED's",
+        "date": "2026-11-04",
+        "startTime": "23:59",
+        "eventUrl": "https://ra.co/events/2312599",
+        "venue": "Sala Siroco",
+        "venueUrl": "https://ra.co/clubs/130559",
+        "genres": [
+          "Trance",
+          "Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:23.555621+00:00",
+    "relatedArtists": [
+      {
+        "id": "45088",
+        "name": "Bedouin",
+        "urlSafeName": "bedouin",
+        "contentUrl": "/dj/bedouin"
+      },
+      {
+        "id": "83601",
+        "name": "Sorä",
+        "urlSafeName": "sora",
+        "contentUrl": "/dj/sora"
+      },
+      {
+        "id": "698",
+        "name": "Âme",
+        "urlSafeName": "ame",
+        "contentUrl": "/dj/ame"
+      },
+      {
+        "id": "627",
+        "name": "Damian Lazarus",
+        "urlSafeName": "damianlazarus",
+        "contentUrl": "/dj/damianlazarus"
+      },
+      {
+        "id": "9552",
+        "name": "Acid Pauli",
+        "urlSafeName": "acidpauli",
+        "contentUrl": "/dj/acidpauli"
+      },
+      {
+        "id": "30429",
+        "name": "Jan Blomqvist",
+        "urlSafeName": "janblomqvist",
+        "contentUrl": "/dj/janblomqvist"
+      }
+    ]
+  }
+]

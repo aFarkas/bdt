@@ -1,0 +1,57 @@
+[
+  {
+    "artistId": "50123",
+    "name": "Joma Beton",
+    "urlSafeName": "jomabeton-de",
+    "artistUrl": "https://ra.co/dj/jomabeton-de",
+    "imageUrl": "https://static.ra.co/images/profiles/jomabeton-de.jpg?dateUpdated=1410386450520",
+    "biography": "Anlauf – Absprung – Höhenflug. Sie drehen auf und es kracht im Gemäuer. Im warmen Hihat-Regen gerät alles außer Kontrolle. Crémant auf Beton. Das lässt man sich nicht zwei mal sagen. Repetitiver Gourmetsound bringt zusammen, was zusammen gehört.\n\nboo..",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/jomabeton",
+    "soundcloud": "https://www.soundcloud.com/joma-beton",
+    "website": "http://www.on-berlin.org",
+    "followerCount": 22,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:13.738992+00:00",
+    "relatedArtists": [
+      {
+        "id": "50060",
+        "name": "Tom Eichhagen",
+        "urlSafeName": "tomvoneichhagen",
+        "contentUrl": "/dj/tomvoneichhagen"
+      },
+      {
+        "id": "50144",
+        "name": "Notes & Digits",
+        "urlSafeName": "notesdigits",
+        "contentUrl": "/dj/notesdigits"
+      },
+      {
+        "id": "34877",
+        "name": "Pauli Pocket",
+        "urlSafeName": "paulipocket",
+        "contentUrl": "/dj/paulipocket"
+      },
+      {
+        "id": "85936",
+        "name": "doob",
+        "urlSafeName": "doob-de",
+        "contentUrl": "/dj/doob-de"
+      },
+      {
+        "id": "19348",
+        "name": "Hannes Fischer",
+        "urlSafeName": "hannesfischer",
+        "contentUrl": "/dj/hannesfischer"
+      },
+      {
+        "id": "28314",
+        "name": "Josephine Wedekind",
+        "urlSafeName": "josephinewedekind",
+        "contentUrl": "/dj/josephinewedekind"
+      }
+    ]
+  }
+]

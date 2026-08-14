@@ -1,0 +1,73 @@
+[
+  {
+    "artistId": "72071",
+    "name": "Shkoon",
+    "urlSafeName": "shkoon",
+    "artistUrl": "https://ra.co/dj/shkoon",
+    "imageUrl": "https://static.ra.co/images/profiles/shkoon.jpg?dateUpdated=1494858978000",
+    "biography": "“We feel good when performing live, improvising on stage and interacting with people. We love to spread positivity around and prove that, in our eyes, music is the true key of peace!“",
+    "country": "Germany",
+    "region": "Hamburg",
+    "facebook": "https://www.facebook.com/shkoonmusic",
+    "instagram": "https://www.instagram.com/_shkoon",
+    "soundcloud": "https://www.soundcloud.com/shkoon-music",
+    "website": "http://www.shkoon-music.com",
+    "followerCount": 5460,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2248516",
+        "title": "Karrusel | 27–29 Aug 2026",
+        "date": "2026-08-27",
+        "startTime": "18:00",
+        "eventUrl": "https://ra.co/events/2248516",
+        "venue": "Hangaren",
+        "venueUrl": "https://ra.co/clubs/188249",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:35.781732+00:00",
+    "relatedArtists": [
+      {
+        "id": "104409",
+        "name": "Ameli Paul",
+        "urlSafeName": "amelipaul",
+        "contentUrl": "/dj/amelipaul"
+      },
+      {
+        "id": "38800",
+        "name": "Viken Arman",
+        "urlSafeName": "vikenarman",
+        "contentUrl": "/dj/vikenarman"
+      },
+      {
+        "id": "67398",
+        "name": "Caleesi",
+        "urlSafeName": "caleesi",
+        "contentUrl": "/dj/caleesi"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "35029",
+        "name": "Rampue",
+        "urlSafeName": "rampue",
+        "contentUrl": "/dj/rampue"
+      },
+      {
+        "id": "69365",
+        "name": "Sarah Kreis",
+        "urlSafeName": "sarahkreis",
+        "contentUrl": "/dj/sarahkreis"
+      }
+    ]
+  }
+]

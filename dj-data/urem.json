@@ -1,0 +1,81 @@
+[
+  {
+    "artistId": "94937",
+    "name": "Urem",
+    "urlSafeName": "urem",
+    "artistUrl": "https://ra.co/dj/urem",
+    "imageUrl": "https://static.ra.co/images/profiles/square/urem.jpg?dateUpdated=1589379718000",
+    "biography": "Urems sound is significantly melodic, progressive and dark",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/UremMusic",
+    "instagram": "https://www.instagram.com/urem_music",
+    "soundcloud": "https://www.soundcloud.com/urem",
+    "followerCount": 406,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2424432",
+        "title": "Wilde Möhre Festival 2026",
+        "date": "2026-08-21",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2424432",
+        "venue": "Wilde Möhre Festival - Göritz 5, 03116 Drebkau",
+        "venueUrl": "https://ra.co/clubs/168540"
+      },
+      {
+        "eventId": "2504654",
+        "title": "Tipping Point Open Air im gART.n",
+        "date": "2026-09-13",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2504654",
+        "venue": "gART.n",
+        "venueUrl": "https://ra.co/clubs/187654",
+        "genres": [
+          "Disco",
+          "Downtempo"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:21.386377+00:00",
+    "relatedArtists": [
+      {
+        "id": "110838",
+        "name": "Frida Darko",
+        "urlSafeName": "fridadarko",
+        "contentUrl": "/dj/fridadarko"
+      },
+      {
+        "id": "131413",
+        "name": "Sahra Bass",
+        "urlSafeName": "sahrabass",
+        "contentUrl": "/dj/sahrabass"
+      },
+      {
+        "id": "44939",
+        "name": "Just Emma",
+        "urlSafeName": "justemma",
+        "contentUrl": "/dj/justemma"
+      },
+      {
+        "id": "142832",
+        "name": "FLAVE",
+        "urlSafeName": "flave",
+        "contentUrl": "/dj/flave"
+      },
+      {
+        "id": "116178",
+        "name": "Corios",
+        "urlSafeName": "corios",
+        "contentUrl": "/dj/corios"
+      },
+      {
+        "id": "107613",
+        "name": "Sabura",
+        "urlSafeName": "sabura",
+        "contentUrl": "/dj/sabura"
+      }
+    ]
+  }
+]

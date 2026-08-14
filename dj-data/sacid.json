@@ -1,0 +1,96 @@
+[
+  {
+    "artistId": "106585",
+    "name": "SACID",
+    "urlSafeName": "sacid",
+    "artistUrl": "https://ra.co/dj/sacid",
+    "imageUrl": "https://static.ra.co/images/profiles/square/sacid.jpg?dateUpdated=1783504458870",
+    "biography": "SACID is a DJ from Berlin, that made herself a name across Europe with her powerful sets featuring different styles of Techno, Acid and Trance.",
+    "country": "Germany",
+    "region": "Berlin",
+    "soundcloud": "https://www.soundcloud.com/sssacid",
+    "followerCount": 250,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2486058",
+        "title": "Pfandidos Klubnacht (8 Jahre Thälmannpark Special) w/ Sire Jonah, Mareike Bautz, SACID uvm",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2486058",
+        "venue": "Jonny Knüppel",
+        "venueUrl": "https://ra.co/clubs/105642",
+        "genres": [
+          "Trance",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2381259",
+        "title": "CUTE invites PASTIS & BUENRI",
+        "date": "2026-09-11",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2381259",
+        "venue": "Lokschuppen Berlin",
+        "venueUrl": "https://ra.co/clubs/17071",
+        "genres": [
+          "Trance",
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2507135",
+        "title": "://blank off summer - garden closing 2026",
+        "date": "2026-09-26",
+        "startTime": "19:00",
+        "eventUrl": "https://ra.co/events/2507135",
+        "venue": "://about blank",
+        "venueUrl": "https://ra.co/clubs/28354",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:27.319318+00:00",
+    "relatedArtists": [
+      {
+        "id": "106345",
+        "name": "Alina Viktoria",
+        "urlSafeName": "alinaviktoria",
+        "contentUrl": "/dj/alinaviktoria"
+      },
+      {
+        "id": "103763",
+        "name": "Trancemaster Krause",
+        "urlSafeName": "trancemasterkrause",
+        "contentUrl": "/dj/trancemasterkrause"
+      },
+      {
+        "id": "103685",
+        "name": "Aexhy",
+        "urlSafeName": "aexhy",
+        "contentUrl": "/dj/aexhy"
+      },
+      {
+        "id": "132565",
+        "name": "H369",
+        "urlSafeName": "h369",
+        "contentUrl": "/dj/h369"
+      },
+      {
+        "id": "101144",
+        "name": "DJ HENTAI",
+        "urlSafeName": "djhentai",
+        "contentUrl": "/dj/djhentai"
+      },
+      {
+        "id": "111515",
+        "name": "DJ Henk",
+        "urlSafeName": "djhenk",
+        "contentUrl": "/dj/djhenk"
+      }
+    ]
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "artistId": "91224",
+    "name": "Jpattersson",
+    "urlSafeName": "jpattersson",
+    "artistUrl": "https://ra.co/dj/jpattersson",
+    "imageUrl": "https://static.ra.co/images/profiles/square/jpattersson.jpg?dateUpdated=1714743628000",
+    "biography": "Hips sway on waves, feet bob to offbeats in the sand, imagination dives into dubby depths for shimmering synthesizer sounds. Suddenly, the sound of a trumpet breaks through a dense canopy. Welcome to the world of JPattersson.",
+    "country": "Germany",
+    "region": "Leipzig",
+    "facebook": "https://www.facebook.com/jpattersson",
+    "instagram": "https://www.instagram.com/jpattersson",
+    "soundcloud": "https://www.soundcloud.com/jpattersson",
+    "discogs": "https://www.discogs.com/artist/4439906-jPattersson",
+    "bandcamp": "https://jpattersson.bandcamp.com",
+    "website": "http://jpattersson.com",
+    "followerCount": 1366,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:32.385454+00:00",
+    "relatedArtists": [
+      {
+        "id": "12542",
+        "name": "Mollono.Bass",
+        "urlSafeName": "mollono.bass",
+        "contentUrl": "/dj/mollono.bass"
+      },
+      {
+        "id": "86653",
+        "name": "Green Lake Project",
+        "urlSafeName": "greenlakeproject",
+        "contentUrl": "/dj/greenlakeproject"
+      },
+      {
+        "id": "14227",
+        "name": "Dole & Kom",
+        "urlSafeName": "dolekom",
+        "contentUrl": "/dj/dolekom"
+      },
+      {
+        "id": "65202",
+        "name": "Timboletti",
+        "urlSafeName": "timboletti-de",
+        "contentUrl": "/dj/timboletti-de"
+      },
+      {
+        "id": "52655",
+        "name": "POPHOP",
+        "urlSafeName": "pophop",
+        "contentUrl": "/dj/pophop"
+      },
+      {
+        "id": "94355",
+        "name": "Judith van Waterkant",
+        "urlSafeName": "judithvanwaterkant",
+        "contentUrl": "/dj/judithvanwaterkant"
+      }
+    ]
+  }
+]

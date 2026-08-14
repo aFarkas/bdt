@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "44237",
+    "name": "Perera Elsewhere",
+    "urlSafeName": "pereraelsewhere",
+    "artistUrl": "https://ra.co/dj/pereraelsewhere",
+    "imageUrl": "https://static.ra.co/images/profiles/pereraelsewhere.jpg?dateUpdated=1376328368410",
+    "country": "Germany",
+    "region": "Berlin",
+    "soundcloud": "https://www.soundcloud.com/perera-elsewhere",
+    "website": "http://pereraelsewhere.tumblr.com/",
+    "followerCount": 892,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:00.719489+00:00",
+    "relatedArtists": [
+      {
+        "id": "31634",
+        "name": "Sarah Farina",
+        "urlSafeName": "sarahfarina",
+        "contentUrl": "/dj/sarahfarina"
+      },
+      {
+        "id": "979",
+        "name": "Deadbeat",
+        "urlSafeName": "deadbeat",
+        "contentUrl": "/dj/deadbeat"
+      },
+      {
+        "id": "43770",
+        "name": "Rashad Becker",
+        "urlSafeName": "rashadbecker",
+        "contentUrl": "/dj/rashadbecker"
+      },
+      {
+        "id": "38739",
+        "name": "Rouge Mécanique",
+        "urlSafeName": "rougemecanique",
+        "contentUrl": "/dj/rougemecanique"
+      },
+      {
+        "id": "81277",
+        "name": "PRAED",
+        "urlSafeName": "praed",
+        "contentUrl": "/dj/praed"
+      },
+      {
+        "id": "89955",
+        "name": "African Head Charge",
+        "urlSafeName": "africanheadcharge",
+        "contentUrl": "/dj/africanheadcharge"
+      }
+    ]
+  }
+]

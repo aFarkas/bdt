@@ -1,0 +1,70 @@
+[
+  {
+    "artistId": "33698",
+    "name": "Foolik",
+    "urlSafeName": "foolik",
+    "artistUrl": "https://ra.co/dj/foolik",
+    "imageUrl": "https://static.ra.co/images/profiles/foolik.jpg?dateUpdated=1361831017693",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/foolik",
+    "soundcloud": "https://www.soundcloud.com/foolik",
+    "followerCount": 460,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2489668",
+        "title": "DER GEBURTSTAG: Gurken im Olymp (+ Sunday Open Air!)",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2489668",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:25.744933+00:00",
+    "relatedArtists": [
+      {
+        "id": "34877",
+        "name": "Pauli Pocket",
+        "urlSafeName": "paulipocket",
+        "contentUrl": "/dj/paulipocket"
+      },
+      {
+        "id": "20709",
+        "name": "Leon Licht",
+        "urlSafeName": "leonlicht",
+        "contentUrl": "/dj/leonlicht"
+      },
+      {
+        "id": "31101",
+        "name": "Yetti Meißner",
+        "urlSafeName": "yettimeissner",
+        "contentUrl": "/dj/yettimeissner"
+      },
+      {
+        "id": "27876",
+        "name": "Juli N. More",
+        "urlSafeName": "julin.more",
+        "contentUrl": "/dj/julin.more"
+      },
+      {
+        "id": "11558",
+        "name": "David Dorad",
+        "urlSafeName": "daviddorad",
+        "contentUrl": "/dj/daviddorad"
+      },
+      {
+        "id": "3924",
+        "name": "Empro",
+        "urlSafeName": "empro",
+        "contentUrl": "/dj/empro"
+      }
+    ]
+  }
+]

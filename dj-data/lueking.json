@@ -1,0 +1,57 @@
+[
+  {
+    "artistId": "128077",
+    "name": "Lueking",
+    "urlSafeName": "lueking",
+    "artistUrl": "https://ra.co/dj/lueking",
+    "imageUrl": "https://static.ra.co/images/profiles/square/lueking.jpg?dateUpdated=1769178642280",
+    "biography": "Producer and DJ.",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/lueking.bln?igshid=NTc4MTIwNjQ2YQ==",
+    "soundcloud": "https://www.soundcloud.com/lueking",
+    "website": "http://linktr.ee/lueking",
+    "followerCount": 20,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:13.431610+00:00",
+    "relatedArtists": [
+      {
+        "id": "28477",
+        "name": "Marius Drescher",
+        "urlSafeName": "mariusdrescher",
+        "contentUrl": "/dj/mariusdrescher"
+      },
+      {
+        "id": "64013",
+        "name": "A.D.H.S.",
+        "urlSafeName": "adhs",
+        "contentUrl": "/dj/adhs"
+      },
+      {
+        "id": "75262",
+        "name": "Dunkel.bunt",
+        "urlSafeName": "dunkelbunt",
+        "contentUrl": "/dj/dunkelbunt"
+      },
+      {
+        "id": "131761",
+        "name": "Adron_",
+        "urlSafeName": "adron_",
+        "contentUrl": "/dj/adron_"
+      },
+      {
+        "id": "91711",
+        "name": "Aaron All",
+        "urlSafeName": "aaronall",
+        "contentUrl": "/dj/aaronall"
+      },
+      {
+        "id": "69442",
+        "name": "Maurice Mino",
+        "urlSafeName": "mauricemino-de",
+        "contentUrl": "/dj/mauricemino-de"
+      }
+    ]
+  }
+]

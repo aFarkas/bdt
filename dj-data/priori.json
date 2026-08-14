@@ -1,0 +1,104 @@
+[
+  {
+    "artistId": "77300",
+    "name": "Priori",
+    "urlSafeName": "priori",
+    "artistUrl": "https://ra.co/dj/priori",
+    "imageUrl": "https://static.ra.co/images/profiles/square/priori.jpg?dateUpdated=1616164576640",
+    "biography": "Priori is an alias of Canadian musician Francis Latreille",
+    "country": "Canada",
+    "region": "Montreal",
+    "instagram": "https://www.instagram.com/priori_tize",
+    "soundcloud": "https://www.soundcloud.com/priori-ties",
+    "discogs": "https://www.discogs.com/artist/5975825-Priori-2",
+    "bandcamp": "https://naffrecordings.bandcamp.com",
+    "followerCount": 5170,
+    "upcomingEventsCount": 5,
+    "upcomingEvents": [
+      {
+        "eventId": "2423424",
+        "title": "Ratherlost - 24 Hours",
+        "date": "2026-08-15",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2423424",
+        "venue": "Lofi",
+        "venueUrl": "https://ra.co/clubs/168878"
+      },
+      {
+        "eventId": "2442497",
+        "title": "Sophie #5 - Marco Carola, Nicolas Lutz, Priori",
+        "date": "2026-08-15",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2442497",
+        "venue": "Sophie Festival",
+        "venueUrl": "https://ra.co/clubs/244756"
+      },
+      {
+        "eventId": "2493564",
+        "title": "Virage Présente : Jump Source (live), HORS-SOL (DJ act), Nesa Azadikhah, Katia Curie",
+        "date": "2026-09-11",
+        "startTime": "23:30",
+        "eventUrl": "https://ra.co/events/2493564",
+        "venue": "Virage",
+        "venueUrl": "https://ra.co/clubs/199096"
+      },
+      {
+        "eventId": "2345415",
+        "title": "Waterworks Extended 2026",
+        "date": "2026-09-12",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2345415",
+        "venue": "The Cause",
+        "venueUrl": "https://ra.co/clubs/198121"
+      },
+      {
+        "eventId": "2474286",
+        "title": "xo",
+        "date": "2026-09-20",
+        "startTime": "15:00",
+        "eventUrl": "https://ra.co/events/2474286",
+        "venue": "TBA"
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:00.400231+00:00",
+    "relatedArtists": [
+      {
+        "id": "44873",
+        "name": "Aurora Halal",
+        "urlSafeName": "aurorahalal",
+        "contentUrl": "/dj/aurorahalal"
+      },
+      {
+        "id": "87386",
+        "name": "Kia (AU)",
+        "urlSafeName": "kia-au",
+        "contentUrl": "/dj/kia-au"
+      },
+      {
+        "id": "106788",
+        "name": "Maara",
+        "urlSafeName": "maara",
+        "contentUrl": "/dj/maara"
+      },
+      {
+        "id": "30219",
+        "name": "Call Super",
+        "urlSafeName": "callsuper",
+        "contentUrl": "/dj/callsuper"
+      },
+      {
+        "id": "87138",
+        "name": "livwutang",
+        "urlSafeName": "livwutang",
+        "contentUrl": "/dj/livwutang"
+      },
+      {
+        "id": "75445",
+        "name": "upsammy",
+        "urlSafeName": "upsammy",
+        "contentUrl": "/dj/upsammy"
+      }
+    ]
+  }
+]

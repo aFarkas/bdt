@@ -1,0 +1,84 @@
+[
+  {
+    "artistId": "85059",
+    "name": "Hanna Baertig",
+    "urlSafeName": "hannabaertig",
+    "artistUrl": "https://ra.co/dj/hannabaertig",
+    "imageUrl": "https://static.ra.co/images/profiles/square/hannabaertig.jpg?dateUpdated=1754353735537",
+    "biography": "Berlin based DJ/ Resident at ALLER ENDE ANFANG",
+    "country": "Germany",
+    "region": "Brandenburg",
+    "facebook": "https://www.facebook.com/hannabaertig",
+    "instagram": "https://www.instagram.com/hannabaertig",
+    "soundcloud": "https://www.soundcloud.com/hannabaertig",
+    "followerCount": 174,
+    "upcomingEventsCount": 1,
+    "upcomingEvents": [
+      {
+        "eventId": "2397517",
+        "title": "Chimaera Festival 2026",
+        "date": "2026-08-14",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2397517",
+        "venue": "TBA - Klingemühle",
+        "genres": [
+          "Trance",
+          "Techno"
+        ]
+      },
+      {
+        "eventId": "2511689",
+        "title": "FREISPIELEN Festival 2026",
+        "date": "2026-09-18",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2511689",
+        "venue": "Kurgarten Schloss Mirabell Salzburg",
+        "venueUrl": "https://ra.co/clubs/50226",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:17.396345+00:00",
+    "relatedArtists": [
+      {
+        "id": "123919",
+        "name": "Multifun",
+        "urlSafeName": "multifun",
+        "contentUrl": "/dj/multifun"
+      },
+      {
+        "id": "103714",
+        "name": "Salomon (2)",
+        "urlSafeName": "salomon-2",
+        "contentUrl": "/dj/salomon-2"
+      },
+      {
+        "id": "34340",
+        "name": "fr. JPLA",
+        "urlSafeName": "fr.jpla",
+        "contentUrl": "/dj/fr.jpla"
+      },
+      {
+        "id": "103256",
+        "name": "Coco Cobra",
+        "urlSafeName": "cococobra",
+        "contentUrl": "/dj/cococobra"
+      },
+      {
+        "id": "16406",
+        "name": "Jessamine",
+        "urlSafeName": "jessamine",
+        "contentUrl": "/dj/jessamine"
+      },
+      {
+        "id": "111055",
+        "name": "ge_heym",
+        "urlSafeName": "ge_heym",
+        "contentUrl": "/dj/ge_heym"
+      }
+    ]
+  }
+]

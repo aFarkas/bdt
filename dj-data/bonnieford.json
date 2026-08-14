@@ -1,0 +1,55 @@
+[
+  {
+    "artistId": "82937",
+    "name": "Bonnie Ford",
+    "urlSafeName": "bonnieford",
+    "artistUrl": "https://ra.co/dj/bonnieford",
+    "imageUrl": "https://static.ra.co/images/profiles/bonnieford.jpg?dateUpdated=1535639124000",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/?timeline_context_item_type=intro_card_work&timeline_context_item_source=762410656&fref=tag",
+    "soundcloud": "https://www.soundcloud.com/bonnieford-1",
+    "followerCount": 184,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:09.325660+00:00",
+    "relatedArtists": [
+      {
+        "id": "20709",
+        "name": "Leon Licht",
+        "urlSafeName": "leonlicht",
+        "contentUrl": "/dj/leonlicht"
+      },
+      {
+        "id": "70863",
+        "name": "Mehr is Mehr",
+        "urlSafeName": "mehrismehr",
+        "contentUrl": "/dj/mehrismehr"
+      },
+      {
+        "id": "72368",
+        "name": "Sarah Wild",
+        "urlSafeName": "sarahwild",
+        "contentUrl": "/dj/sarahwild"
+      },
+      {
+        "id": "69442",
+        "name": "Maurice Mino",
+        "urlSafeName": "mauricemino-de",
+        "contentUrl": "/dj/mauricemino-de"
+      },
+      {
+        "id": "80014",
+        "name": "Sin:port",
+        "urlSafeName": "sinport",
+        "contentUrl": "/dj/sinport"
+      },
+      {
+        "id": "46570",
+        "name": "Andreas Rauscher",
+        "urlSafeName": "andreasrauscher",
+        "contentUrl": "/dj/andreasrauscher"
+      }
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "artistId": "22258",
+    "name": "Chris Schwarzwälder",
+    "urlSafeName": "chrisschwarzwalder",
+    "artistUrl": "https://ra.co/dj/chrisschwarzwalder",
+    "imageUrl": "https://static.ra.co/images/profiles/chrisschwarzwalder.jpg?dateUpdated=1490667983843",
+    "biography": "A",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/137715652918550",
+    "instagram": "https://www.instagram.com/schwrzwldr",
+    "soundcloud": "https://www.soundcloud.com/shuffle",
+    "discogs": "https://www.discogs.com/artist/Christopher+Schwarzw%C3%A4lder",
+    "bandcamp": "https://schwarzwalder.bandcamp.com",
+    "followerCount": 2079,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2489668",
+        "title": "DER GEBURTSTAG: Gurken im Olymp (+ Sunday Open Air!)",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2489668",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2353106",
+        "title": "FOREVER 25 curated by Franca & Mimi Love",
+        "date": "2026-09-11",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2353106",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "House",
+          "Tech House"
+        ]
+      },
+      {
+        "eventId": "2469400",
+        "title": "Kater on THE OTHER SIDE",
+        "date": "2026-10-23",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2469400",
+        "venue": "THE OTHER SIDE",
+        "venueUrl": "https://ra.co/clubs/202249",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:46.005943+00:00",
+    "relatedArtists": [
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "39600",
+        "name": "Sven Dohse",
+        "urlSafeName": "svendohse",
+        "contentUrl": "/dj/svendohse"
+      },
+      {
+        "id": "20192",
+        "name": "Britta Arnold",
+        "urlSafeName": "brittaarnold",
+        "contentUrl": "/dj/brittaarnold"
+      },
+      {
+        "id": "66744",
+        "name": "Mimi Love",
+        "urlSafeName": "mimilove",
+        "contentUrl": "/dj/mimilove"
+      },
+      {
+        "id": "11558",
+        "name": "David Dorad",
+        "urlSafeName": "daviddorad",
+        "contentUrl": "/dj/daviddorad"
+      },
+      {
+        "id": "35807",
+        "name": "Sascha Cawa",
+        "urlSafeName": "saschacawa",
+        "contentUrl": "/dj/saschacawa"
+      }
+    ]
+  }
+]

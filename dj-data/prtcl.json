@@ -1,0 +1,57 @@
+[
+  {
+    "artistId": "67917",
+    "name": "PRTCL",
+    "urlSafeName": "prtcl",
+    "artistUrl": "https://ra.co/dj/prtcl",
+    "imageUrl": "https://static.ra.co/images/profiles/square/prtcl.jpg?dateUpdated=1479473208000",
+    "biography": "Dj/producer of drum and bass",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/protocolbass",
+    "soundcloud": "https://www.soundcloud.com/protocol_music",
+    "discogs": "https://www.discogs.com/artist/PRTCL",
+    "followerCount": 77,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:10.312316+00:00",
+    "relatedArtists": [
+      {
+        "id": "134574",
+        "name": "Humanoid",
+        "urlSafeName": "humanoid",
+        "contentUrl": "/dj/humanoid"
+      },
+      {
+        "id": "68721",
+        "name": "Survey",
+        "urlSafeName": "survey",
+        "contentUrl": "/dj/survey"
+      },
+      {
+        "id": "34603",
+        "name": "Upzet",
+        "urlSafeName": "upzet",
+        "contentUrl": "/dj/upzet"
+      },
+      {
+        "id": "73318",
+        "name": "SpecOne",
+        "urlSafeName": "specone-uk",
+        "contentUrl": "/dj/specone-uk"
+      },
+      {
+        "id": "44304",
+        "name": "Tommy Lexxus",
+        "urlSafeName": "tommylexxus",
+        "contentUrl": "/dj/tommylexxus"
+      },
+      {
+        "id": "62664",
+        "name": "Mc Jamie White",
+        "urlSafeName": "mcjamiewhite",
+        "contentUrl": "/dj/mcjamiewhite"
+      }
+    ]
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "artistId": "74587",
+    "name": "ELIF",
+    "urlSafeName": "elif",
+    "artistUrl": "https://ra.co/dj/elif",
+    "imageUrl": "https://static.ra.co/images/profiles/square/elif.jpg?dateUpdated=1782938688323",
+    "biography": "dj / producer made in istanbul 🇹🇷 based in barcelona 🇪🇸",
+    "country": "Turkey",
+    "region": "Istanbul",
+    "facebook": "https://www.facebook.com/elifmusique",
+    "instagram": "https://www.instagram.com/elifmusique",
+    "soundcloud": "https://www.soundcloud.com/elifmusique",
+    "bandcamp": "https://elifmusique.bandcamp.com",
+    "website": "http://www.elifmusique.com",
+    "followerCount": 2158,
+    "upcomingEventsCount": 6,
+    "upcomingEvents": [
+      {
+        "eventId": "2494744",
+        "title": "Zero presents: The Dusty Boat with ELIF",
+        "date": "2026-08-15",
+        "startTime": "19:00",
+        "eventUrl": "https://ra.co/events/2494744",
+        "venue": "Circle Line Cruises",
+        "venueUrl": "https://ra.co/clubs/6673",
+        "genres": [
+          "House",
+          "Deep House"
+        ]
+      },
+      {
+        "eventId": "2489668",
+        "title": "DER GEBURTSTAG: Gurken im Olymp (+ Sunday Open Air!)",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2489668",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2422886",
+        "title": "Wasser mit Geschmack - Music & Art Festival 2026",
+        "date": "2026-08-28",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2422886",
+        "venue": "Stellung, Heubach",
+        "venueUrl": "https://ra.co/clubs/131899",
+        "genres": [
+          "Techno",
+          "Tech House"
+        ]
+      },
+      {
+        "eventId": "2492096",
+        "title": "5 JAHRE Fridas Pier - DAY 02",
+        "date": "2026-09-05",
+        "startTime": "07:00",
+        "eventUrl": "https://ra.co/events/2492096",
+        "venue": "Fridas Pier",
+        "venueUrl": "https://ra.co/clubs/190474",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2330627",
+        "title": "Into the Woods 2026",
+        "date": "2026-09-18",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2330627",
+        "venue": "Openluchttheater Amersfoort",
+        "venueUrl": "https://ra.co/clubs/128577",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:54.635597+00:00",
+    "relatedArtists": [
+      {
+        "id": "694",
+        "name": "Oliver Koletzki",
+        "urlSafeName": "oliverkoletzki",
+        "contentUrl": "/dj/oliverkoletzki"
+      },
+      {
+        "id": "45580",
+        "name": "TIMANTI",
+        "urlSafeName": "timanti",
+        "contentUrl": "/dj/timanti"
+      },
+      {
+        "id": "1984",
+        "name": "Stimming",
+        "urlSafeName": "stimming",
+        "contentUrl": "/dj/stimming"
+      },
+      {
+        "id": "123385",
+        "name": "Hot Oasis",
+        "urlSafeName": "hotoasis",
+        "contentUrl": "/dj/hotoasis"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      }
+    ]
+  }
+]

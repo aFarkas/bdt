@@ -1,0 +1,57 @@
+[
+  {
+    "artistId": "121460",
+    "name": "SkyVibes",
+    "urlSafeName": "skyvibes",
+    "artistUrl": "https://ra.co/dj/skyvibes",
+    "imageUrl": "https://static.ra.co/images/profiles/square/skyvibes.jpg?dateUpdated=1680774780000",
+    "country": "Sweden",
+    "region": "Stockholm",
+    "facebook": "https://www.facebook.com/Armin.SkyVibes",
+    "instagram": "https://www.instagram.com/armin.skyvibes",
+    "soundcloud": "https://www.soundcloud.com/armin-skyvibes",
+    "bandcamp": "https://ahooramusic.bandcamp.com",
+    "followerCount": 13,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:54.013275+00:00",
+    "relatedArtists": [
+      {
+        "id": "37434",
+        "name": "Diamandy",
+        "urlSafeName": "diamandy",
+        "contentUrl": "/dj/diamandy"
+      },
+      {
+        "id": "52644",
+        "name": "Jessie Granqvist",
+        "urlSafeName": "jessiegranqvist",
+        "contentUrl": "/dj/jessiegranqvist"
+      },
+      {
+        "id": "66248",
+        "name": "JNB",
+        "urlSafeName": "jnb",
+        "contentUrl": "/dj/jnb"
+      },
+      {
+        "id": "125029",
+        "name": "vajiko",
+        "urlSafeName": "vajiko",
+        "contentUrl": "/dj/vajiko"
+      },
+      {
+        "id": "51737",
+        "name": "Ossian Reynolds",
+        "urlSafeName": "ossianreynolds",
+        "contentUrl": "/dj/ossianreynolds"
+      },
+      {
+        "id": "4888",
+        "name": "Ness",
+        "urlSafeName": "ness",
+        "contentUrl": "/dj/ness"
+      }
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "artistId": "85709",
+    "name": "Sutsche",
+    "urlSafeName": "sutsche",
+    "artistUrl": "https://ra.co/dj/sutsche",
+    "imageUrl": "https://static.ra.co/images/profiles/sutsche.jpg?dateUpdated=1546578394000",
+    "biography": "Sutsche is a polyvalent term. It is low german, an outmoded dialect – today only spoken by some of our grandmothers – where it means “slow, relaxed, unstrained” with a twist towards a generally mellow lifestyle.",
+    "country": "Germany",
+    "region": "Hamburg",
+    "facebook": "https://www.facebook.com/SutscheSoundsystem",
+    "soundcloud": "https://www.soundcloud.com/sutsche",
+    "followerCount": 47,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:02.624244+00:00",
+    "relatedArtists": [
+      {
+        "id": "39600",
+        "name": "Sven Dohse",
+        "urlSafeName": "svendohse",
+        "contentUrl": "/dj/svendohse"
+      },
+      {
+        "id": "11558",
+        "name": "David Dorad",
+        "urlSafeName": "daviddorad",
+        "contentUrl": "/dj/daviddorad"
+      },
+      {
+        "id": "14347",
+        "name": "Madmotormiquel",
+        "urlSafeName": "madmotormiquel",
+        "contentUrl": "/dj/madmotormiquel"
+      },
+      {
+        "id": "8242",
+        "name": "Mira",
+        "urlSafeName": "mira",
+        "contentUrl": "/dj/mira"
+      },
+      {
+        "id": "22258",
+        "name": "Chris Schwarzwälder",
+        "urlSafeName": "chrisschwarzwalder",
+        "contentUrl": "/dj/chrisschwarzwalder"
+      },
+      {
+        "id": "66744",
+        "name": "Mimi Love",
+        "urlSafeName": "mimilove",
+        "contentUrl": "/dj/mimilove"
+      }
+    ]
+  }
+]

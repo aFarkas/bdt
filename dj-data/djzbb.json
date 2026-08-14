@@ -1,0 +1,97 @@
+[
+  {
+    "artistId": "179455",
+    "name": "DJ ZBB",
+    "urlSafeName": "djzbb",
+    "artistUrl": "https://ra.co/dj/djzbb",
+    "imageUrl": "https://static.ra.co/images/profiles/square/djzbb.jpg?dateUpdated=1773919679000",
+    "biography": "Melbourne-born, Berlin-based DJ ZBB is a digger and dancer at heart, known for her elegant, genre-blending selection of sounds from the 90s and 00s.",
+    "country": "Australia",
+    "region": "Melbourne",
+    "instagram": "https://www.instagram.com/dj.zbb",
+    "soundcloud": "https://www.soundcloud.com/dj-zbb",
+    "followerCount": 18,
+    "upcomingEventsCount": 3,
+    "upcomingEvents": [
+      {
+        "eventId": "2485799",
+        "title": "Renate Klubnacht + Open Air (Free Entry) w/ S3XI, DUAT & Antina Christ",
+        "date": "2026-08-15",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2485799",
+        "venue": "Renate",
+        "venueUrl": "https://ra.co/clubs/8556",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2489668",
+        "title": "DER GEBURTSTAG: Gurken im Olymp (+ Sunday Open Air!)",
+        "date": "2026-08-21",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2489668",
+        "venue": "Kater",
+        "venueUrl": "https://ra.co/clubs/99161",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2504785",
+        "title": "Karate Club [Day&Night] Tropicana Troja",
+        "date": "2026-08-22",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2504785",
+        "venue": "Trojský Pivovar",
+        "venueUrl": "https://ra.co/clubs/299086",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:14.363276+00:00",
+    "relatedArtists": [
+      {
+        "id": "106469",
+        "name": "DJ Zurückbleiben Bitte",
+        "urlSafeName": "djzuruckbleibenbitte",
+        "contentUrl": "/dj/djzuruckbleibenbitte"
+      },
+      {
+        "id": "50685",
+        "name": "Sauchelli",
+        "urlSafeName": "nachosauchelli",
+        "contentUrl": "/dj/nachosauchelli"
+      },
+      {
+        "id": "107404",
+        "name": "Frozilla",
+        "urlSafeName": "frozilla",
+        "contentUrl": "/dj/frozilla"
+      },
+      {
+        "id": "126829",
+        "name": "Pierre Vice",
+        "urlSafeName": "pierrevice",
+        "contentUrl": "/dj/pierrevice"
+      },
+      {
+        "id": "106906",
+        "name": "Monti1one",
+        "urlSafeName": "monti1one",
+        "contentUrl": "/dj/monti1one"
+      },
+      {
+        "id": "79991",
+        "name": "Anderson (US)",
+        "urlSafeName": "anderson-us",
+        "contentUrl": "/dj/anderson-us"
+      }
+    ]
+  }
+]

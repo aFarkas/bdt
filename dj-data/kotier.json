@@ -1,0 +1,27 @@
+[
+  {
+    "artistId": "136056",
+    "name": "Kotiēr",
+    "urlSafeName": "kotier",
+    "artistUrl": "https://ra.co/dj/kotier",
+    "imageUrl": "https://static.ra.co/images/profiles/square/kotier.jpg?dateUpdated=1743531171180",
+    "biography": "by the water",
+    "country": "United States of America",
+    "region": "New York City",
+    "instagram": "https://www.instagram.com/kotiermusic",
+    "soundcloud": "https://www.soundcloud.com/kotier",
+    "bandcamp": "https://kotier.bandcamp.com",
+    "followerCount": 590,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:27.978667+00:00",
+    "relatedArtists": [
+      {
+        "id": "137650",
+        "name": "Aaron Hibell",
+        "urlSafeName": "aaronhibell",
+        "contentUrl": "/dj/aaronhibell"
+      }
+    ]
+  }
+]

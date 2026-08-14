@@ -1,0 +1,50 @@
+[
+  {
+    "artistId": "155064",
+    "name": "Zelyna je Belle",
+    "urlSafeName": "zelynajebelle",
+    "artistUrl": "https://ra.co/dj/zelynajebelle",
+    "imageUrl": "https://static.ra.co/images/profiles/square/zelynajebelle.jpg?dateUpdated=1775836800340",
+    "biography": "Zelyna je Belle is a Berlin-based DJ who is known for her dynamic beats and atmospheric sounds. She plans to use her skills as a singer and pianist in future productions.",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/?igsh=NnllNnBhb3F2ZXY=",
+    "soundcloud": "https://www.soundcloud.com/GiCXiAcv1NamV3VW7",
+    "followerCount": 13,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:58.770404+00:00",
+    "relatedArtists": [
+      {
+        "id": "169734",
+        "name": "G4F4RØU",
+        "urlSafeName": "g4f4rou",
+        "contentUrl": "/dj/g4f4rou"
+      },
+      {
+        "id": "82661",
+        "name": "Jaamann",
+        "urlSafeName": "jaamann",
+        "contentUrl": "/dj/jaamann"
+      },
+      {
+        "id": "148378",
+        "name": "MAURER",
+        "urlSafeName": "maurer",
+        "contentUrl": "/dj/maurer"
+      },
+      {
+        "id": "107892",
+        "name": "San Regret",
+        "urlSafeName": "sanregret",
+        "contentUrl": "/dj/sanregret"
+      },
+      {
+        "id": "107706",
+        "name": "Rafush",
+        "urlSafeName": "rafush",
+        "contentUrl": "/dj/rafush"
+      }
+    ]
+  }
+]

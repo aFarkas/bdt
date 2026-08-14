@@ -1,0 +1,57 @@
+[
+  {
+    "artistId": "94785",
+    "name": "Kon Faber",
+    "urlSafeName": "konfaber",
+    "artistUrl": "https://ra.co/dj/konfaber",
+    "imageUrl": "https://static.ra.co/images/profiles/konfaber.jpg?dateUpdated=1574422527000",
+    "biography": "Electronic Live act based in Berlin.\n\n♪♪ Groovy, organic sounds created to dance with most of the sounds and samples recorded in their everyday lives. ♪♪",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/kon.faber",
+    "instagram": "https://www.instagram.com/kon.faber",
+    "soundcloud": "https://www.soundcloud.com/kon-faber",
+    "followerCount": 443,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:23.344120+00:00",
+    "relatedArtists": [
+      {
+        "id": "85195",
+        "name": "Fabian Krooss",
+        "urlSafeName": "fabiankrooss",
+        "contentUrl": "/dj/fabiankrooss"
+      },
+      {
+        "id": "63943",
+        "name": "Isabeau Fort",
+        "urlSafeName": "isabeaufort",
+        "contentUrl": "/dj/isabeaufort"
+      },
+      {
+        "id": "160269",
+        "name": "DirdyGerdi",
+        "urlSafeName": "dirdygerdi",
+        "contentUrl": "/dj/dirdygerdi"
+      },
+      {
+        "id": "33698",
+        "name": "Foolik",
+        "urlSafeName": "foolik",
+        "contentUrl": "/dj/foolik"
+      },
+      {
+        "id": "91549",
+        "name": "Tvísker",
+        "urlSafeName": "tvisker",
+        "contentUrl": "/dj/tvisker"
+      },
+      {
+        "id": "39023",
+        "name": "Jacob Groening",
+        "urlSafeName": "jacobgroening",
+        "contentUrl": "/dj/jacobgroening"
+      }
+    ]
+  }
+]

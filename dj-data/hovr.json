@@ -1,0 +1,80 @@
+[
+  {
+    "artistId": "93233",
+    "name": "HOVR",
+    "urlSafeName": "hovr",
+    "artistUrl": "https://ra.co/dj/hovr",
+    "imageUrl": "https://static.ra.co/images/profiles/square/hovr.jpg?dateUpdated=1784639511837",
+    "biography": "Berlin-based DJ & Producer",
+    "country": "Germany",
+    "region": "Berlin",
+    "instagram": "https://www.instagram.com/hovrmusic",
+    "soundcloud": "https://www.soundcloud.com/hovrmusic",
+    "followerCount": 862,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2424432",
+        "title": "Wilde Möhre Festival 2026",
+        "date": "2026-08-21",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2424432",
+        "venue": "Wilde Möhre Festival - Göritz 5, 03116 Drebkau",
+        "venueUrl": "https://ra.co/clubs/168540"
+      },
+      {
+        "eventId": "2466513",
+        "title": "GAGGLE - Summer Edition",
+        "date": "2026-08-28",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2466513",
+        "venue": "Monarch",
+        "venueUrl": "https://ra.co/clubs/19219",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:48.774236+00:00",
+    "relatedArtists": [
+      {
+        "id": "158211",
+        "name": "tim|bre",
+        "urlSafeName": "timbre-de",
+        "contentUrl": "/dj/timbre-de"
+      },
+      {
+        "id": "89368",
+        "name": "Konfusia",
+        "urlSafeName": "konfusia",
+        "contentUrl": "/dj/konfusia"
+      },
+      {
+        "id": "694",
+        "name": "Oliver Koletzki",
+        "urlSafeName": "oliverkoletzki",
+        "contentUrl": "/dj/oliverkoletzki"
+      },
+      {
+        "id": "61431",
+        "name": "Annett Gapstream",
+        "urlSafeName": "annettgapstream",
+        "contentUrl": "/dj/annettgapstream"
+      },
+      {
+        "id": "72368",
+        "name": "Sarah Wild",
+        "urlSafeName": "sarahwild",
+        "contentUrl": "/dj/sarahwild"
+      },
+      {
+        "id": "96298",
+        "name": "Lisbird",
+        "urlSafeName": "lisbird",
+        "contentUrl": "/dj/lisbird"
+      }
+    ]
+  }
+]

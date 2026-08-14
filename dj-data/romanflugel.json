@@ -1,0 +1,117 @@
+[
+  {
+    "artistId": "757",
+    "name": "Roman Flügel",
+    "urlSafeName": "romanflugel",
+    "artistUrl": "https://ra.co/dj/romanflugel",
+    "imageUrl": "https://static.ra.co/images/profiles/square/romanflugel.jpg?dateUpdated=1507717959000",
+    "biography": "One of the biggest names in the German electronic music scene. Active since the early 1990's, Flugel is a chameleon visiting many styles from ambient/idm to house, techno, electro and leftfield. Works solo or with long time partner Jorn Elling Wuttke...",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/romanfluegel",
+    "instagram": "https://www.instagram.com/roman_fluegel",
+    "discogs": "https://www.discogs.com/artist/Roman+Flügel",
+    "bandcamp": "https://romanfluegel.bandcamp.com",
+    "website": "http://romanfluegel.de",
+    "followerCount": 23411,
+    "upcomingEventsCount": 6,
+    "upcomingEvents": [
+      {
+        "eventId": "2490916",
+        "title": "Roman Flügel / Atarashi",
+        "date": "2026-08-21",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2490916",
+        "venue": "Silencio",
+        "venueUrl": "https://ra.co/clubs/114163"
+      },
+      {
+        "eventId": "2298367",
+        "title": "RALLY 2026 [sold out]",
+        "date": "2026-08-29",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2298367",
+        "venue": "Southwark Park",
+        "venueUrl": "https://ra.co/clubs/211686"
+      },
+      {
+        "eventId": "2371040",
+        "title": "CamelPhat presents Summer of Love",
+        "date": "2026-09-11",
+        "startTime": "23:30",
+        "eventUrl": "https://ra.co/events/2371040",
+        "venue": "Hï Ibiza",
+        "venueUrl": "https://ra.co/clubs/130160",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      },
+      {
+        "eventId": "2498926",
+        "title": "Cabin Fever: Margaret Dygas, Roman Flügel b2b Lola Haro, Edward, Stevie Cox & Control Freak",
+        "date": "2026-10-02",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2498926",
+        "venue": "FOLD",
+        "venueUrl": "https://ra.co/clubs/155399",
+        "genres": [
+          "Tech House",
+          "Minimal"
+        ]
+      },
+      {
+        "eventId": "2412514",
+        "title": "The Nursery: Frank & Tony, Roman Flügel",
+        "date": "2026-10-11",
+        "startTime": "15:00",
+        "eventUrl": "https://ra.co/events/2412514",
+        "venue": "public records",
+        "venueUrl": "https://ra.co/clubs/164270",
+        "genres": [
+          "Deep House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:22:54.835662+00:00",
+    "relatedArtists": [
+      {
+        "id": "3760",
+        "name": "Gerd Janson",
+        "urlSafeName": "gerdjanson",
+        "contentUrl": "/dj/gerdjanson"
+      },
+      {
+        "id": "932",
+        "name": "Ata",
+        "urlSafeName": "ata",
+        "contentUrl": "/dj/ata"
+      },
+      {
+        "id": "17805",
+        "name": "DJ Tennis",
+        "urlSafeName": "djtennis",
+        "contentUrl": "/dj/djtennis"
+      },
+      {
+        "id": "2793",
+        "name": "Oliver Hafenbauer",
+        "urlSafeName": "oliverhafenbauer",
+        "contentUrl": "/dj/oliverhafenbauer"
+      },
+      {
+        "id": "11366",
+        "name": "John Talabot",
+        "urlSafeName": "johntalabot",
+        "contentUrl": "/dj/johntalabot"
+      },
+      {
+        "id": "698",
+        "name": "Âme",
+        "urlSafeName": "ame",
+        "contentUrl": "/dj/ame"
+      }
+    ]
+  }
+]

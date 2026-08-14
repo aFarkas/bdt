@@ -1,0 +1,92 @@
+[
+  {
+    "artistId": "85835",
+    "name": "Calabasa",
+    "urlSafeName": "calabasa",
+    "artistUrl": "https://ra.co/dj/calabasa",
+    "imageUrl": "https://static.ra.co/images/profiles/square/calabasa.jpg?dateUpdated=1546924602000",
+    "country": "Spain",
+    "region": "Madrid",
+    "facebook": "https://www.facebook.com/calabasamusic",
+    "instagram": "https://www.instagram.com/calabasamusic",
+    "soundcloud": "https://www.soundcloud.com/calabasamusic",
+    "followerCount": 934,
+    "upcomingEventsCount": 2,
+    "upcomingEvents": [
+      {
+        "eventId": "2510677",
+        "title": "Supervibe invites Calabasa",
+        "date": "2026-08-14",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2510677",
+        "venue": "True Concept Club",
+        "venueUrl": "https://ra.co/clubs/171924",
+        "genres": [
+          "House",
+          "Minimal"
+        ]
+      },
+      {
+        "eventId": "2442499",
+        "title": "Sophie Grand Closing - Ricardo Villalobos, Seth Troxler, Maher Daniel & more",
+        "date": "2026-09-19",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2442499",
+        "venue": "Sophie Festival",
+        "venueUrl": "https://ra.co/clubs/244756"
+      },
+      {
+        "eventId": "2386624",
+        "title": "Moga Essaouira 2026",
+        "date": "2026-10-02",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2386624",
+        "venue": "TBA",
+        "genres": [
+          "House",
+          "Afro House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:44.708583+00:00",
+    "relatedArtists": [
+      {
+        "id": "77681",
+        "name": "Santa Fe",
+        "urlSafeName": "santafe",
+        "contentUrl": "/dj/santafe"
+      },
+      {
+        "id": "53652",
+        "name": "Savino",
+        "urlSafeName": "savino",
+        "contentUrl": "/dj/savino"
+      },
+      {
+        "id": "12141",
+        "name": "Moruki",
+        "urlSafeName": "moruki",
+        "contentUrl": "/dj/moruki"
+      },
+      {
+        "id": "91867",
+        "name": "Memed Awad",
+        "urlSafeName": "memedawad",
+        "contentUrl": "/dj/memedawad"
+      },
+      {
+        "id": "87584",
+        "name": "Crowd Control",
+        "urlSafeName": "crowdcontrol",
+        "contentUrl": "/dj/crowdcontrol"
+      },
+      {
+        "id": "93729",
+        "name": "Mister Sledge",
+        "urlSafeName": "mistersledge",
+        "contentUrl": "/dj/mistersledge"
+      }
+    ]
+  }
+]

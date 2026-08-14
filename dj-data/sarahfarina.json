@@ -1,0 +1,59 @@
+[
+  {
+    "artistId": "31634",
+    "name": "Sarah Farina",
+    "urlSafeName": "sarahfarina",
+    "artistUrl": "https://ra.co/dj/sarahfarina",
+    "imageUrl": "https://static.ra.co/images/profiles/square/sarahfarina.jpg?dateUpdated=1784567320210",
+    "biography": "Sarah Farina sprinkles positivity over the darkest bass. She’s innovative, she’s skilful, and she’s the smiling antithesis of genre cliques and sour scene elitists. What you hear is all you need to know...",
+    "country": "Germany",
+    "region": "Berlin",
+    "facebook": "https://www.facebook.com/sarahfarinabln",
+    "instagram": "https://www.instagram.com/sarahfarinabln",
+    "soundcloud": "https://www.soundcloud.com/sarahfarina",
+    "bandcamp": "https://sarahfarina.bandcamp.com",
+    "website": "http://sarahfarina.com/",
+    "followerCount": 635,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:55.240162+00:00",
+    "relatedArtists": [
+      {
+        "id": "43005",
+        "name": "Uta",
+        "urlSafeName": "uta",
+        "contentUrl": "/dj/uta"
+      },
+      {
+        "id": "47999",
+        "name": "Sick Girls",
+        "urlSafeName": "sickgirls",
+        "contentUrl": "/dj/sickgirls"
+      },
+      {
+        "id": "35766",
+        "name": "Soulmind",
+        "urlSafeName": "soulmind",
+        "contentUrl": "/dj/soulmind"
+      },
+      {
+        "id": "54846",
+        "name": "Walter Vinyl",
+        "urlSafeName": "waltervinyl",
+        "contentUrl": "/dj/waltervinyl"
+      },
+      {
+        "id": "21718",
+        "name": "Delfonic",
+        "urlSafeName": "delfonic",
+        "contentUrl": "/dj/delfonic"
+      },
+      {
+        "id": "44237",
+        "name": "Perera Elsewhere",
+        "urlSafeName": "pereraelsewhere",
+        "contentUrl": "/dj/pereraelsewhere"
+      }
+    ]
+  }
+]

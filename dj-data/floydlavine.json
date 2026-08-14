@@ -1,0 +1,58 @@
+[
+  {
+    "artistId": "22170",
+    "name": "Floyd Lavine",
+    "urlSafeName": "floydlavine",
+    "artistUrl": "https://ra.co/dj/floydlavine",
+    "imageUrl": "https://static.ra.co/images/profiles/square/floydlavine.jpg?dateUpdated=1573632575000",
+    "biography": "Floyd Lavine is an 'African Nomad' whose passion for electronic music is deeply rooted in his African heritage. His focus lies on crafting grooves that embody the essence of the African soul.",
+    "country": "South Africa",
+    "region": "Cape Town",
+    "facebook": "https://www.facebook.com/floydlavine",
+    "instagram": "https://www.instagram.com/floyd.lavine",
+    "soundcloud": "https://www.soundcloud.com/floyd-lavine",
+    "bandcamp": "https://floydlavine.bandcamp.com",
+    "followerCount": 2370,
+    "upcomingEventsCount": 0,
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:47.774285+00:00",
+    "relatedArtists": [
+      {
+        "id": "51904",
+        "name": "Hyenah",
+        "urlSafeName": "hyenah",
+        "contentUrl": "/dj/hyenah"
+      },
+      {
+        "id": "39547",
+        "name": "Dede",
+        "urlSafeName": "dede",
+        "contentUrl": "/dj/dede"
+      },
+      {
+        "id": "73847",
+        "name": "MINCO",
+        "urlSafeName": "minco",
+        "contentUrl": "/dj/minco"
+      },
+      {
+        "id": "33234",
+        "name": "Black Coffee",
+        "urlSafeName": "blackcoffee",
+        "contentUrl": "/dj/blackcoffee"
+      },
+      {
+        "id": "72176",
+        "name": "JAMIIE",
+        "urlSafeName": "jamiie",
+        "contentUrl": "/dj/jamiie"
+      },
+      {
+        "id": "627",
+        "name": "Damian Lazarus",
+        "urlSafeName": "damianlazarus",
+        "contentUrl": "/dj/damianlazarus"
+      }
+    ]
+  }
+]

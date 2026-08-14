@@ -1,0 +1,104 @@
+[
+  {
+    "artistId": "110838",
+    "name": "Frida Darko",
+    "urlSafeName": "fridadarko",
+    "artistUrl": "https://ra.co/dj/fridadarko",
+    "imageUrl": "https://static.ra.co/images/profiles/square/fridadarko.jpg?dateUpdated=1660727703000",
+    "biography": "Frida Darko is a DJ based in Leipzig and part of Rebellion der Träumer and Station Endlos.",
+    "facebook": "https://www.facebook.com/justfridadarko",
+    "instagram": "https://www.instagram.com/frida.darko",
+    "soundcloud": "https://www.soundcloud.com/frida-darko",
+    "followerCount": 1178,
+    "upcomingEventsCount": 4,
+    "upcomingEvents": [
+      {
+        "eventId": "2458925",
+        "title": "Oliver Koletzki b2b Frida Darko",
+        "date": "2026-08-29",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2458925",
+        "venue": "Flash",
+        "venueUrl": "https://ra.co/clubs/80668",
+        "genres": [
+          "House",
+          "Deep House"
+        ]
+      },
+      {
+        "eventId": "2504654",
+        "title": "Tipping Point Open Air im gART.n",
+        "date": "2026-09-13",
+        "startTime": "14:00",
+        "eventUrl": "https://ra.co/events/2504654",
+        "venue": "gART.n",
+        "venueUrl": "https://ra.co/clubs/187654",
+        "genres": [
+          "Disco",
+          "Downtempo"
+        ]
+      },
+      {
+        "eventId": "2507665",
+        "title": "BERLINER NAECHTE",
+        "date": "2026-09-19",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2507665",
+        "venue": "Tanzhaus West",
+        "venueUrl": "https://ra.co/clubs/6185"
+      },
+      {
+        "eventId": "2441190",
+        "title": "Stil vor Talent with Oliver Koletzki",
+        "date": "2026-11-07",
+        "startTime": "22:00",
+        "eventUrl": "https://ra.co/events/2441190",
+        "venue": "Ritter Butzke",
+        "venueUrl": "https://ra.co/clubs/6950",
+        "genres": [
+          "Techno"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:17.698557+00:00",
+    "relatedArtists": [
+      {
+        "id": "694",
+        "name": "Oliver Koletzki",
+        "urlSafeName": "oliverkoletzki",
+        "contentUrl": "/dj/oliverkoletzki"
+      },
+      {
+        "id": "110836",
+        "name": "Elias Doré",
+        "urlSafeName": "eliasdore",
+        "contentUrl": "/dj/eliasdore"
+      },
+      {
+        "id": "61431",
+        "name": "Annett Gapstream",
+        "urlSafeName": "annettgapstream",
+        "contentUrl": "/dj/annettgapstream"
+      },
+      {
+        "id": "94937",
+        "name": "Urem",
+        "urlSafeName": "urem",
+        "contentUrl": "/dj/urem"
+      },
+      {
+        "id": "90109",
+        "name": "Kotoe",
+        "urlSafeName": "kotoe",
+        "contentUrl": "/dj/kotoe"
+      },
+      {
+        "id": "44477",
+        "name": "Baba The Knife",
+        "urlSafeName": "babatheknife",
+        "contentUrl": "/dj/babatheknife"
+      }
+    ]
+  }
+]

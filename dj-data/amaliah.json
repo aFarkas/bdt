@@ -1,0 +1,104 @@
+[
+  {
+    "artistId": "101213",
+    "name": "Amaliah",
+    "urlSafeName": "amaliah",
+    "artistUrl": "https://ra.co/dj/amaliah",
+    "imageUrl": "https://static.ra.co/images/profiles/square/amaliah.jpg?dateUpdated=1776779437433",
+    "biography": "London-based DJ and producer Amaliah is a rising force in the electronic music scene. Her high-energy sets blend tech house, techno and percussive driven sounds rooted within the UK club realm. She also runs her own label Borne Fruits.",
+    "country": "United Kingdom",
+    "region": "London",
+    "instagram": "https://www.instagram.com/amaliah.ldn",
+    "soundcloud": "https://www.soundcloud.com/amaliahldn",
+    "bandcamp": "https://amaliah.bandcamp.com",
+    "followerCount": 1315,
+    "upcomingEventsCount": 8,
+    "upcomingEvents": [
+      {
+        "eventId": "2489438",
+        "title": "RAZZCLUBS: Amaliah + Nahoomie + Antidoto Club: Vagabund & MORE",
+        "date": "2026-08-21",
+        "startTime": "23:59",
+        "eventUrl": "https://ra.co/events/2489438",
+        "venue": "Razzmatazz",
+        "venueUrl": "https://ra.co/clubs/911"
+      },
+      {
+        "eventId": "2259478",
+        "title": "Dimensions Festival 2026",
+        "date": "2026-08-27",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2259478",
+        "venue": "The Garden Tisno",
+        "venueUrl": "https://ra.co/clubs/22786"
+      },
+      {
+        "eventId": "2353196",
+        "title": "Lost Village 2026",
+        "date": "2026-08-27",
+        "startTime": "10:00",
+        "eventUrl": "https://ra.co/events/2353196",
+        "venue": "Norton Disney",
+        "venueUrl": "https://ra.co/clubs/117570"
+      },
+      {
+        "eventId": "2242541",
+        "title": "Body Movements Festival 2026",
+        "date": "2026-08-30",
+        "startTime": "12:00",
+        "eventUrl": "https://ra.co/events/2242541",
+        "venue": "Southwark Park",
+        "venueUrl": "https://ra.co/clubs/211686"
+      },
+      {
+        "eventId": "2494131",
+        "title": "London Love Letter by Night",
+        "date": "2026-09-05",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2494131",
+        "venue": "Vittoria Wharf Studio",
+        "venueUrl": "https://ra.co/clubs/31270"
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:23:40.622758+00:00",
+    "relatedArtists": [
+      {
+        "id": "97172",
+        "name": "NIKS",
+        "urlSafeName": "niks",
+        "contentUrl": "/dj/niks"
+      },
+      {
+        "id": "81806",
+        "name": "Danielle",
+        "urlSafeName": "danielle",
+        "contentUrl": "/dj/danielle"
+      },
+      {
+        "id": "65107",
+        "name": "Or:la",
+        "urlSafeName": "orla",
+        "contentUrl": "/dj/orla"
+      },
+      {
+        "id": "30219",
+        "name": "Call Super",
+        "urlSafeName": "callsuper",
+        "contentUrl": "/dj/callsuper"
+      },
+      {
+        "id": "36505",
+        "name": "Shanti Celeste",
+        "urlSafeName": "shanticeleste",
+        "contentUrl": "/dj/shanticeleste"
+      },
+      {
+        "id": "85332",
+        "name": "Dr Banana",
+        "urlSafeName": "drbanana",
+        "contentUrl": "/dj/drbanana"
+      }
+    ]
+  }
+]

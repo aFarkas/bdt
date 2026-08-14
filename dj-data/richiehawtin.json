@@ -1,0 +1,118 @@
+[
+  {
+    "artistId": "55",
+    "name": "Richie Hawtin",
+    "urlSafeName": "richiehawtin",
+    "artistUrl": "https://ra.co/dj/richiehawtin",
+    "imageUrl": "https://static.ra.co/images/profiles/square/richiehawtin.jpg?dateUpdated=1726157002000",
+    "biography": "Hawtin created a unique techno sound, which is regarded as synonymous with the city of Detroit. That sound, electro house, is very minimal, yet highly danceable.",
+    "country": "United Kingdom",
+    "region": "South + East",
+    "facebook": "https://www.facebook.com/RichieHawtin",
+    "instagram": "https://www.instagram.com/richiehawtin",
+    "soundcloud": "https://www.soundcloud.com/richiehawtin",
+    "discogs": "https://www.discogs.com/artist/richiehawtin",
+    "website": "http://www.richiehawtin.com",
+    "followerCount": 47864,
+    "upcomingEventsCount": 7,
+    "upcomingEvents": [
+      {
+        "eventId": "2442498",
+        "title": "Sophie #6 - Richie Hawtin, Sama' Abdulhadi, Objekt, Alci",
+        "date": "2026-09-05",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2442498",
+        "venue": "Sophie Festival",
+        "venueUrl": "https://ra.co/clubs/244756"
+      },
+      {
+        "eventId": "2359533",
+        "title": "Joseph Capriati presents Metamorfosi",
+        "date": "2026-09-15",
+        "startTime": "23:00",
+        "eventUrl": "https://ra.co/events/2359533",
+        "venue": "Amnesia Ibiza",
+        "venueUrl": "https://ra.co/clubs/764",
+        "genres": [
+          "Techno",
+          "Tech House"
+        ]
+      },
+      {
+        "eventId": "2361275",
+        "title": "Cocoon 528 Ibiza",
+        "date": "2026-09-23",
+        "startTime": "16:00",
+        "eventUrl": "https://ra.co/events/2361275",
+        "venue": "528 Ibiza",
+        "venueUrl": "https://ra.co/clubs/199779",
+        "genres": [
+          "Techno",
+          "Tech House"
+        ]
+      },
+      {
+        "eventId": "2322225",
+        "title": "AVA London 2026",
+        "date": "2026-09-24",
+        "startTime": "10:00",
+        "eventUrl": "https://ra.co/events/2322225",
+        "venue": "Various Venues",
+        "venueUrl": "https://ra.co/clubs/108367"
+      },
+      {
+        "eventId": "2459166",
+        "title": "Freeform Festival 2026",
+        "date": "2026-10-03",
+        "startTime": "02:00",
+        "eventUrl": "https://ra.co/events/2459166",
+        "venue": "Sidney Myer Music Bowl",
+        "venueUrl": "https://ra.co/clubs/415",
+        "genres": [
+          "Techno",
+          "House"
+        ]
+      }
+    ],
+    "recordType": "artist",
+    "scrapedAt": "2026-08-14T05:24:20.764816+00:00",
+    "relatedArtists": [
+      {
+        "id": "674",
+        "name": "Loco Dice",
+        "urlSafeName": "locodice",
+        "contentUrl": "/dj/locodice"
+      },
+      {
+        "id": "571",
+        "name": "Magda",
+        "urlSafeName": "magda",
+        "contentUrl": "/dj/magda"
+      },
+      {
+        "id": "746",
+        "name": "Gaiser",
+        "urlSafeName": "gaiser",
+        "contentUrl": "/dj/gaiser"
+      },
+      {
+        "id": "79",
+        "name": "Sven Vath",
+        "urlSafeName": "svenvath",
+        "contentUrl": "/dj/svenvath"
+      },
+      {
+        "id": "190",
+        "name": "Adam Beyer",
+        "urlSafeName": "adambeyer",
+        "contentUrl": "/dj/adambeyer"
+      },
+      {
+        "id": "959",
+        "name": "Paco Osuna",
+        "urlSafeName": "pacoosuna",
+        "contentUrl": "/dj/pacoosuna"
+      }
+    ]
+  }
+]
