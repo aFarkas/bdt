@@ -17,7 +17,6 @@ body{
   margin:0; background:var(--bg); color:var(--txt);
   font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
 }
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 16px}
@@ -39,7 +38,19 @@ header.top p{margin:6px 0 0;color:var(--txt-dim);font-size:14px}
 
 /* ---------- Controls ---------- */
 .controls{position:sticky;top:0;z-index:30;background:rgba(11,13,20,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.controls .wrap{padding-top:12px;padding-bottom:12px;display:flex;flex-direction:column;gap:10px}
+.controls .wrap{
+  padding-top:12px;padding-bottom:12px;display:flex;flex-direction:column;gap:10px;
+  overflow:hidden;max-height:800px;transition:max-height .25s ease,padding .25s ease;
+}
+.controls.collapsed .wrap{max-height:0;padding-top:0;padding-bottom:0}
+.ctlbar{
+  display:none;width:100%;align-items:center;justify-content:center;gap:6px;
+  background:none;border:0;color:var(--txt-dim);font:inherit;font-size:12px;
+  cursor:pointer;padding:7px 16px;
+}
+.ctlbar:hover{color:var(--txt)}
+.ctlbar::after{content:"▴";font-size:10px}
+.controls.collapsed .ctlbar::after{content:"▾"}
 .searchrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .search{position:relative;flex:1 1 340px;min-width:240px}
 .search input{
@@ -102,11 +113,12 @@ main{padding:22px 0 80px}
   color:var(--acc2);border-right:1px solid var(--line);
 }
 .slot .time small{display:block;font-weight:400;color:var(--txt-dim2);font-size:11px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px;min-width:0}
 
 .card{
   background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
   padding:13px 14px;display:flex;flex-direction:column;gap:8px;transition:.12s;
+  min-width:0;
 }
 .card:hover{background:var(--card-hi);border-color:#3a4268}
 .card.now{border-color:var(--hot);box-shadow:0 0 0 1px rgba(255,93,143,.35)}
@@ -171,14 +183,11 @@ main{padding:22px 0 80px}
 #miniplayer .mpinfo{flex:1 1 auto;overflow:hidden}
 #miniplayer .mptitle{font-size:13px;color:var(--txt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #miniplayer .mpartist{font-size:11.5px;color:var(--txt-dim2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#miniplayer .mpcollapse,
-#miniplayer .mpclose{
-  flex:0 0 auto;background:none;border:0;color:var(--txt-dim);font-size:20px;line-height:1;
+#miniplayer .mpcollapse{
+  flex:0 0 auto;background:none;border:0;color:var(--txt-dim);font-size:14px;line-height:1;
   cursor:pointer;padding:4px 9px;border-radius:8px;
 }
-#miniplayer .mpcollapse{font-size:14px}
-#miniplayer .mpcollapse:hover,
-#miniplayer .mpclose:hover{background:rgba(255,255,255,.08);color:var(--txt)}
+#miniplayer .mpcollapse:hover{background:rgba(255,255,255,.08);color:var(--txt)}
 #miniplayer #mpFrame{overflow:hidden;height:110px;transition:height .25s ease;max-width:100%}
 #miniplayer.collapsed #mpFrame{height:0}
 #miniplayer iframe{width:100%;max-width:100%;height:110px;border:0;display:block}
@@ -195,6 +204,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--txt-dim2
   .filtertoggle{display:inline-flex}
   .filterpanel{display:none}
   .filterpanel.open{display:flex}
+  .ctlbar{display:flex}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -216,7 +226,8 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--txt-dim2
 </header>
 
 <div class="controls" id="controls">
-  <div class="wrap">
+  <button class="ctlbar" id="ctlToggle" aria-expanded="true" aria-controls="controlsWrap" aria-label="Suche &amp; Filter einklappen" title="Suche &amp; Filter einklappen">Suche &amp; Filter</button>
+  <div class="wrap" id="controlsWrap">
     <div class="searchrow">
       <div class="search">
         <span class="ico">🔍</span>
@@ -262,7 +273,6 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--txt-dim2
       <div class="mpartist" id="mpArtist"></div>
     </div>
     <button class="mpcollapse" id="mpCollapse" aria-label="Player einklappen" title="Player einklappen" aria-expanded="true">▾</button>
-    <button class="mpclose" id="mpClose" aria-label="Player schließen" title="Player schließen">×</button>
   </div>
   <div id="mpFrame"></div>
 </div>
@@ -681,6 +691,17 @@ function buildUI(){
     const open = filterPanel.classList.toggle('open');
     filterToggle.setAttribute('aria-expanded', String(open));
   });
+
+  // Mobile: gesamte sticky Suchleiste zum Griff einklappen (height:0 + overflow:hidden,
+  // damit sie beim Scrollen nicht permanent Platz braucht, aber sticky sichtbar bleibt)
+  const controls = document.getElementById('controls');
+  const ctlToggle = document.getElementById('ctlToggle');
+  ctlToggle.addEventListener('click', () => {
+    const collapsed = controls.classList.toggle('collapsed');
+    ctlToggle.setAttribute('aria-expanded', String(!collapsed));
+    ctlToggle.title = collapsed ? 'Suche & Filter ausklappen' : 'Suche & Filter einklappen';
+    ctlToggle.setAttribute('aria-label', ctlToggle.title);
+  });
 }
 /* Sprung zu einem verlinkten Act: alle Filter zurücksetzen, damit die Karte sichtbar ist, dann hinscrollen */
 function jumpToEvent(id){
@@ -735,13 +756,6 @@ function openPlayer(btn){
   setCollapsed(false);
   document.body.classList.add('has-miniplayer');
 }
-function closePlayer(){
-  miniplayer.classList.remove('open', 'collapsed');
-  mpFrame.innerHTML = '';
-  if (activeTrackBtn) activeTrackBtn.classList.remove('playing');
-  activeTrackBtn = null;
-  document.body.classList.remove('has-miniplayer');
-}
 const mpCollapse = document.getElementById('mpCollapse');
 function setCollapsed(collapsed){
   // height:0 + overflow:hidden statt display:none, damit das SoundCloud-iframe
@@ -753,9 +767,8 @@ function setCollapsed(collapsed){
   mpCollapse.setAttribute('aria-expanded', String(!collapsed));
 }
 mpCollapse.addEventListener('click', () => setCollapsed(!miniplayer.classList.contains('collapsed')));
-document.getElementById('mpClose').addEventListener('click', closePlayer);
 document.addEventListener('keydown', ev => {
-  if (ev.key === 'Escape' && miniplayer.classList.contains('open')) closePlayer();
+  if (ev.key === 'Escape' && miniplayer.classList.contains('open')) setCollapsed(true);
 });
 const mpRO = new ResizeObserver(() => {
   document.documentElement.style.setProperty('--mp-h', miniplayer.getBoundingClientRect().height + 'px');
